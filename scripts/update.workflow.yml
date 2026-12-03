@@ -1,0 +1,49 @@
+# 사용법: 이 파일을 .github/workflows/update.yml 로 옮겨 커밋하면 자동 갱신이 켜집니다.
+# (Pickle의 GitHub App에는 workflows 권한이 없어 자동 푸시가 막혀, 리포지토리에는 이 이름으로만 포함했습니다.)
+
+name: Update AI agent stock data
+
+on:
+  schedule:
+    # 2시간마다 (월~금)
+    - cron: "15 */2 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ai-agent-stocks
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch stock data & news
+        run: python3 scripts/fetch_agent_stocks.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- data/agent_stocks.json; then
+            echo "변경 없음 — 커밋 생략"
+            exit 0
+          fi
+          git add data/agent_stocks.json
+          git commit -m "chore: AI 에이전트 수혜주 시세·뉴스 자동 갱신 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST)"
+          git push
