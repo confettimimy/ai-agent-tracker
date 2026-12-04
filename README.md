@@ -7,8 +7,9 @@
 
 **https://confettimimy.github.io/ai-agent-tracker/**
 
-> GitHub Pages를 아직 켜지 않았다면 **Settings → Pages → Source: Deploy from a branch → `main` / `(root)`** 를 선택하면 1~2분 안에 열립니다.
-> Pages 전에도 `https://raw.githack.com/confettimimy/ai-agent-tracker/main/index.html` 에서 바로 볼 수 있습니다.
+GitHub Pages(`main` 브랜치 / 루트)로 배포 중이며, `main`에 푸시하면 1~2분 안에 반영됩니다.
+
+![사이트 미리보기](assets/preview.png)
 
 ## 🧩 밸류체인 4단계와 15종목
 
@@ -37,10 +38,17 @@
 
 저장소에는 워크플로 원본이 **`scripts/update.workflow.yml`** 로 들어 있습니다.
 GitHub App 권한(`workflows`) 때문에 자동으로 `.github/workflows/`에 올릴 수 없어, 한 번만 아래처럼 옮겨 주면 됩니다.
+옮기기 전까지는 자동 갱신이 돌지 않으므로 `data/agent_stocks.json`은 마지막 수집 시점에 머무릅니다.
 
 1. GitHub 웹에서 **Add file → Create new file**
 2. 파일 이름: `.github/workflows/update.yml`
 3. `scripts/update.workflow.yml` 내용을 그대로 붙여넣고 **Commit changes**
+
+로컬에서 바로 한 번 갱신하려면 아래를 실행하면 됩니다(Python 3 표준 라이브러리만 사용).
+
+```bash
+python3 scripts/fetch_agent_stocks.py
+```
 
 워크플로가 켜지면
 
@@ -60,6 +68,8 @@ app.js                          필터·검색·정렬·스파크라인 렌더�
 scripts/fetch_agent_stocks.py   시세·뉴스 수집 (Python 3 표준 라이브러리만 사용)
 scripts/update.workflow.yml     자동 갱신 워크플로 원본 (.github/workflows/update.yml 로 옮겨서 사용)
 data/agent_stocks.json          생성된 데이터 (자동 갱신)
+assets/preview.png              README 미리보기 이미지
+.nojekyll                       GitHub Pages에서 Jekyll 처리 생략
 ```
 
 ## ⚠️ 참고
