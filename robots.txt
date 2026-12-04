@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://confettimimy.github.io/ai-agent-tracker/sitemap.xml
