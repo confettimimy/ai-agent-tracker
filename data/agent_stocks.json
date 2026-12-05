@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 09:03",
-  "updated_at_iso": "2026-12-05T09:03:02.403459+09:00",
+  "updated_at": "2026-12-05 16:02",
+  "updated_at_iso": "2026-12-05T16:02:48.898219+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,6 +642,13 @@
   ],
   "news": [
     {
+      "title": "Meta Muse Charm Launches as $299 USD Pocket AI Agent",
+      "source": "https://jamonline.ph/",
+      "pub_date": "2026-12-05T15:37:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LZW5pWHUtZnlkWWI0MlNpN1FhdEcyU2VXbzhfWFJrRk9iZTlHczQ2RG1FMTBVRTZZc3VYM0lBbm5xRk10NVJJS2VEdllTaEpPQzJ3RjBaV1hNTGJnRWdsQVdiYjFzZVhOalpzZ1RfZzIyR19aMDhr?oc=5",
+      "lang": "en-US"
+    },
+    {
       "title": "[AI 커머스 대전 ①] 빗장 거는 쿠팡·네이버 vs 문 여는 G마켓·컬리… ‘AI 에이전트’ 동상이몽",
       "source": "이코노미톡뉴스",
       "pub_date": "2026-12-05T07:30:00+09:00",
@@ -649,11 +656,39 @@
       "lang": "ko"
     },
     {
+      "title": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
+      "source": "CNET",
+      "pub_date": "2026-12-05T07:04:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "Okta (OKTA) Surgesd as AI Agent Proliferation Fuels Identity Security Demand",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-05T01:48:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzBNYm45RHp1SUJGTWpmUEtybHdBdHpEdEdzVDZ2RHpiUXQyZkFqdmN0LUxIZzVyZ2VuSWFZX25wSk10aEh2ZzFLT2Vxa2t1R0FZZ1dORkM1dUJ0WG5tWGJGc2stTlRuZEhXaFN0eFRURXdKN1BUcjJZTTVUUEYxaEdpbjA3dy1RT0VzZElFazhxMjFfNWc?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "Salesforce Ships Agent Identity and Agent Memory, Adding Scoped Access and Shared Context to Agentforce",
+      "source": "AI Weekly",
+      "pub_date": "2026-12-04T20:09:44+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTFyVzZBdjFwNk52NnJTcXRfMGZQWFpON3pkR1ZTYkxwcUVjcXA0dlNHaEFVdnFMSWYtc3kxQmhRWTVwbUp1LUQ5RmRzTnZQa3dHanhfNGhIaFNSUS1Ia0g0TzV6MmlUSnFkOWVpVUo1UE5mXzFOeVI3V1QyMl9CY1UzT2lCSjItXzdtZ2gtcnNLRFRBYXhFYkhoTFBRalY4Rnc?oc=5",
+      "lang": "en-US"
+    },
+    {
       "title": "'모두의 AI'는 허용, '피클'은 차단?... AI 비서 논란에 정부 지침 나온다",
       "source": "한국일보",
       "pub_date": "2026-12-04T18:36:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hQ014VjQ3Vm9NaWdRWjBpa0NyZkdOX3did3AxMXVac0dzSXZ5YjhrTUlWazgtU01qTzd5UVRhTy11ZzJLaVZ6V2pISXc4X2t2a0haZFdTVmtURWxEb0ZCZU1UanZqdDZnWDRtM2ItbndXOE3SAXNBVV95cUxPYUNNeFY0N1ZvTWlnUVowaWtDcmZHTl93YndwMTF1WnNHc0l2eWI4a01JVms4LVNNak83eVFUYU8tdWcyS2lWeldqSEl3OF9rdmtIWmRXU1ZrVEVsRG9GQmVNVGp2anQ2Z1g0bTNiLW53VzhN?oc=5",
       "lang": "ko"
+    },
+    {
+      "title": "Zocdoc Brings Real-Time Appointment Booking to Meta’s Muse AI Agent",
+      "source": "HLTH",
+      "pub_date": "2026-12-04T18:30:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2M2ODdIX0p4aXFwUTFFdWcyeklkNHo4OHNWTnZLOFotSmJPdmlILWl1SXowLXJFd3RCVFZJLTY0N0dJcm0xWEt1TTFDaThBZDVaWlk4bEtlVGpJQUdWX28yNVQzUmsxMC1GM3dDek1OS2wtZU0xUmpzUU1PblpFcGF0Ui0ydHNrX2xvYWRXZlJGMTEyWXNleHNwWHRrLUk?oc=5",
+      "lang": "en-US"
     },
     {
       "title": "AI 비서 경쟁, 이제 단말기까지…메타, 40만원 ‘뮤즈 참’ 승부수",
@@ -688,41 +723,6 @@
       "source": "OBC 뉴스",
       "pub_date": "2026-12-04T17:35:14+09:00",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxNE5DbURza00tbXM2YjJETDNYeVBoRXozOHlDZS1qb3RRN3pvUTJTWlhUU0JrekxMWjVmVlNBWi1nVmdlREhrM2pMTXhkOW4yOXB3S3BtYVFUMUZRYzY3Wl9BSEhTNm9hOEE?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "한컴, ‘노마디안’ AI 비서 넘어 AI 팀으로 美 시장 승부:커넥트 데일리",
-      "source": "커넥트 데일리",
-      "pub_date": "2026-12-04T17:12:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRMGZLdk9aTWk0ZnBQdlJDR3ZNSHBSZ3p0SGZJdnhFb0ZXNHJmWWRtX2NaS3EzN09NS3pya0ZxeU9mZEJD0gFgQVVfeXFMTVlUVWxlVXBVNG5lNV9reUVuVVQ4RktoVGp4UlRYR1VBQlNuRVdndU9JM01UMVMzQmsxdlhUX0tuVUFYSk1ZdGtaRFBWNzI3M0VqRVBoLVB4RGdXTGU3cnRP?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
-      "source": "지디넷코리아",
-      "pub_date": "2026-12-04T17:02:15+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yU1VCZ0l6VGJNS2s2RjBXUGtqcVlxZ1hWSEN0WU9yRUZJaWpMNjRzSWhkanA3RUVSbmEyNXpadDRUZjcxaGo3VWJtdkRtdGNRUHdyVGlR?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "“회의 도울 AI 비서 찾아줘”…정부, AI 에이전트 활용 플랫폼 출시",
-      "source": "서울경제",
-      "pub_date": "2026-12-04T14:13:52+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CLTFjQWFGQkJ2UkZ4dGJOSklCMzRwYWFrSG1CdUVtbmJBY2dQcDVwZ0k0OUlld0lyc3NxbXdpaFF0Uy0xSExkWkV1QWwwcWZMbmJN0gFTQVVfeXFMTUItMWNBYUZCQnZSRnh0Yk5KSUIzNHBhYWtIbUJ1RW1uYkFjZ1BwNXBnSTQ5SWV3SXJzc3Ftd2loUXRTLTFITGRaRXVBbDBxZkxuYk0?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "정부, AI 비서 '피클 논란' 계기 AI 에이전트 실태 점검",
-      "source": "뉴시스",
-      "pub_date": "2026-12-04T14:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ENVJ3OVNjZGl1cm9EcENRUzhIYVF5dHlVTzIzUlJlRkROYXZCNVJFUnR1YzRBYjFwYzlJSjNUR0h0OW9rRHRsYjllaWItZElvQ211OTRsY3NEQW1DUEhuMtIBeEFVX3lxTE5xWVFHUE9GSGt6ODYySTU3YkhKWXFsdzZOMWFXdmU0Ump6U3Vwa0ZEaG5OV09Nd0hKaEp4S29KVVRnTWtIbW0xbGx1WjJ5ZWRTRnV2ekJDamdOQldZTUNtbDFaang1N0ktY2Y5azR4bVFlUzJhTmdZRA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 비서 ‘전쟁’[오후여담]",
-      "source": "문화일보",
-      "pub_date": "2026-12-04T11:22:04+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tMk1za1VxZ2U4Z09CR1ZVSEhBb0VTaXNiZHphdDBtZEJfMkVFMFpiVDltb0dFUU1sNEhvcUxFdWxPUkw1eTY5STNDdXpkRGY3?oc=5",
       "lang": "ko"
     }
   ],
