@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 09:06",
-  "updated_at_iso": "2026-12-06T09:06:27.983369+09:00",
+  "updated_at": "2026-12-06 16:03",
+  "updated_at_iso": "2026-12-06T16:03:06.288974+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,6 +642,55 @@
   ],
   "news": [
     {
+      "title": "[단독]기업銀, 내년 1700만 고객 AI 비서 도입",
+      "source": "서울경제",
+      "pub_date": "2026-12-06T14:28:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Uak9JcTl6c1FwRkJQVDVSMll6M3lKd2YyUi1EQUlmOW9BNWxUSU51bEFKRzdMdmowWVVsU0QxNnA1eGZPbjFfOU82cDA2YUkzZHfSAVNBVV95cUxPSDNRVmhnTFVveGs0V3pSTFJjV1dkaERRejNKRGFyV2R6Q1JYMWk3dXR1ZHJoSE95TkVtZjF5N09uejZLUDlycFY5Um03VEt1aEhGUQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "“피클 잡아라”...12월 뜨거운 AI 에이전트 대전",
+      "source": "매일경제",
+      "pub_date": "2026-12-06T13:10:08+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SbVlYMVNuVXhxR3loSVZWZi1GZzctVWYyVi1fYXhhQ1Q1cW91blg0VDVjdll0MHU4Q2YyOXhydTQ0VmV5Y3c?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Meta Muse AI Revives Shelved Smartwatches: 3 Key Facts",
+      "source": "shattered.io",
+      "pub_date": "2026-12-06T12:40:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHo2LUZLeVBpcTdPZnJRZWtSVmczeHJHMWs2R2lBUkpTbnE0TjllSjJiMEZiT01BSFZfRklQT3dPSDZlU0JhU1JEV1FsYmkzTUR5M183cWJPWWdDZVdFYlA3cjVDdDV6YXNtRlRVZFRoNndvcXpSMms1a2VUbnhPMlBjbi1wM3NtWmUwdjBpOU9VYllrYzBZNV80OG8?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "Meta Muse Hardware Map: $299 Charm, 3 Devices Unconfirmed",
+      "source": "shattered.io",
+      "pub_date": "2026-12-06T11:41:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZkgtQjRUanpmamJaekhqZEJ0RWFGMG1PajZUZGxSM0RKbUF3OWd1M3FWclJpeUo2TTBDYUhDYXA5WEZudTJwaVdhSEQ1SFNoQVg4aF8zVWlGZEIxWndzZnhqOFRHWVdIVU00MzR0TGdtR0ZBYlBlZWg5WDIxUWozZlJOZWpFbTVMR0Z6RjU1RQ?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "한숨 쉬는 AI에 \"죄송합니다\" 하는 인간…AI 비서 열풍에 콜센터에는 이런 일까지",
+      "source": "SBS 뉴스",
+      "pub_date": "2026-12-06T11:34:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQX25iVmg0SGV6UVJwajlCVXNWQk4xdTA3WWJQUFIyc2hwV0VpSmFEcU9fUGM5ZDAxZDF4ZnlmRzBiSkNPcjJXUkxOLW5zSG0xQWFHYzc4aVViMTZZMncwNzlGSm1nckZSQ1E?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "예약·민원까지 척척 AI 비서 ‘피클’ 돌풍… ‘AI 대리권’ 논쟁 확산",
+      "source": "천지일보",
+      "pub_date": "2026-12-06T11:18:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LNnJYLUtwdlF3Ty1qUHlPdGNoa3p2Szl1YkdFQmNKSzIzR2laYTlGYWU1Z0NvQ1NSOEk2djFndHVhaldlbGE1STZ4SXFHdGltUURqTU9BOC1sUGVJdUdLeEs4aC1kSzJ5Mmc?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "인간상담사에게 한숨쉬며 전화 안끊는 'AI비서'…악성민원인 등극",
+      "source": "연합뉴스",
+      "pub_date": "2026-12-06T09:00:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Na0cwZmxza1BLclRwRTIyNWRrbGFKYVVWTk00UVhjSlQzMjA2dnR0OW42UmdmbE5HaFFiQVBlbzRXTV9OcVZFbjUxVHVmMDQ2c09sRk8tSXliSXczaXpNSNIBYEFVX3lxTE1Na0cwZmxza1BLclRwRTIyNWRrbGFKYVVWTk00UVhjSlQzMjA2dnR0OW42UmdmbE5HaFFiQVBlbzRXTV9OcVZFbjUxVHVmMDQ2c09sRk8tSXliSXczaXpNSA?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "30만원 안마기 10분 만에 최저가 구매…‘AI 비서’ 쓰면 편한데 쿠팡·네이버 등은 왜 막을까",
       "source": "헤럴드경제",
       "pub_date": "2026-12-06T07:57:50+09:00",
@@ -675,55 +724,6 @@
       "pub_date": "2026-12-05T15:37:37+09:00",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LZW5pWHUtZnlkWWI0MlNpN1FhdEcyU2VXbzhfWFJrRk9iZTlHczQ2RG1FMTBVRTZZc3VYM0lBbm5xRk10NVJJS2VEdllTaEpPQzJ3RjBaV1hNTGJnRWdsQVdiYjFzZVhOalpzZ1RfZzIyR19aMDhr?oc=5",
       "lang": "en-US"
-    },
-    {
-      "title": "“내 연봉·고민·건강 정보가 노출?”... ‘내 AI 비서’, 안전한지 지금 확인해야 하는 이유",
-      "source": "보안뉴스",
-      "pub_date": "2026-12-05T14:20:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeTRNRXBWcXJCM21YaUhQSDlpcWc2YjZQMHZXeG9JRkFlbTlpWFc1ekxhMzVpQ1dFbURQbzRjSHF5eXdTblJUdUk2dlBia2Q0azZwUVN0eEdITG5vU1pUSEdFcHRtZGVDb1pj?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "모닝콜부터 저녁 식당 예약까지…AI 에이전트로 어디까지 해봤니?",
-      "source": "서울경제",
-      "pub_date": "2026-12-05T14:00:01+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83R0RZZGRUOHl5TGM5WlItSmI5VmtuUjZBUGxkVEhLYnNmenNKdm43Yi1pUDdNaGlZX2hUUThiNnl0UnpFbG9xeXZ5SjJhNnZfbFHSAVNBVV95cUxNTXNRNHRBZ2ZMdl9JN19RTG01OE1PQ0xwV05iVXBETHBNbEloUXMxSFg2Q3RleFFkdnRGeVNKaUkweGdqSFNfUU0wT011Ri1tbHlVUQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[AI 커머스 대전 ①] 빗장 거는 쿠팡·네이버 vs 문 여는 G마켓·컬리… ‘AI 에이전트’ 동상이몽",
-      "source": "이코노미톡뉴스",
-      "pub_date": "2026-12-05T07:30:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00NXBYYjhpd3VDaWNjQ2dBZ1RfZzI1YVdubFNTXzZFZ2pzbFJfaXZyZHZOMVp1ZDY4d3VKOXFyaG9Fa1ZXdGxxZEo0dC1ueWZuUHZWQ0ZCaWhkZ0JLQmpOQ1gyMU95TjRKMk0xV0V3?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
-      "source": "CNET",
-      "pub_date": "2026-12-05T07:04:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Okta (OKTA) Surgesd as AI Agent Proliferation Fuels Identity Security Demand",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-05T01:48:34+09:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzBNYm45RHp1SUJGTWpmUEtybHdBdHpEdEdzVDZ2RHpiUXQyZkFqdmN0LUxIZzVyZ2VuSWFZX25wSk10aEh2ZzFLT2Vxa2t1R0FZZ1dORkM1dUJ0WG5tWGJGc2stTlRuZEhXaFN0eFRURXdKN1BUcjJZTTVUUEYxaEdpbjA3dy1RT0VzZElFazhxMjFfNWc?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "정부, ‘피클 논란’에 AI 에이전트 안전기준 논의",
-      "source": "매일일보",
-      "pub_date": "2026-12-04T21:11:48+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTG0xY0JqNExwOTlHVTlsRkJjMU9YUVNQbzA3NmpybXJ3cmZKYnNhRl9OX0U3MWZWTXpyRmxkQWFCVmtkUzJaSFVDbFpsc1kwZ3ZJT1c2OC1VMEpQRUMtYU1sMmc?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "'모두의 AI'는 허용, '피클'은 차단?... AI 비서 논란에 정부 지침 나온다",
-      "source": "한국일보",
-      "pub_date": "2026-12-04T18:36:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hQ014VjQ3Vm9NaWdRWjBpa0NyZkdOX3did3AxMXVac0dzSXZ5YjhrTUlWazgtU01qTzd5UVRhTy11ZzJLaVZ6V2pISXc4X2t2a0haZFdTVmtURWxEb0ZCZU1UanZqdDZnWDRtM2ItbndXOE3SAXNBVV95cUxPYUNNeFY0N1ZvTWlnUVowaWtDcmZHTl93YndwMTF1WnNHc0l2eWI4a01JVms4LVNNak83eVFUYU8tdWcyS2lWeldqSEl3OF9rdmtIWmRXU1ZrVEVsRG9GQmVNVGp2anQ2Z1g0bTNiLW53VzhN?oc=5",
-      "lang": "ko"
     }
   ],
   "news_count": 12,
