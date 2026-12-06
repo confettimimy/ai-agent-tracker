@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 16:02",
-  "updated_at_iso": "2026-12-05T16:02:48.898219+09:00",
+  "updated_at": "2026-12-06 09:06",
+  "updated_at_iso": "2026-12-06T09:06:27.983369+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,11 +642,53 @@
   ],
   "news": [
     {
+      "title": "30만원 안마기 10분 만에 최저가 구매…‘AI 비서’ 쓰면 편한데 쿠팡·네이버 등은 왜 막을까",
+      "source": "헤럴드경제",
+      "pub_date": "2026-12-06T07:57:50+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KV0VBWmRkZVBBRk53NmQ5bzFuakFXejd5TGpFVjM0TktRU21YNldJSlQ1Q05feGFVd0k0d3lfZmJqWGFrb3ZDRnpkNVBOTnVmbXFIUXFn?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+      "source": "Yahoo! Finance Canada",
+      "pub_date": "2026-12-05T21:15:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGFuMHRaOHNUUTFJSnBDaUVwdlVqbnd0aWIxUkZraDhUbFVLWTRoTVV5TWFpNWtheS1WZjZleEcxdENFWm9zSkItWlFVZ0REQ295X1NRVnI3SlRKOHprVTdKamNzS0dWV2I1R1JKSnQxOFRsXzh6WmdiaFBScEwyRDZiWQ?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "“네가 다 해주라” 비서 생겼다고 좋아했는데…부작용 잇달자 차단당한 피클",
+      "source": "매일경제",
+      "pub_date": "2026-12-05T18:44:48+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16QnBXcDJRbVdQU19OUzEwaDNwaXFIa054eUJvVC1zVTJqYXJWS3QyWmRfVG80a0hiMlJJZExhMVhZblpBS3V5eEVoU2RXQQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
+      "source": "GeekNews",
+      "pub_date": "2026-12-05T17:11:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2bUotcGdtX2QxcFpQTE8zOW5PTzZ2bVE5WHMxQUlUMkRoaDBTM3dYX1dra0l1ejFxbExsZGVRSkM2OFlUcFcyZXNrSQ?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "Meta Muse Charm Launches as $299 USD Pocket AI Agent",
       "source": "https://jamonline.ph/",
       "pub_date": "2026-12-05T15:37:37+09:00",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LZW5pWHUtZnlkWWI0MlNpN1FhdEcyU2VXbzhfWFJrRk9iZTlHczQ2RG1FMTBVRTZZc3VYM0lBbm5xRk10NVJJS2VEdllTaEpPQzJ3RjBaV1hNTGJnRWdsQVdiYjFzZVhOalpzZ1RfZzIyR19aMDhr?oc=5",
       "lang": "en-US"
+    },
+    {
+      "title": "“내 연봉·고민·건강 정보가 노출?”... ‘내 AI 비서’, 안전한지 지금 확인해야 하는 이유",
+      "source": "보안뉴스",
+      "pub_date": "2026-12-05T14:20:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeTRNRXBWcXJCM21YaUhQSDlpcWc2YjZQMHZXeG9JRkFlbTlpWFc1ekxhMzVpQ1dFbURQbzRjSHF5eXdTblJUdUk2dlBia2Q0azZwUVN0eEdITG5vU1pUSEdFcHRtZGVDb1pj?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "모닝콜부터 저녁 식당 예약까지…AI 에이전트로 어디까지 해봤니?",
+      "source": "서울경제",
+      "pub_date": "2026-12-05T14:00:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83R0RZZGRUOHl5TGM5WlItSmI5VmtuUjZBUGxkVEhLYnNmenNKdm43Yi1pUDdNaGlZX2hUUThiNnl0UnpFbG9xeXZ5SjJhNnZfbFHSAVNBVV95cUxNTXNRNHRBZ2ZMdl9JN19RTG01OE1PQ0xwV05iVXBETHBNbEloUXMxSFg2Q3RleFFkdnRGeVNKaUkweGdqSFNfUU0wT011Ri1tbHlVUQ?oc=5",
+      "lang": "ko"
     },
     {
       "title": "[AI 커머스 대전 ①] 빗장 거는 쿠팡·네이버 vs 문 여는 G마켓·컬리… ‘AI 에이전트’ 동상이몽",
@@ -670,59 +712,17 @@
       "lang": "en-US"
     },
     {
-      "title": "Salesforce Ships Agent Identity and Agent Memory, Adding Scoped Access and Shared Context to Agentforce",
-      "source": "AI Weekly",
-      "pub_date": "2026-12-04T20:09:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTFyVzZBdjFwNk52NnJTcXRfMGZQWFpON3pkR1ZTYkxwcUVjcXA0dlNHaEFVdnFMSWYtc3kxQmhRWTVwbUp1LUQ5RmRzTnZQa3dHanhfNGhIaFNSUS1Ia0g0TzV6MmlUSnFkOWVpVUo1UE5mXzFOeVI3V1QyMl9CY1UzT2lCSjItXzdtZ2gtcnNLRFRBYXhFYkhoTFBRalY4Rnc?oc=5",
-      "lang": "en-US"
+      "title": "정부, ‘피클 논란’에 AI 에이전트 안전기준 논의",
+      "source": "매일일보",
+      "pub_date": "2026-12-04T21:11:48+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTG0xY0JqNExwOTlHVTlsRkJjMU9YUVNQbzA3NmpybXJ3cmZKYnNhRl9OX0U3MWZWTXpyRmxkQWFCVmtkUzJaSFVDbFpsc1kwZ3ZJT1c2OC1VMEpQRUMtYU1sMmc?oc=5",
+      "lang": "ko"
     },
     {
       "title": "'모두의 AI'는 허용, '피클'은 차단?... AI 비서 논란에 정부 지침 나온다",
       "source": "한국일보",
       "pub_date": "2026-12-04T18:36:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hQ014VjQ3Vm9NaWdRWjBpa0NyZkdOX3did3AxMXVac0dzSXZ5YjhrTUlWazgtU01qTzd5UVRhTy11ZzJLaVZ6V2pISXc4X2t2a0haZFdTVmtURWxEb0ZCZU1UanZqdDZnWDRtM2ItbndXOE3SAXNBVV95cUxPYUNNeFY0N1ZvTWlnUVowaWtDcmZHTl93YndwMTF1WnNHc0l2eWI4a01JVms4LVNNak83eVFUYU8tdWcyS2lWeldqSEl3OF9rdmtIWmRXU1ZrVEVsRG9GQmVNVGp2anQ2Z1g0bTNiLW53VzhN?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Zocdoc Brings Real-Time Appointment Booking to Meta’s Muse AI Agent",
-      "source": "HLTH",
-      "pub_date": "2026-12-04T18:30:14+09:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2M2ODdIX0p4aXFwUTFFdWcyeklkNHo4OHNWTnZLOFotSmJPdmlILWl1SXowLXJFd3RCVFZJLTY0N0dJcm0xWEt1TTFDaThBZDVaWlk4bEtlVGpJQUdWX28yNVQzUmsxMC1GM3dDek1OS2wtZU0xUmpzUU1PblpFcGF0Ui0ydHNrX2xvYWRXZlJGMTEyWXNleHNwWHRrLUk?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "AI 비서 경쟁, 이제 단말기까지…메타, 40만원 ‘뮤즈 참’ 승부수",
-      "source": "이데일리",
-      "pub_date": "2026-12-04T18:05:59+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXRza21nRWJxdklaTkZHaEtaT1I1X2ZlbFIwWDR2bXBqS0l3TU52VjN6c3pjR0U5d2VsV21aY3B5S0NHcUVmSHBPYzZ5bnBlb3YtcWhmSldJQnYyNzc2NWRwWDdFUjRpR0JBaXJvU2xYSmttdWRYOWFodk1QY1diYQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "오픈AI·메타도 'AI 비서' 출격…디지털 경제 주도권 누가 쥐나",
-      "source": "한국경제",
-      "pub_date": "2026-12-04T18:04:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IVHhpMUlLMzBFVW1GRm5FSU9YbmNiOVhmS1JuNzVqampTVk5GR2R4V1V1OWI5TzRjRERSMnpxNmF0MzgzWUxETEl6UVpMRVV3bTVxbWxrNFh5QQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "정부가 만든 AI 에이전트 장터 열린다... 여행 비서 서비스도 출시",
-      "source": "한국일보",
-      "pub_date": "2026-12-04T17:51:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MdnV2VnBPdjZSSkxFN3d3bHdiaTNySjM1cHo0Zl8tUmMtQldsbGI2TzFqeEZMWHREem1HZHpKSE1xUUwtakRCRktyYmpkVDZ0SXpQZmFwd3FqT3dkbUZWcUpMZ21sbXlvZ0x6RWFR0gFzQVVfeXFMUFJvLXRqN3c5aXJQcE5rbmpGa3Z4aVRvTkxpU283akRQLTdIMlJxd2x2UmJrcEJ4YUtnb2NxdTdUX1RybVpodzljUlNiRVFreUJCZUktRE9hd05kanF5WlBRb3d3clZXMXhxdTg3dWlyc0o4bw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "한 달 만에 57만명 몰린 '앱' 뭐길래…네이버·쿠팡 '날벼락'",
-      "source": "한국경제",
-      "pub_date": "2026-12-04T17:47:38+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6RjhGczg3UmJ4bTlqc2tLdGJHR3hwekMtN3cyUEo0eC1LdGRCSUtIRHBsWmRNMXBmM3VDeTBEVGpfVzFPT1ZSQ0lhWnh5dlZLRWhSMm9IdmV5QQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "통신사·네이버·쿠팡, 왜 AI 비서 ‘피클’ 막았나",
-      "source": "OBC 뉴스",
-      "pub_date": "2026-12-04T17:35:14+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxNE5DbURza00tbXM2YjJETDNYeVBoRXozOHlDZS1qb3RRN3pvUTJTWlhUU0JrekxMWjVmVlNBWi1nVmdlREhrM2pMTXhkOW4yOXB3S3BtYVFUMUZRYzY3Wl9BSEhTNm9hOEE?oc=5",
       "lang": "ko"
     }
   ],
