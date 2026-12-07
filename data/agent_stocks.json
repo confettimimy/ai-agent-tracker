@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 09:16",
-  "updated_at_iso": "2026-12-07T09:16:25.987237+09:00",
+  "updated_at": "2026-12-07 16:02",
+  "updated_at_iso": "2026-12-07T16:02:38.086504+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,87 +642,87 @@
   ],
   "news": [
     {
-      "title": "[테크스냅] 이스트소프트, PC용 AI 에이전트 '알비서' 베타 출시",
-      "source": "연합뉴스",
-      "pub_date": "2026-12-07T09:08:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1RkxuVDlxek10Q19FdS03dVBzaHNDY0VvSVotNXA2YWdzSGdCM0ZaTDU0RzljMHVjVUFnb2puRVprRTFaNS01R1c4Z0lSQlJZbmh3T0F1a1JSM0XSAWBBVV95cUxPekNZTWRSQ1FBTFBoeEVBVWl0cjlRRHVfdmY5a3BTQTRvc2I2YklmMzE4SHFQT3NFdTFsbVI5Uk9MbEVWU3BGR05lOUkzd1NhTFY2OEphR2tiNVVxdHQ3cVY?oc=5",
+      "title": "'AI가 대신하는 일상'...네이버·카카오·피클, AI 비서 주도권 경쟁",
+      "source": "테크M",
+      "pub_date": "2026-12-07T15:11:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Na1YyR05CZGFHWUZRd21SaWZMaVNja2FuZUdjbTJVU0s1NE9GMDFKSEpzZFBSMEVISU1Jb0xxbGRhR0RGNTVWUjR3dzlUZGRzYnBENFFwRW4xZ2lPRU9YbjJvaHRiQdIBakFVX3lxTE5FeFpsMkQzbDBCSmROQVdrN1p1T3I1Rk00SnJwS2lSZ01KQUJLWFBIb0t2Yl9JdmY5bDI3bDlUa0NPX3FQNEFQamxPTzhVMGJJRDl0eENSLTJmcDVJbHVxVTFYYkRpQVZLX3c?oc=5",
       "lang": "ko"
     },
     {
-      "title": "이스트소프트, 설치형 AI 에이전트 ‘알비서’ 선보인다...14일 출시 예정",
-      "source": "뉴스투데이",
-      "pub_date": "2026-12-07T08:58:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zRUpaSThwbDZENVhheHI3b1MwYjQ0RmNzUGN1c2JsQWxJYVY3bkFac2ZHblFQb3I5M2pWd09LVU92c2dyZ3p1bGNQYkE3eHA4eVppLUlZTXJ5SVlxY1E?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "이스트소프트, AI 에이전트 '알비서' 오는 14일 출시…PC·웹 작업 대신한다",
-      "source": "MTN 머니투데이방송",
-      "pub_date": "2026-12-07T08:51:12+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GQWEzNUVTTEN4eE9QMEN3T3NVT0M0QlRhUk9CV2V1NHJuYzA4Y1hOa2FxWnljNUdaY0RhYWhFNUg1QnhQQXNqSTNseDJycENnQVp2V1Zkc0h0MzJpY3ZN?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "이스트소프트, 설치형 AI 에이전트 알비서 출시…14일 윈도우 베타 공개",
-      "source": "아주경제",
-      "pub_date": "2026-12-07T08:25:42+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVaVZMT2V0bUdhR2FUVU5JYVNXVGJPVGdWcWQ5NnFiQ1RVSWRCbEMtY2JTbXRjcVlRSG9BREV4MVZyVzI2RTJvdlNnajU2R2tTMWYyVmVKcjhCUdIBWEFVX3lxTE5ndG90YWtpQjBhcXpzSGVHSnVfWDlLeG15bHEtbHlkRmdOMl9YNlBkZ3JhMXlfNm5oU3pCU1JXd29vSGFDaTU5dWg4Z09EWkh3R1lCV0JwV3o?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "“앱 실행할 필요 없는 시대”… 애플, AI 에이전트 장터 만드나",
+      "title": "ECS텔레콤, ‘AI 대 AI’ 고객센터 구현… 퍼스널 에이전트 게이트웨이 출시",
       "source": "IT조선",
-      "pub_date": "2026-12-07T08:06:07+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Dd3hxbkRoSy1DQk1BaUgxajYtU3VISEtvLWdEbGlqd1JHNFBZNW9SUmdHQVBfWVU5X0hfaG5xWnEwc043aUp1V3JtMHFlV2NVa1pwS0NUOTNGOUtDTVpITzJ2NEVOTXVzRVg1WFRtOU3SAXRBVV95cUxNLU95VmhhNG9aTnB3T1ZGSDNRMUdkSzBIemRsSmJYWks0M2cyWnFVT2t3eFpia0xGQlgtbGFQR3A4NDVGZV94Rk1HQUQ3aDFLNWNxbzZFQktFWUlxSXdxVHZYWVpPWkVaTWxVZzd6ak9vZzVSYQ?oc=5",
+      "pub_date": "2026-12-07T14:25:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81RG5pRHRUbWZXdmFSekowd2lUaGUzTmpLY2o0TzNOa2Nibkh1YUhLay1fSEhHMkxwQkFBN0pqWkhhN2ZJdElSaG44NFFxMDI4Qk5kVjAwRmVxN09HbXhwSTA5NjVybW83OG5RdHBFb3HSAXRBVV95cUxQeDZpZXBueEJxMUJmYll4WjBzOGRBQkNOZ1FnRzFGV1Rac240cDFmczN2SXNjWDBIRjQ5Z1dqRGI5cGNOWlJvdWpIdDlkRVdUMlgzandGYnZsaWdXN1pTTWlibTE4OUd5cmRDUm9FSk9fRGpzcg?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[AI 커머스 대전 ②] “AI 비서가 장보는 시대 온다”… 쇼핑 환경 어떻게 변화하나",
-      "source": "이코노미톡뉴스",
-      "pub_date": "2026-12-07T05:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90allfMlBVejBxZmxkRXpVSTFEYkV2dV9nVUsxWEZzbjRKNHE1anpicEZFSlh3UjkzX1pnX0ZfNmViT1ExYVZEamdlUGFsM3JEYUxIbkdTMzVkRThwMldTc0d6MTVvR2tlZEI5M01n?oc=5",
+      "title": "이스트소프트, PC 직접 조작하는 AI 비서 출시…14일 베타 공개",
+      "source": "지디넷코리아",
+      "pub_date": "2026-12-07T14:20:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SRU92RVNSNUVPVHBDUVZEcU1TeFppZVRSOV9qMkt6M0ZZQ2hrVEhfYks0RUVMem5tbXhSc3FXUllGLXlrX0FtdXhVNTBjVGhiUWFxaFNB?oc=5",
       "lang": "ko"
     },
     {
-      "title": "“이제 AI 비서가 메일 읽으면 돈 내라고? 어떡해”…구글 유료화 선언에 에이전트 ‘촉각’",
-      "source": "서울경제",
-      "pub_date": "2026-12-07T03:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGSlBRNzBtRjdBOE1pc0RHT1NFaUNMaDRBR1JmLUZhNGltQUxWdmM1WXN2cUpjOXpnOU9KR251TmN0ZWthY0M0dEZ3cXdzNkZTdHfSAVNBVV95cUxOMF95a0tPTTFqa0h3c3ZheFRLZTNQRDduNUJXQ3lTMldHQUdoR3p5TTRCaGNTc2tWRi1tMGlHX3F2ZWJaTEY0OTBRcy15R3lHQWNCYw?oc=5",
+      "title": "[현장] \"AI 비서 시대…금융정보는 일주일 전\"",
+      "source": "www.ebn.co.kr",
+      "pub_date": "2026-12-07T13:56:57+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NTTR4em1QVDdsd2NIYmlSQTJ4NklfQktMaUhBZmdxSnNzY3VsTy16bGdPV3ZDUndFVTZtVTJYRi1BQTFtcG5SUVd0alZBNzhaNHVvNE5Xd196a3JidHhRbzlobGI0U2Ji?oc=5",
       "lang": "ko"
     },
     {
-      "title": "AI 에이전트, 기업 셈법은 경계 아니면 연계",
-      "source": "중앙일보",
-      "pub_date": "2026-12-07T00:04:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zZ09BY2piS2ZqVDhIN2Y3OGFDbHpGekx3NTc1d0lLUVVJd053dDFFZTNRT2tFcmlIdlZ4T19ZalFYZVJteFNzbVQtaW9OSW0zUGlscWt3?oc=5",
+      "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 14일 베타 출시",
+      "source": "전자신문",
+      "pub_date": "2026-12-07T13:48:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xWmI1LWdrWlVfWU9ua1VyV3BKalBQejNzZkNzOHJMQlhvTnNweXJnWUdrc1ZzcTcwa19tOUkzS1d6VFR6QjdlLVYwYTB2QQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "“내 연봉·고민·건강 정보가 노출?”... ‘내 AI 비서’, 안전한지 지금 확인해야 하는 이유",
-      "source": "보안뉴스",
-      "pub_date": "2026-12-06T20:18:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeTRNRXBWcXJCM21YaUhQSDlpcWc2YjZQMHZXeG9JRkFlbTlpWFc1ekxhMzVpQ1dFbURQbzRjSHF5eXdTblJUdUk2dlBia2Q0azZwUVN0eEdITG5vU1pUSEdFcHRtZGVDb1pj?oc=5",
+      "title": "이스트소프트, PC 설치형 AI 에이전트 ‘알비서’ 14일 공개",
+      "source": "이뉴스투데이",
+      "pub_date": "2026-12-07T13:40:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwemN5QW1HT1VheHNVeXd5SEdMOEFuazd5QS1xU196c3FQUk9fNUVySUJqa2FjQmZEZU5TVDR0UUs3VmN5N1RlRFJDbndJYWxXazFlNlFyZ0hGSEtyVDRldUVsOGd2R1FTTVZDaVZpTDLSAXRBVV95cUxORHkwa3ZseUZub2hLT2NBcEZsbC01TmdXeDRCbXd4UEg2R2JVd3daaTNndUZ4SF9oOEFueFF1ZUxHdDZWLUZ1WUhraGx0MU1KQXpDU3AxUmFacUhZbkZuUlo3eWdOY3JkdV9tQ2ZuU2lvSGxacw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "09화 범죄자 AI 비서",
-      "source": "브런치",
-      "pub_date": "2026-12-06T19:51:35+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52V3QwbGR3bjFXejV4MFp5RXdpYV9ORmljbENRWmsxd19yUXlDOF9aOGIwV1A3UFM2Nm53eTJyN1lORHFESWxZVXZoeFpLQmlicUE?oc=5",
+      "title": "이스트소프트, 설치형 AI 에이전트 ‘알비서’ 14일 베타 출시",
+      "source": "위런치",
+      "pub_date": "2026-12-07T13:30:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IY2I0ZGVDN2xLVkxlMUlFcEo4Zk5KYk1hMS1XcUxUVndLX3h2M0hxZVV3VU9sV0hlUlZNNDdPTUpxNWFJRUJITUVzNUNjc0wyYkU5TmdzQ1hRdEJmRUkxOV9oelg?oc=5",
       "lang": "ko"
     },
     {
-      "title": "인간상담원에게 한숨쉬며 전화 안끊는 'AI비서'.. 악성민원인 됐다",
-      "source": "열린정책뉴스",
-      "pub_date": "2026-12-06T17:38:14+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wNXVXLVZ5VEhjZGw4TWYyR0NOcTdneG12WlZadmZ5ZjZ0SVNUdjdlNTNZLS1VNUhJa01tS3JmTUVjRl9jMXJTSGdPQkZIYXotS09xWVVqU0pVanBWSjVUMy04MXB4WElvaGw0?oc=5",
+      "title": "소셜앤비즈 윤성임, 한국비철금속협회 회원사 대상 「AI에이전트로 바꾸는 업무 현장 '생성형AI를 넘어 실행형 AI로'」특강 성료",
+      "source": "파이낸스투데이",
+      "pub_date": "2026-12-07T13:13:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZWVjb1cxdHg1eHNBSV8xQlVYNHBaRENBWl9yNUhibmtkOFZ1X2lXeEhKWktIUXV4QVQwSzZRR1NkZnpOMTM2MUQ4cHE1TmJDT2tDUTVNaEhMbXQxV0FFWEJITmJtYXV2Xzc5ag?oc=5",
       "lang": "ko"
     },
     {
-      "title": "AI 비서, 소비자 웃지만 사장님은 '눈물'",
-      "source": "매일경제",
-      "pub_date": "2026-12-06T17:06:43+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DUDByTUs0OXN4VEFwd1VCSkl1ZDM1WVU4bHF3Z2NEcE01QWQtRk5lYUd0eDBDcllVY3hTa0dpU0JzRDgxeXhjNDlaeHBZUQ?oc=5",
+      "title": "ECS텔레콤, 'AI 대 AI' 고객센터 구현…퍼스널 에이전트 게이트웨이 출시",
+      "source": "전자신문",
+      "pub_date": "2026-12-07T13:12:49+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0cmlTNzkwR1VLRmxBUTZnMUszMl9HWVB4ckViblVJblNlcmM2Unl2RTYzcUt2WldJMnpnS0pNMkJFT3dyeWd5dHJSMVM0Zw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 뒤처졌던 애플의 반격…‘시리’를 AI 에이전트 관문으로 만들까",
+      "source": "조선일보",
+      "pub_date": "2026-12-07T12:51:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1lnY1VnV0hwcy0zcUdVdnFxazhIdklkT1EzRlpyWEc3ZnFDSG9SNjc0TTJKQ1BzbXlSaW5sdjZGdWxQT2FIblY4N25qVTV6cDUyNVBrTGVySk1NU1g4ei0yTjhuNXF0TExFbmRsNVZ6Uzh2M3dDTEE4RFkwWGVjVzJ6Zw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "이스트소프트, AI 에이전트 ‘알비서’ 베타 버전 출시",
+      "source": "직썰",
+      "pub_date": "2026-12-07T12:43:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ld2haRXVKeEIxejJhanpNc3IzR0JyZktOOHBSQTQ5UU4xRFQxUGJPM3hwcWZlWEdzUTNsOURCd3NzLWNXdVNXOU1LaDJoQmloY3JIY3VGaVJBcTNmUG5MQVJ2Qjl3MDJx0gFsQVVfeXFMTzVqWFBRcEZVWElITHJfbGlodi1idWlITHRka1ptU3JJM1FZbmNsREZFTU14Yy02ZVQ1TE9qTGljZmswT3F3TzAySDZFU0ljV3I5SW56RGEyXzNSMC1RN0Myb0dDMklaeEoxSkU3?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
+      "source": "AI타임스",
+      "pub_date": "2026-12-07T12:11:53+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6Tjc5MGpidEhic1lsU3N5X0o0Uk0tX1dzV1ZtVm5GdHVGQkUwZVZIb25YRTVHY2czUGFXal9lVGU3RVd1N21EWGh0dDlkZWZfbk1lT3c1aDdwNHRESlpKSmpVNENfazR5eFE?oc=5",
       "lang": "ko"
     }
   ],
