@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 09:02",
-  "updated_at_iso": "2026-12-08T09:02:07.301837+09:00",
+  "updated_at": "2026-12-08 16:04",
+  "updated_at_iso": "2026-12-08T16:04:21.815815+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -627,88 +627,88 @@
   ],
   "news": [
     {
-      "title": "오픈AI·MS·엔비디아 연합, AI 비서 바꿔도 업무 맥락 이어진다",
-      "source": "데이터투자",
-      "pub_date": "2026-12-08T08:57:12+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JOFpHM1Q0WmxmcjcySU01clYtUWhJTGVxMVllU1JTVkQtU1RLeUo1X2Y3a2FoZ0ZaamNZd3ZuWUpnTHJHaVJHLTk3ZnhoMm1NeHgyMUJBMTUxV21nMTF6TmxHWkNrcF9CNE4zWXdJOFNqV28?oc=5",
+      "title": "\"시키기 전에 먼저 움직인다\"…대구 유니바, AI 비서 플랫폼 고도화",
+      "source": "매일신문",
+      "pub_date": "2026-12-08T15:53:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40aE5GSDlSM2FJYjBpQzZHdmRMRTEtN3dZZmhwYTRPQ2dqeGhqRUNpQmxKY1Z5eFBqeldpTVFTN2NCMFJsNTdPcXZxcDk4TzUtd0Z3X1pGNmw5YzZBUERMMzBn?oc=5",
       "lang": "ko"
     },
     {
-      "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
-      "source": "디일렉",
-      "pub_date": "2026-12-08T08:08:17+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zRW92NHhNYU1YU2Y5c3hnbFRQTVVpUFctQ2xMbFJhZUFVd09MY2hYZ2c2UERQUW4ybzZHbEplWmFRekxjOXp1S3ZsMzFELTVlWUl2cGljSkx1ZVB2WG9FNUw4NmdyZw?oc=5",
+      "title": "【김용한의 B2A 마케팅 – AI가 고르는 시대】 (3) 추천하는 AI에서 구매하는 AI로, 에이전트는 어디까지 왔나",
+      "source": "브랜드뉴스",
+      "pub_date": "2026-12-08T14:48:56+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkWnYwZC00bzdIa3ZqenEteDIzcDJROG12cjV6dlNONFhfNnZRNTl0Vlo2U2dfZ1ZtRkxRYmIxTUFhTTgtWndTYllFZHlfVk1hd21PVlhXWTZ1R2o2cGloOWJNNXpGMWF0YXdNLQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "안방 못줘 vs 올라타자⋯ AI 비서發 K-플랫폼 ‘각자도생’",
-      "source": "브릿지경제",
-      "pub_date": "2026-12-08T07:52:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53eC1jcUl6TXMzd2RIRDhsblUyUFk2QjF0ckpwNktidWszblhTbl8ySUFTU2JpeGpld0xKSjB2QVdJbXREcmV1UGpJWFlsUFJPSk1VMkZWRFRZUQ?oc=5",
+      "title": "“에이전트 성능은 가장 아래”…AI비서 열풍 속 토스 이승건의 도발 [팩플]",
+      "source": "중앙일보",
+      "pub_date": "2026-12-08T14:48:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNXdGNElHOUY5MndDLVY1UTBuWHRITldqSEtaZzc0WFZvWnFiaXlqbVVIbXRHbjJoZmVOWUZMYWtYT05NZDc4empvWTdGa3ZyTUl4NENB?oc=5",
       "lang": "ko"
     },
     {
-      "title": "설치 19배 뛴 AI 비서 '피클'…네이버·쿠팡 빗장에 반쪽 비서 되나",
-      "source": "일간투데이",
-      "pub_date": "2026-12-08T07:51:52+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrUDUyQTl0eGlTa2kwTnN1NkUxaWdUZmotVU85MGdmZ0EzczdnQ1dzYTZlWm5DdmFscWx5Q2RKVnVkUVVzWEhSTXIzVEhzM2hYRVVMYVExdnJqbkNDa1VoTmxDdHZYZ3ZUZktR?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 에이전트 호환 시대 열린다… LG CNS·더존비즈온 사업 확대 기대",
-      "source": "핀포인트뉴스",
-      "pub_date": "2026-12-08T07:32:20+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14RlVoelctU2Z0ZE1rX1Yzci1QMFI2blhsNkRCVjZHdmpEVnhsYWtwcDA5OGtyWUduS3F0UHVWYnE0NEFDS1dHdG0xZ3Rrc0QybVZyLXQ1MF9aSER3OHZJOUtFOS1oMU9JYmgxSGdaM1phQTDSAXdBVV95cUxQWnhfdWxGVm1iV3ZSaVVwVFc3dEJWR2taSGxtczFXNi1uZ2VjeTFiZnMteGFsa0NRVnlTZHk1ZGItdDFKZVhnbXU2RlJ1U0l0dms0T2FfQXFWbE81U0t1Q1NXNWpaUGo2YTlwOUVZU2tCRl9QYUtpVQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 비서 바꿔도 업무 맥락 그대로…오픈AI·MS·엔비디아 데이터 호환 추진",
-      "source": "www.dt.co.kr",
-      "pub_date": "2026-12-08T07:28:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UVTFQeExCMVlTU2NaZmRvZVVTVHgwQU1oQk5OdVRIN000NXEzMkpRVzhKelVCaS1VWHRCS093cnNocUEzb3NodEt0YkpzUQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
-      "source": "연합뉴스",
-      "pub_date": "2026-12-08T07:18:07+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta Stock May Have Lost Its Muse Pop, but the AI Agent Hasn’t Lost Momentum",
-      "source": "Barron's",
-      "pub_date": "2026-12-08T06:32:33+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IS2FfbUIwT0FxZjV1MkxHbDFTclh6c19DcXJEYTJCUVJ2a2I5Z0xDUkdZMmpuWjlwSlB6SzFwY0JYdDJsa0FDODJrWVhyVHVJUFV4aWdTZ2tOTkxGaGZmT0RPREU2ejBEZDI0Uw?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "韓도 AI 비서 경쟁 본격화…피클·닷츠·뮤즈에 네카오까지 참전",
-      "source": "뉴스1",
-      "pub_date": "2026-12-08T06:05:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9welNCbmtOZ0VnZzEzODc2UjlLSTNWa1NXWUpYcHdXcEFfbXVIMEw5djVDU3VldFBrSlJkV3pkVlg5UFEzOWZMNW5DWlJqTVpEeXBsaEZOYzNuV3JRZ001Y3luZC01aG15?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "쇼핑 후기부터 소비자 민원까지 막는다…AI 에이전트 '대리 활동' 제동",
+      "title": "앱스토어·검색 수익 모델 흔들릴라…애플, 에이전트 전용 앱스토어 구축 검토",
       "source": "뉴시스",
-      "pub_date": "2026-12-08T05:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WT3pnUXVfLXhaMWZNOTcteDBaUk1sU29td2ZKOE1PcEUxSDhfeW5DNTZOY0o0dHEzdDJMZWlzaXB0U3NwXzBkWTg4T3BmQXB4MktsS0ZkWUJtT3RueDloZtIBeEFVX3lxTE4zMjZqYjF4aDJZLUo0WmcwY0M0VUZKT1JoeHRHZWdsbUl5V19QdV9OekpGdkQ2Y2dNRlFpOTBFLW16M19rbWhCeGpLa0JMUHJCQVNGRDZXc000Q08yb09vWXNmaUlSeThMQ2JOWm42MHFXdGVJWVk1Zw?oc=5",
+      "pub_date": "2026-12-08T14:01:29+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mYjFkNmJzbkljcFVzZXJVX3ZmYW9qeHVTd1pOT2NGTGNNcVExNFVZZktfVmtQLVlzNXoyWXhDcjF4MG0yRnU0aHVOUmkwOHJfR1lLakZRMXV4TjZ2aV82T9IBeEFVX3lxTE9SQklQRS15SUpqX1BYU0g4cU0zQkdydjdEMW8wRTQwdVhKam9IdFpkcktNcUxFcnU2NV9MTUZJZHZmc3lfR0JhTE9DVlczcG0tMUZET1Q5dW5ibUhHUEtuWEVUWGZLdUJRelcweEp1V1FPWWI2VkRzTw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Meta’s Muse Now Lets You Talk to Its AI Through Apple CarPlay",
-      "source": "iPhone in Canada",
-      "pub_date": "2026-12-08T04:59:35+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5paWlxWWVRQy1xTVFVM2RQMGJJcUNQMXdiNWs1UEZEdmdQQWdBcWhOY3BjN1o4YmJpYXFoRFJqTS1JakJ3NTFyNU9FNjVuTTg1ZmphQzc5bmpQaHpXbFI5b25KQ094bDlXNG4wWERDbFF0ZWc?oc=5",
+      "title": "식당 예약부터 쇼핑·일정 관리까지… ‘AI 에이전트’ 5파전 불붙었다",
+      "source": "천지일보",
+      "pub_date": "2026-12-08T13:29:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jS0F3Sy02OEVmSHVxb1lSaUxsN0licWdWR1FjMFI2ZXo1THhBQlZrZG82X3Y2SGVkNmNkb1V4eXZlRnJNWFY0TUNMMm5NczZiR0JYd2tKX3RYZm5RbDF3TTJ1VHdHMnpfZVE?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "더플레이토, AI 비서 ‘티로’로 업무 생산성 혁신… 공공시장 공략 본격화",
+      "source": "테크월드",
+      "pub_date": "2026-12-08T12:54:29+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WSkdlT0FQQURHOV9rX3BacFB0VUNCMkpCZHdoZEZFaUhZZ2QzOTFCdzRWOU1mR2VpY0lTU014UElveUVFZ3Qwcmg1aDJsc3pacWNJZ3o1bU9Dd25vMUN5YkxKdFRFbXBr?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Meta Stock Rises 4.0% on EU Launch of Muse Agent (Dec 7)",
+      "source": "Gotrade",
+      "pub_date": "2026-12-08T12:15:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91MVNvMVl2WmQtV0dXRHNYcTdBcmhuc19ORmdYZlVrYUdwcWhHLVk5V2pXX3pxaUtqOGZNOUV1cXN1X1E4bWpPUE54S0dBVE9mOWhabGtnOFExSHFIYTY1TGJXd0w3N1FrdHRXMlUyWWhJMmdTRVdOblNabDU?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "Shopify gains as Meta’s Muse expansion puts AI shopping in focus (SHOP:NASDAQ)",
-      "source": "Seeking Alpha",
-      "pub_date": "2026-12-08T04:11:50+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWhBYXlyNkljV3QxM2dQcWpqOHF2T1ZsUmNGTndVRXcxY2lweFYtUHdROTcwUm56Wk9PTzY0VGJiV05kNlRKY2xWckxLTElRYzMwY3B5NHVsRjZmbS1iVmZtMXg0V2ljU0pYQzV5amdYMkdQN1B2QlQ5ZHhRSGJON0Z2RzM5N21GN3pRY2pYeDh2WVRuUkhOYmZOX3VYVHJQclp3?oc=5",
+      "title": "AI 비서 시대, 기준·경계 설정이 관건[포럼]",
+      "source": "문화일보",
+      "pub_date": "2026-12-08T11:55:18+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lOW1WbXllSEZSM2c5WVFVTjdvdERDOVNQclc5RGJYSUo3dEU1MWZoNHFidEhzb0xLemRkTW9uT21UVDlkSzFyLVgxcjZkVEhX?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "은행 AI 비서 차단, 캐나다·미국·영국 12곳이 막은 진짜 이유… 에이전트 결제 수수료는 누가 먹나",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_date": "2026-12-08T11:51:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc180WVh1RUlKLVlsOWVRYlRqUVpTRnhkU2JzemFXeU05QUJnYi1WS1dKc3hObFg1cXNkODNZTlJ2cVpadl9SVDVLSV9NdnJRY05mUWZUTzN2WnlWM2o4eFNXcmY2dldpbEJtUnBIeDlfTDFkaG51QzZnOGpuT1Jyd0FTb2p0c2tSVmhSWWdtZnU3UWct?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "피클은 안 되고 '모두의 AI'는 된다?…AI 비서 경쟁 새 변수",
+      "source": "딜사이트",
+      "pub_date": "2026-12-08T10:53:52+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ydmpNbGVEV1ZlRVE0ZEJVdkJ4bjA4X09VVUpjVmNYWGtleXdORVRneGpTbmNRYjlKX3VwVWQ4MzV5Q1VUclJaRXlnOWJUdms?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Meta’s Muse joins the CarPlay chatbot carpool, 9to5Mac reports",
+      "source": "Digg",
+      "pub_date": "2026-12-08T10:36:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE81MWVpOUhEUzlxYnlZQUotdlFET0VjaTdoSGJqUHNqVms3dmpTdjFMWGhSTk81bXVhWGVXazExYmZfM2ZB?oc=5",
       "lang": "en-US"
+    },
+    {
+      "title": "[AI 트렌드] 식당 예약부터 장보기까지…개인용 AI 비서 '춘추전국시대'",
+      "source": "파이낸셜포스트",
+      "pub_date": "2026-12-08T10:30:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LOWNaRGo4TEVQMF9DbV9LamlqdktPQ3R2MzBxMm9aWlJ3eU9KeEgtTm1kb1poeHRGZ2JYQW13eFlRaDcyUTl6MVZsdUw0SzNZTUx0dXRWQW82UlM3VXY0R014NklKYTFDZzVaalZwX3F2UkFt?oc=5",
+      "lang": "ko"
     }
   ],
   "news_count": 12,
