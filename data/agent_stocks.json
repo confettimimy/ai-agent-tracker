@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 09:03",
-  "updated_at_iso": "2026-12-09T09:03:34.684667+09:00",
+  "updated_at": "2026-12-09 16:03",
+  "updated_at_iso": "2026-12-09T16:03:39.300993+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,6 +642,20 @@
   ],
   "news": [
     {
+      "title": "AI가 대신 예약?...여행사들 “사람이 직접 하세요”",
+      "source": "매일경제",
+      "pub_date": "2026-12-09T14:03:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CZzdaeGtMVGlQOFVmZW9TVlQyUkNzd090cmYxR00yNmlkR01PU2VQam1nTGRYckZXanZIa3l6X2JJVUtRZVE?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "문 열까 걸어잠글까…AI 비서에 고민 깊어진 플랫폼",
+      "source": "헤럴드경제",
+      "pub_date": "2026-12-09T11:26:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQVlFNczlSS2JRei12amFRUmRTWnRBWWludkxfOHBUaDkweE94SmdQb2xiaHg4NV9BZFFfeXhEMXRSbVdLOWxxYnhVNG80bjNLZ21uSTBuTQ?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "[AI 모닝브리핑] AI 에이전트는 ‘내부자 위협’…MS 사장의 경고",
       "source": "코인리더스",
       "pub_date": "2026-12-09T08:02:43+09:00",
@@ -653,6 +667,13 @@
       "source": "조선일보",
       "pub_date": "2026-12-09T07:07:38+09:00",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGhvUGM5QlEtajlLc0h4eUdhNXI0eHlRTHBzdm55cFlkQWg5WUlSOTlFenZsUkNFQUVkLTloR0ZJMGdwNTZyWnVjQmNxZHZobTlNTXR4VUxkVGFiVFNRUzIxTktQYWc0ZVJrSWgtWFlFYzY4WEJ1N3NZTURtYXBucXZVWQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "내 AI 비서가 계좌이체 잘못하면 누구 책임일까? [이런뉴스]",
+      "source": "KBS 뉴스",
+      "pub_date": "2026-12-09T06:08:30+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByVmRIYjQySG9uVkZVZG4tZW4zaHhWakp5VVRTNE04cE9DSWNnLXpUd0hYM0dRYW9yV1JvWU9STlVWQ1ZpcGg2VUlzUGpxM2JWV25JcXAyUnNpU1E?oc=5",
       "lang": "ko"
     },
     {
@@ -670,13 +691,6 @@
       "lang": "ko"
     },
     {
-      "title": "내 AI 비서가 계좌이체 잘못하면 누구 책임일까? [이런뉴스]",
-      "source": "KBS 뉴스",
-      "pub_date": "2026-12-09T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwQ19WSElNcG5YSTZYbHJaZGk1VVZfMTBrb01HMS1LWlV4VHJMbDBadkF6WWJyQ09DUW5fYkhyMlRlOGlXOXZjb253dVpydWZGeXUtZ1N1X3lYdXQxNE5TcWpYc1RYQQ?oc=5",
-      "lang": "ko"
-    },
-    {
       "title": "AI에 뚫린 금융 보안…AI 비서는 괜찮을까",
       "source": "경향신문",
       "pub_date": "2026-12-09T06:00:00+09:00",
@@ -691,13 +705,6 @@
       "lang": "ko"
     },
     {
-      "title": "캔바 “AI 이용자 8000만명 돌파”… 디자인 AI 비서 ‘코라’ 출시",
-      "source": "Chosunbiz",
-      "pub_date": "2026-12-09T05:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWEg2NHlPS3A4eG43bXRwb25aQjg3T0Q3V3hnNWRuMVJfX3Q2T1IwTmJXLWlOS1doWlhFbUdxTlFmeG1XdXFrQTJab2VNMlFRWkctQnI2NUZYaldieDJ5ZFFSbm9PQU94QTYzUThMa2FkRVVzZENoRDluLTQ5Si1CWld30gGWAUFVX3lxTE9tMHQxQTZ6ZndYSTd2cTR2T3V0TmJ3WDNBS2swWWZyYzJNN2VUNHh2YTltT0tkbGVwc25YZE1yV3BURndnTEx0aGtYNjF5VVlKMm9NYWxDbnNsUWpZVDVFSG9EYThfS2QxRkJneGFEQmRhOWRrZkcyWXFaZUx6RVJzSE5NaVBpcmZSazZlN1VLd1ZfZTB5UQ?oc=5",
-      "lang": "ko"
-    },
-    {
       "title": "Meta는 유럽에서 AI 에이전트의 확산을 주도하고 있습니다.",
       "source": "Vietnam.vn",
       "pub_date": "2026-12-09T04:05:04+09:00",
@@ -705,24 +712,17 @@
       "lang": "ko"
     },
     {
+      "title": "How Meta Expanding Its Muse AI Agent Is Creating a Win for Shopify Stock",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-09T03:46:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa1BqT2x2SHNXbXJ2aDV1X2lqYm42djc2OWx6enI5M2hUSllfMlhpWURLdVBwMU5LTF84SU11SU1XS3EwQS1odXdLRDZDNHNzQzJSMlptRzQ5N3lZTlFGa2c2UUFfVm44d05ialFmeFdpaEpiaU5wR1RQZzRKbGQwa1RfUGlPRS1ZZThkWlZPNlVGanJZOU1v?oc=5",
+      "lang": "en-US"
+    },
+    {
       "title": "Meta Stocks Climb 3.98% as Muse AI Agent Launches Across the European Union",
       "source": "TradingView",
       "pub_date": "2026-12-09T03:37:14+09:00",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNamVvSWJmYVZRQURQeW53WkczalpCZDJFSy1UTTNIWVpyQm54VVJMckYzbkpObk5Cd3NOQXhuU0d0c1U3ZGhKWkNDbE9tWEwtZ2NaWWwxaHBEQ2dkQ3dad29SU0NYYmY2S0xTcEdVVHVSTURyb0dvUVRwVFFGbksxUG1pNlR4YU1GUzVIS1ROVWxXamROZVlxaXJjdFlzWHlYRFFnbWd6NFlaT2RMckhOQ2hJQkhxS1ZoNTdVYkxHRy1tUlYtYWRURDBXa0V1RzA?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-09T02:30:57+09:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQl9nNkNsMUtVbVpxT0VPTC10UGk3Y1pBSngxRHZ4WjJNdTJOVEJLbTE3clBLTXJURU5qZkU5N2NjcWx0Q285bzhYeURyalprQ010eDNrVF8tbkIzcTI3RGZPVjRsVEhIdFlfcEw3V1BGSEw2aE9hdGs4cEs1ZTlHcFgtMG1YQ3FNcVJ6blRrbTh4dw?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Meta’s Muse AI app reportedly links with DoorDash for food orders, Grubhub unconfirmed",
-      "source": "Crypto Briefing",
-      "pub_date": "2026-12-09T01:53:39+09:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03WVZ0azA3Qzk5bGYtUS16YUxJOUc0REhnNE1VVlZldEFzRnJUcU9FTGNVdmRoenRHcFdyc3QzMXZBMDVXOURnUENpVHB0V2hwWC1HenhkZ201RWNPUjNsMldwelBydDRUVUxlbjZPcmkzMHgwS0EwYw?oc=5",
       "lang": "en-US"
     }
   ],
