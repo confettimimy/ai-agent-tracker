@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 09:04",
-  "updated_at_iso": "2026-12-11T09:04:35.803920+09:00",
+  "updated_at": "2026-12-11 16:04",
+  "updated_at_iso": "2026-12-11T16:04:38.772537+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,88 +642,88 @@
   ],
   "news": [
     {
-      "title": "구글 메시지에 AI 비서 '인스팅트' 추가, 미국에서 문자로 대화",
-      "source": "디지털포커스",
-      "pub_date": "2026-12-11T08:45:54+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcEhocVdPQzE1aUJ2ajdWMk1qUG1WckVGV3E3c3RacE5mbjhKX2gxdTktUGJjc3lqX0FiWnZ6VDJPenJhWExVMmd0cld4ekxIM2ZGRi1jOWlVVHhZZFZYQ0kzRm1KX01zZl9reDZXV1I?oc=5",
+      "title": "[규제·플랫폼] 왓츠앱 경쟁 AI 차단 혐의…영국, 메타 정식 조사",
+      "source": "코인리더스",
+      "pub_date": "2026-12-11T16:01:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CZ0E3LWowaVphMmliMUtpdWJfUThhZnFMOVYzWE5KZ09LTk0waTVWWkVvemhxSHRoeVBVSS1SSDlwWHlFcWt4X3hB?oc=5",
       "lang": "ko"
     },
     {
-      "title": "“뮤즈·닷츠로 헤쳐모여”… G마켓·11번가, AI 에이전트 합류 승부수",
-      "source": "이코노미톡뉴스",
-      "pub_date": "2026-12-11T08:13:06+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mN1BRME83bW8xMDZxV1V4SDJHaTVHdXg1eFJxUlhKTnE2M0RQeVRULXFtUmNuRDYzcDZoZ1VzWEtWT0ZPZEpiaHNwNVVtZERnclZhYi1hb01fWTIybFNqU0VDc0p3R3BOdjFmcnRn?oc=5",
+      "title": "한컴, AI 비서 넘어 'AI 조직'으로 글로벌 시장 공략",
+      "source": "위키리크스한국",
+      "pub_date": "2026-12-11T15:59:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oRHNnQnVzRHNIOEJ3azZLTXM3YkM4dFlzcVRJWlhLYWxWMnA2NWp4WTZhMlFTdG1CSXpHNzZ0dDFqV3ZKQ2w4TXVfQXcwVWtlMWpGWm5MOE9iZjQxYlVvYk5td1VwQkNydHRJY29ZUQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Meta’s Muse AI Agent Takes On Ads & Marketing For Small Businesses",
-      "source": "B&T",
-      "pub_date": "2026-12-11T08:11:59+09:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeU9HWkFyTUYzckkxOHk3RmRubWdZeGswUWJLekpmYlpXbmN2MWVSa1pYSXZlbGE4UVZ5b2IyelROdUZEb0hFWk5YdWR1aXBwWFMya0tsdlFoOHI2c1NmbGhmRjI0N0UwbGRXS3NRYUtQU0ZsRkVmQ3hVMlRhMnN1ZGllYU5ZR1lELWtodDNlemhtYVMzVjNMUlg1Z00?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "메타의 개인 AI 비서 '뮤즈(Muse)' 한국 정식 출시 — 무료로 어디까지 되고, 지금 당장 꺼야 할 설정은?",
-      "source": "AI 코리아 커뮤니티 뉴스레터",
-      "pub_date": "2026-12-11T07:03:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ2lJbWVMamlKSnZZNUJTSTc4YVQ5OVRHNFNHdWdibWJGVGotdWtiZVh1U3JYS0RySmlqNmRpNmY2RmlSd2NxcnJ0SWRiQ2pkbFpaSVdxNFV6ZmNieFFqTzNYRWhSZ1FsaW93NFJnaXBLRGoxRW50UVREM2J2cXdUN21lZVVVblJzYm5rMHJVTUcyVWZuUl9GcVJXMF8ycjZtS1pVdThOSnY2WE5MdVRudWo1bUk3ZGFEOG1JUHJ5anN3MkZmd1JUeUdKRkRYM2pzTWdJclV4QzBJSnM5UWR1RnhtLXZWZTJwY0E?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI비서가 물었다 \"대출 되나요?\"…대리 상담 급증에 빗장 거는 은행들",
-      "source": "뉴시스",
-      "pub_date": "2026-12-11T07:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RUlpXVURnTWd3M253UHFFLVdENmxiLWpJYTQ4QVN6aXdKcnpKUWlaelBqQlMtRGdrQUc2Vy1LdGtVcVFzaXJYNmpsUzNoTk9qYnVEZ05KZXd3WGl3elc5T9IBeEFVX3lxTE9XWkFVZXkzV2YwaXhGN0ZpOTY0ODUzUnRuRUk4OGdUeGlrWVpEcE5kdG84eE1rLTBJbHpleXRUNHJSTDlpWmNBeTg2am5lMk1pRExFN3M5bFhIV1hzdV95elJSVkFteFlKemZxZ2ZHNkRzcnhYa2dxUA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent",
-      "source": "Unite.AI",
-      "pub_date": "2026-12-11T06:40:04+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2w3UUEyZkxYeWU5bmZIcGdpYjBhREpPMFNHQXNvWExOR18yV24tTklkdVRnYV9ScVY5UHJrSWNqdkVHOGFaZmVQR2FTUFV2V3NVZ3IweEZ2TzRhSUpialJnd3R0NnB5eFlxOVdZeFl6WUhNZkZDV0VoaTVQeGV4VnAwVHp6aFNscDVpSUFn?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "[Pocus 심층 진단 기획] '피클'에 맞서는 메타 '뮤즈' 한국 상륙… AI 에이전트 실전 활용 가이드",
+      "title": "[특별기획 2 : 이용근교수 컬럼] ‘답변하는 AI’에서 ‘대신 움직이는 비서’로: 한국인의 일상을 파고든 개인 AI 에이전트 ‘피클(Pickle)’ 완벽 해부",
       "source": "패트론타임스",
-      "pub_date": "2026-12-11T06:32:19+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83N3gyNHAyeFU5SU1pb3JWaUJiZHEwelV4SF8wWHVuNlNoeVViZTJWTDRoS1c4R3FkRkFzbWREaXhrMHJGR1g5ZGUwdi1VYzdWMDJV?oc=5",
+      "pub_date": "2026-12-11T15:36:29+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94OHVwakpxNFh5ZU1fZDNQREdfa0xSN3p1OXRLaml0RF9leFYxeTVlTk1rWmRFNjk1cnZ3UkVQV3NnR2RLeTZ3OW1tME94eHJGWE53?oc=5",
       "lang": "ko"
     },
     {
-      "title": "고객센터 대기 대신 AI가…오픈AI ‘닷츠’ 전화 기능 시험",
-      "source": "서울경제",
-      "pub_date": "2026-12-11T05:41:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1idFFrVWFJSlkzWEI3Znc3R0pnbng1LXVtNUlQQVI5WTJRdl9RZnJnZUl3UVBiZUZxdDV6b0NJQlU2MThBR3dBTkhYcHA4Ym01aEHSAVNBVV95cUxPRzlTR19DZWFGUnNrci1NTmduOFJsby1OTlJWV1MtQmw0Q0ZpcjZTeWxoYmZVR1ViSnhXMy1ScWxxNWRYSmN1UGlzSDZtcWJaR2ZJRQ?oc=5",
+      "title": "메타 '뮤즈' 첫날 27만 명 썼다…불붙는 AI 비서 경쟁(종합)",
+      "source": "뉴스1",
+      "pub_date": "2026-12-11T15:34:15+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jSnVpN3EyMWtLZkRsMnppSWFRb0EydnJidFJEb1JsdkhwV09SNDVYa0w2MXFmSTYzdVFGLXpxR0VsbW1ocTF1WmZraDAxa3Q5VVg5M1dRU0dqdU5fUVozUGVRYUFxTkRp?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Adobe Connects Photoshop, Acrobat to Meta's Muse Agent in U.S. Launch",
-      "source": "BigGo Finance",
-      "pub_date": "2026-12-11T05:05:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aR1Q0VkdyZTlCekxkdDk5YmtUN1ZHMkNncS1jaUhWMmhuRjdoQnlNTGhRcDI4X0VYXy1SX3phdWZxNWNzQlI4QTk0R3FYYmlyb2JOcEFMU05XbjQtRFhQa0hRd2FsSzFjeHNaRjhOVUVnMzl5SXc?oc=5",
-      "lang": "en-US"
+      "title": "[AI 트렌드] AI 비서 피클, 네이버와 쿠팡은 왜 막았나",
+      "source": "AI 매터스",
+      "pub_date": "2026-12-11T15:27:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yUVJPUi1EeDBQbllOVGtXV0RfNHItUEMtMTR4MFR1MkRLMHpleEpZQmR1b0k2UjdSZjA4YUcwN2dSZllNVXA4UjJiSGpDeFoxemhncA?oc=5",
+      "lang": "ko"
     },
     {
-      "title": "Adobe Announces Integration With Meta's Muse AI Agent",
-      "source": "Engadget",
-      "pub_date": "2026-12-11T04:45:22+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTRtRkpGS3pmNFg2Umd0SEQ4UUdHM29sWm5oTmtzOF8tR2o2VWVNYXFkakRlVjc5NkdLNklsUUhXYzBsRWlFT2NuQlg3bG4tdXpwNVg1RUlrcG5mS3lfRThkNXRycDNLQnBERGlhUzNkWU40emcwTUdiS2lVUUhRTk1pem9scmViWm4wS3g3aw?oc=5",
-      "lang": "en-US"
+      "title": "메타 ‘뮤즈’ 첫날 27만명…AI 비서 주도권 경쟁",
+      "source": "OBC 뉴스",
+      "pub_date": "2026-12-11T15:27:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWVpId2hEUGFFVVVxdkl5eXpRcDJuYU9maUNRenF4OG9KZV91RU85eTdBTnZSZ2RhcTNwcGxORGxscjQ4SG5JR2F4bS1uVTcydW1sOVBaejIwei1sYTdNdkJHcHZUb1NKMmc?oc=5",
+      "lang": "ko"
     },
     {
-      "title": "Meta Muse and personal AI Agents raise data control concerns for businesses",
-      "source": "Lehigh Valley Business",
-      "pub_date": "2026-12-11T02:48:04+09:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CeWExdzR6SWVYQnlZemZFMFQ1Zk5fNnZkaU1Hb3lwdTVDMW1nak1uTGQ5aDFEbmtSMVFYMm1kbl9xeElFamM0NDZCcFM2TzNQZUxUY1RxSDlEanB1Q1lmckhsSUtUMU9RX0M1SjRiMXUzVGxCVlRzMg?oc=5",
-      "lang": "en-US"
+      "title": "한컴, AI 비서 넘어 'AI 조직'으로…팀장과 직원 12명이 움직이는 노마디안",
+      "source": "이코노미사이언스",
+      "pub_date": "2026-12-11T15:04:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJcWxZbXBuR1ZJLTVETFdzdk5manBXX0R5YzZIanZRQXlOTVZvakpfbnR4ZkJsNVRKVktDc2hqUE9BVkhLajdSYjg4TWtJNk5VVjBzLTF0Rk9WMGpURGxXUGFILWw0VlRXcDhLRnBRUQ?oc=5",
+      "lang": "ko"
     },
     {
-      "title": "Meta's Muse AI app gains momentum after EU expansion, Jefferies says",
-      "source": "Yahoo Finance UK",
-      "pub_date": "2026-12-11T02:48:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLLVAxN3d4VC1KanloQzEwRmJtbXh1ZXpBMVVVeUE4NDZRN3VzNjBsa3NCUW9yQXpEaFlNeXF2TGZ2WllYUzJmS1FCYnlTVWlCVkQ3ZjltdmNtaks0RzlfWG9rUDgwbFN4SlBid3I2b3BYOEF5ak93aGE4SlY?oc=5",
-      "lang": "en-US"
+      "title": "[특별기획 I : 이용근교수 컬럼] 오픈AI '닷츠'·토종 '피클'에 정부 '모두의 AI'까지… 2026년 12월, 'AI 비서 봇물 시대' 본격 개막",
+      "source": "패트론타임스",
+      "pub_date": "2026-12-11T14:00:06+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mYkVFN2xjRXBTWUFfbElEcDRYT0NUcnd5TVgzWGZqcG9obnFqdDF0RVJVTGM5a01aYUZmUnJyeXBValFtWmJ2UEhtSG5XTTN6SDlR?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "묻기 전에 먼저 챙기는 AI 비서…'알아서 말 거는' 시대 온다",
+      "source": "뉴스웍스",
+      "pub_date": "2026-12-11T13:58:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yNHRIamYzYjF2VXNtNVZIVi1ndXRIMHNsWk1FVWs4Z0hpM3ItbWdVN1ZEcWJBWkg0U3ByRzVqbkRjS214T3FKWGg0QUNDbFpOejlYcExTVmdDb0dpeDE1eXktVzdhVXFPU3pwa2Vuc9IBc0FVX3lxTE9WeVJYR3JRM2RadEtLdktVV2dKUG1qNUxxLWkzWGRSU0MzTm9YN2xnT1pLTmpyRGJxMTdQZHRhazA1bWk0MUNvTUZndWYxZHgwTkQ4YXBVME11OU0wOWlrTFB3eXdQQjZTcVk1U3Jqa2lCTHM?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "오픈AI, AI 비서 ‘닷츠’ 이용자 대신 전화 거는 기능 소규모 테스트",
+      "source": "위런치",
+      "pub_date": "2026-12-11T13:27:10+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BcEp5MFRnM2RtU2g3MUFkOVZWUkFEejFHdzZDU2ExSVdCaFozYzdOM2RNZmx2UjREQ3gyaVFuckF2YUxfU0dUZDBMb01lLUhyaUxjYWY0a3kzVFNZaDBHTFRUZFU?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "시키지 않아도 보고서 뚝딱…앤스로픽 AI 비서 ‘클로드 듀엣’ 출시",
+      "source": "동아일보",
+      "pub_date": "2026-12-11T13:27:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Qd3NjcHl5d01ZLTcyOG52M0d0TV9xZ3p4bTR1ajJleTRYSTlEWEVqTmxFUzhxZTdKTGVWb0FlWkNHMVQ3TFloOXZrc2NjeGpNaVRiLW8yR0x3ZFo3VVlMQ1pwcm90MmNpYThGZGUzLXlJaTB6ZmfSAWZBVV95cUxOZ2YtNk1hLUJyWHZTTk1KU0dMaVNXV294Y3cyVHhkZzg2VUhqdUw4Ykk3UWhMcWJwQXFlQmVzQ0ZGVHpTbW90RzVrU3hSTzFUWkZXMzZ4RmVmWEo1NkdGZHU5WERYVUE?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "클로드 듀엣 한국 정식 출시, 뮤즈·닷츠·피클에 네이버·카카오까지 AI 비서 경쟁",
+      "source": "플래텀(Platum)",
+      "pub_date": "2026-12-11T12:17:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OWGlzOHExUk1nSzNwTF8wSy1IbkFxZDRuQjhDV19YSkVncG9haUhzLS1uYnktNF9VRVdKb1QwcjNQTjJ0QmFNdA?oc=5",
+      "lang": "ko"
     }
   ],
   "news_count": 12,
