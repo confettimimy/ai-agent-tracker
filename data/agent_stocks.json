@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 16:06",
-  "updated_at_iso": "2026-12-10T16:06:17.096385+09:00",
+  "updated_at": "2026-12-11 09:04",
+  "updated_at_iso": "2026-12-11T09:04:35.803920+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -11,8 +11,8 @@
       "icon": "🧠",
       "summary": "개인 AI 에이전트가 살아 움직이는 무대. OS·메신저·검색에 에이전트를 심어 사용자 접점을 가져갑니다.",
       "count": 4,
-      "avg_change_pct": -1.66,
-      "avg_month_return_pct": -3.3,
+      "avg_change_pct": -2.67,
+      "avg_month_return_pct": -5.83,
       "up": 0,
       "down": 4
     },
@@ -23,10 +23,10 @@
       "icon": "⚙️",
       "summary": "기업 업무를 스스로 처리하는 자율 에이전트. 도입이 곧 구독 매출로 이어집니다.",
       "count": 4,
-      "avg_change_pct": -1.77,
-      "avg_month_return_pct": -5.85,
-      "up": 1,
-      "down": 3
+      "avg_change_pct": -4.07,
+      "avg_month_return_pct": -11.71,
+      "up": 0,
+      "down": 4
     },
     {
       "key": "infra",
@@ -35,10 +35,10 @@
       "icon": "🔐",
       "summary": "에이전트가 돈을 쓰고 회사 데이터에 접근하려면 권한·보안·결제망이 필요합니다.",
       "count": 4,
-      "avg_change_pct": -1.09,
-      "avg_month_return_pct": 3.11,
-      "up": 1,
-      "down": 3
+      "avg_change_pct": -3.2,
+      "avg_month_return_pct": -1.07,
+      "up": 0,
+      "down": 4
     },
     {
       "key": "compute",
@@ -47,10 +47,10 @@
       "icon": "🔌",
       "summary": "에이전트가 생각할 때마다 돌아가는 추론 연산. 칩과 파운드리가 가장 아래에서 받칩니다.",
       "count": 3,
-      "avg_change_pct": 1.6,
-      "avg_month_return_pct": -13.31,
-      "up": 3,
-      "down": 0
+      "avg_change_pct": -2.83,
+      "avg_month_return_pct": -18.6,
+      "up": 1,
+      "down": 2
     }
   ],
   "stocks": [
@@ -62,13 +62,12 @@
       "role": "개인 에이전트 'Muse'",
       "thesis": "개인 AI 에이전트 'Muse'와 메신저·인스타그램 생태계. 에이전트가 일상 대화의 입구를 차지할수록 광고·구독 수익이 함께 커집니다.",
       "currency": "USD",
-      "price": 651.17,
-      "prev_close": 660.62,
-      "change": -9.45,
-      "change_pct": -1.43,
-      "month_return_pct": 1.52,
+      "price": 649.34,
+      "prev_close": 651.17,
+      "change": -1.83,
+      "change_pct": -0.28,
+      "month_return_pct": 3.27,
       "spark": [
-        641.39,
         628.77,
         623.61,
         641.69,
@@ -88,9 +87,10 @@
         625.7,
         650.6,
         660.62,
-        651.17
+        651.17,
+        649.34
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/META"
     },
     {
@@ -101,13 +101,12 @@
       "role": "온디바이스 Apple Intelligence",
       "thesis": "아이폰·맥 안에서 개인 데이터로 움직이는 온디바이스 에이전트. 기기 교체 수요와 서비스 매출을 동시에 끌어올리는 구조입니다.",
       "currency": "USD",
-      "price": 352.27,
-      "prev_close": 354.05,
-      "change": -1.78,
-      "change_pct": -0.5,
-      "month_return_pct": 1.08,
+      "price": 341.43,
+      "prev_close": 352.27,
+      "change": -10.84,
+      "change_pct": -3.08,
+      "month_return_pct": -3.99,
       "spark": [
-        348.51,
         355.63,
         354.88,
         356.27,
@@ -127,9 +126,10 @@
         345.87,
         349.46,
         354.05,
-        352.27
+        352.27,
+        341.43
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
@@ -140,13 +140,12 @@
       "role": "Gemini·Android 에이전트",
       "thesis": "검색·지메일·지도·안드로이드까지, 에이전트를 붙일 수 있는 세계 최대 규모의 사용자 접점을 보유했습니다.",
       "currency": "USD",
-      "price": 282.54,
-      "prev_close": 284.55,
-      "change": -2.01,
-      "change_pct": -0.71,
-      "month_return_pct": -1.68,
+      "price": 271.98,
+      "prev_close": 282.54,
+      "change": -10.56,
+      "change_pct": -3.74,
+      "month_return_pct": -7.32,
       "spark": [
-        287.38,
         293.45,
         298.7,
         295.77,
@@ -166,9 +165,10 @@
         285.39,
         287.75,
         284.55,
-        282.54
+        282.54,
+        271.98
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
@@ -179,13 +179,12 @@
       "role": "Copilot·M365 에이전트",
       "thesis": "Copilot과 M365 에이전트로 문서·메일·회의 업무를 대신 처리. 사용자당 과금하는 구독형 에이전트 수익 모델의 선두입니다.",
       "currency": "USD",
-      "price": 457.89,
-      "prev_close": 476.88,
-      "change": -18.99,
-      "change_pct": -3.98,
-      "month_return_pct": -14.12,
+      "price": 441.6,
+      "prev_close": 457.89,
+      "change": -16.29,
+      "change_pct": -3.56,
+      "month_return_pct": -15.26,
       "spark": [
-        533.16,
         521.13,
         523.0,
         523.88,
@@ -205,9 +204,10 @@
         450.0,
         458.57,
         476.88,
-        457.89
+        457.89,
+        441.6
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
@@ -218,13 +218,12 @@
       "role": "Agentforce",
       "thesis": "Agentforce는 영업·고객지원 업무를 스스로 처리하는 기업용 자율 AI 에이전트 플랫폼입니다. 좌석이 아닌 '일한 만큼' 과금하는 모델을 실험 중입니다.",
       "currency": "USD",
-      "price": 174.77,
-      "prev_close": 183.38,
-      "change": -8.61,
-      "change_pct": -4.7,
-      "month_return_pct": -18.13,
+      "price": 169.42,
+      "prev_close": 174.77,
+      "change": -5.35,
+      "change_pct": -3.06,
+      "month_return_pct": -22.29,
       "spark": [
-        213.48,
         218.01,
         217.57,
         217.84,
@@ -244,9 +243,10 @@
         180.23,
         180.21,
         183.38,
-        174.77
+        174.77,
+        169.42
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/CRM"
     },
     {
@@ -257,13 +257,12 @@
       "role": "워크플로 AI 에이전트",
       "thesis": "IT·인사·재무 워크플로를 자동으로 처리하는 에이전트. 기업 프로세스의 '실행 레이어'를 쥐고 있어 대형 고객 이탈이 어렵습니다.",
       "currency": "USD",
-      "price": 83.98,
-      "prev_close": 86.17,
-      "change": -2.19,
-      "change_pct": -2.54,
-      "month_return_pct": -15.69,
+      "price": 79.95,
+      "prev_close": 83.98,
+      "change": -4.03,
+      "change_pct": -4.8,
+      "month_return_pct": -22.2,
       "spark": [
-        99.61,
         102.76,
         100.66,
         102.25,
@@ -283,9 +282,10 @@
         84.46,
         83.49,
         86.17,
-        83.98
+        83.98,
+        79.95
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/NOW"
     },
     {
@@ -296,13 +296,12 @@
       "role": "AIP 의사결정 에이전트",
       "thesis": "AIP는 기업·정부 데이터 위에서 의사결정을 대신하는 에이전트입니다. 대형 계약과 정부 수요가 실적을 뒷받침합니다.",
       "currency": "USD",
-      "price": 188.41,
-      "prev_close": 184.42,
-      "change": 3.99,
-      "change_pct": 2.16,
-      "month_return_pct": 11.6,
+      "price": 180.87,
+      "prev_close": 188.41,
+      "change": -7.54,
+      "change_pct": -4.0,
+      "month_return_pct": 4.91,
       "spark": [
-        168.82,
         172.4,
         171.58,
         167.99,
@@ -322,9 +321,10 @@
         177.92,
         177.56,
         184.42,
-        188.41
+        188.41,
+        180.87
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/PLTR"
     },
     {
@@ -335,13 +335,12 @@
       "role": "에이전트용 데이터 클라우드",
       "thesis": "에이전트가 일하려면 기업 데이터가 필요합니다. 에이전트 확산이 곧 데이터 소비 증가로 이어지는 인프라 수혜주입니다.",
       "currency": "USD",
-      "price": 292.24,
-      "prev_close": 298.28,
-      "change": -6.04,
-      "change_pct": -2.02,
-      "month_return_pct": -1.19,
+      "price": 279.39,
+      "prev_close": 292.24,
+      "change": -12.85,
+      "change_pct": -4.4,
+      "month_return_pct": -7.25,
       "spark": [
-        295.76,
         301.22,
         298.7,
         291.0,
@@ -361,9 +360,10 @@
         293.19,
         282.53,
         298.28,
-        292.24
+        292.24,
+        279.39
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/SNOW"
     },
     {
@@ -374,13 +374,12 @@
       "role": "에이전트 계정·엔드포인트 보안",
       "thesis": "AI 에이전트의 계정·권한·행동을 감시하고 차단합니다. 기업에 에이전트가 늘수록 보안 수요도 함께 늘어납니다.",
       "currency": "USD",
-      "price": 246.37,
-      "prev_close": 257.23,
-      "change": -10.86,
-      "change_pct": -4.22,
-      "month_return_pct": 9.13,
+      "price": 234.57,
+      "prev_close": 246.37,
+      "change": -11.8,
+      "change_pct": -4.79,
+      "month_return_pct": 2.41,
       "spark": [
-        225.76,
         229.06,
         229.87,
         226.61,
@@ -400,9 +399,10 @@
         267.31,
         245.47,
         257.23,
-        246.37
+        246.37,
+        234.57
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/CRWD"
     },
     {
@@ -413,13 +413,12 @@
       "role": "에이전틱 커머스",
       "thesis": "AI 에이전트가 대신 결제하는 에이전틱 커머스의 결제 게이트웨이. 자동결제·지갑 연동이 핵심 성장 축입니다.",
       "currency": "USD",
-      "price": 56.81,
-      "prev_close": 57.11,
-      "change": -0.3,
-      "change_pct": -0.53,
-      "month_return_pct": -3.35,
+      "price": 54.56,
+      "prev_close": 56.81,
+      "change": -2.25,
+      "change_pct": -3.96,
+      "month_return_pct": -8.27,
       "spark": [
-        58.78,
         59.48,
         58.3,
         59.28,
@@ -439,9 +438,10 @@
         57.51,
         57.84,
         57.11,
-        56.81
+        56.81,
+        54.56
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/PYPL"
     },
     {
@@ -452,13 +452,12 @@
       "role": "에이전트 결제 네트워크",
       "thesis": "에이전트가 카드로 결제할 때마다 네트워크 수수료가 발생합니다. 'Intelligent Commerce'로 에이전트 결제 표준을 주도합니다.",
       "currency": "USD",
-      "price": 439.72,
-      "prev_close": 437.47,
-      "change": 2.25,
-      "change_pct": 0.51,
-      "month_return_pct": 3.95,
+      "price": 430.51,
+      "prev_close": 439.72,
+      "change": -9.21,
+      "change_pct": -2.09,
+      "month_return_pct": 1.17,
       "spark": [
-        423.0,
         425.55,
         420.31,
         425.76,
@@ -478,9 +477,10 @@
         430.97,
         433.56,
         437.47,
-        439.72
+        439.72,
+        430.51
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/V"
     },
     {
@@ -491,13 +491,12 @@
       "role": "Agent Pay·토큰 결제",
       "thesis": "Agent Pay와 토큰화 결제로 에이전트 기반 상거래를 받아냅니다. 결제망을 쥔 쪽이 에이전트 시대에도 사용료를 가져가는 구조입니다.",
       "currency": "USD",
-      "price": 676.7,
-      "prev_close": 677.43,
-      "change": -0.73,
-      "change_pct": -0.11,
-      "month_return_pct": 2.71,
+      "price": 663.34,
+      "prev_close": 676.7,
+      "change": -13.36,
+      "change_pct": -1.97,
+      "month_return_pct": 0.4,
       "spark": [
-        658.84,
         660.73,
         652.6,
         661.19,
@@ -517,9 +516,10 @@
         668.06,
         674.55,
         677.43,
-        676.7
+        676.7,
+        663.34
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/MA"
     },
     {
@@ -530,13 +530,12 @@
       "role": "에이전트 추론 GPU",
       "thesis": "에이전트가 생각할 때마다 GPU 추론이 돌아갑니다. 에이전트 수가 늘수록 추론 연산 수요가 커지는 가장 직접적인 수혜주입니다.",
       "currency": "USD",
-      "price": 132.82,
-      "prev_close": 129.86,
-      "change": 2.96,
-      "change_pct": 2.28,
-      "month_return_pct": -21.36,
+      "price": 125.57,
+      "prev_close": 132.82,
+      "change": -7.25,
+      "change_pct": -5.46,
+      "month_return_pct": -27.72,
       "spark": [
-        168.89,
         173.73,
         166.19,
         162.85,
@@ -556,9 +555,10 @@
         138.81,
         130.87,
         129.86,
-        132.82
+        132.82,
+        125.57
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
@@ -569,13 +569,12 @@
       "role": "맞춤형 AI 칩·네트워킹",
       "thesis": "빅테크가 자체 에이전트용 칩(ASIC)을 만들 때 설계·생산을 맡고, 데이터센터 연결용 네트워킹 칩도 공급합니다.",
       "currency": "USD",
-      "price": 316.37,
-      "prev_close": 312.04,
-      "change": 4.33,
-      "change_pct": 1.39,
-      "month_return_pct": -4.7,
+      "price": 322.66,
+      "prev_close": 316.37,
+      "change": 6.29,
+      "change_pct": 1.99,
+      "month_return_pct": -6.53,
       "spark": [
-        331.98,
         345.22,
         364.36,
         347.01,
@@ -595,9 +594,10 @@
         317.18,
         310.22,
         312.04,
-        316.37
+        316.37,
+        322.66
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/AVGO"
     },
     {
@@ -608,13 +608,12 @@
       "role": "AI 가속기 파운드리",
       "thesis": "엔비디아·브로드컴의 AI 칩을 실제로 찍어내는 사실상 유일한 대규모 파운드리. 밸류체인 맨 아래에서 모든 수요를 받습니다.",
       "currency": "USD",
-      "price": 341.43,
-      "prev_close": 337.64,
-      "change": 3.79,
-      "change_pct": 1.12,
-      "month_return_pct": -13.88,
+      "price": 324.26,
+      "prev_close": 341.43,
+      "change": -17.17,
+      "change_pct": -5.03,
+      "month_return_pct": -21.55,
       "spark": [
-        396.48,
         413.35,
         405.49,
         398.73,
@@ -634,95 +633,96 @@
         358.41,
         340.8,
         337.64,
-        341.43
+        341.43,
+        324.26
       ],
-      "market_time": "2026-12-10 06:00",
+      "market_time": "2026-12-11 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/TSM"
     }
   ],
   "news": [
     {
-      "title": "메타 AI 비서 ‘뮤즈’ 손잡은 유통 9개사, 결제는 안 내줬다",
-      "source": "마이데일리",
-      "pub_date": "2026-12-10T15:54:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QYW9hUHBHdEN0ekVMZWhmaVg2amNJNkpiWEE2MGcxLTFPM09USFRLX3VJcHRMMXRyZEs2NVhtX3Jjc0pIQ0tIcUhxbFhoTnRKYmVmRDNyS2lLb3Z3ZHk4Yw?oc=5",
+      "title": "구글 메시지에 AI 비서 '인스팅트' 추가, 미국에서 문자로 대화",
+      "source": "디지털포커스",
+      "pub_date": "2026-12-11T08:45:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcEhocVdPQzE1aUJ2ajdWMk1qUG1WckVGV3E3c3RacE5mbjhKX2gxdTktUGJjc3lqX0FiWnZ6VDJPenJhWExVMmd0cld4ekxIM2ZGRi1jOWlVVHhZZFZYQ0kzRm1KX01zZl9reDZXV1I?oc=5",
       "lang": "ko"
     },
     {
-      "title": "메타 AI 에이전트 '뮤즈' 한국 상륙 : 쇼핑 플랫폼·여행업계·공공기관의 접근·응대 제한에 활용도 의문",
-      "source": "허프포스트코리아",
-      "pub_date": "2026-12-10T15:51:35+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kWWhZV3Bya1JVQndEYUFHTXZicGRPeF9TVEZFNjVHaUJOVjRHYU1OUGRRaExSQVh6Q1NrVU9zNEppdHdSbzNHWUlBVTUzdm1sNkJEcVotUQ?oc=5",
+      "title": "“뮤즈·닷츠로 헤쳐모여”… G마켓·11번가, AI 에이전트 합류 승부수",
+      "source": "이코노미톡뉴스",
+      "pub_date": "2026-12-11T08:13:06+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mN1BRME83bW8xMDZxV1V4SDJHaTVHdXg1eFJxUlhKTnE2M0RQeVRULXFtUmNuRDYzcDZoZ1VzWEtWT0ZPZEpiaHNwNVVtZERnclZhYi1hb01fWTIybFNqU0VDc0p3R3BOdjFmcnRn?oc=5",
       "lang": "ko"
     },
     {
-      "title": "피클 주도 韓 'AI비서' 시장에 뮤즈 상륙…네카오도 이달 출격",
-      "source": "연합뉴스",
-      "pub_date": "2026-12-10T15:25:30+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UcE9ZSXJFN3NWX1ZScEZ0T2YxMklUWjlFUHUyeC1oSWw2SFR2Zzg3QzRYbmdTQzZoeWdEUkQwakNKaGhNUHEwV0lTdUM5T1pkSVhPTnF4d0RfTFXSAWBBVV95cUxQN1I2aTR0SEZqOGwzTUtybjZrTGZKdDNoY3M0NXo1cUtrdW1ZSDFkWUVJZEJIc3FVeWRzdWh3RktBREFQSkZmWk9LRGVUQmg2dzNnT3VwNGJDNldPV1d5TkU?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta's Muse enters Korea as AI agent race heats up",
-      "source": "The Korea Times",
-      "pub_date": "2026-12-10T15:24:03+09:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmgwQzM3WTV4TmJDMFRURGRocC0wZk1ZdHdsMWlmZ0dwdmdaWU0zTmZ5MnZXeDJKbWJIMDFUVDZ3WkJjY0hfZjM3UEJyWU1NV0NBNDlPdlBlVG5KRUEtX01XZ3VURXlRcUJkU0JHd3FTTUdKcm0wNTJTTlpaTVVJU0w0Qm4zWDFBZjdJVnowY0dXaUktVU1CWTBMVVhpQ3FOWkJBbEdKci1CbkJuLUHSAbMBQVVfeXFMT2NweWdXUkJuZ19HZ3d5ZXlEN01XVXVPekJ1QV9xZzd5S2hQRlhObmRpR0tFSVZiVDFKU0JJOWotR0dsMWczVFljQkNvWjZHSFlPb2JmSVZORWRhWWgwS0R0SUFtVHhuaV9VMXFBMG9NVklhOUltYWVYRDdLS3VIbDJlSkdyY3hnUnpMLU9HOE5YVWU4LV9kZnB4amtDaV92YnRtTDM4NTdIUmJXd3NQM2pWVnc?oc=5",
+      "title": "Meta’s Muse AI Agent Takes On Ads & Marketing For Small Businesses",
+      "source": "B&T",
+      "pub_date": "2026-12-11T08:11:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeU9HWkFyTUYzckkxOHk3RmRubWdZeGswUWJLekpmYlpXbmN2MWVSa1pYSXZlbGE4UVZ5b2IyelROdUZEb0hFWk5YdWR1aXBwWFMya0tsdlFoOHI2c1NmbGhmRjI0N0UwbGRXS3NRYUtQU0ZsRkVmQ3hVMlRhMnN1ZGllYU5ZR1lELWtodDNlemhtYVMzVjNMUlg1Z00?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "‘AI 비서’가 대신 건 전화…이용자 편의 뒤에 놓인 수신자 피해",
-      "source": "테크월드",
-      "pub_date": "2026-12-10T15:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IRS1lSlU3a1N0Y2Rka2pWRi1EMWxYd291QzNNTXQtandSdUVNbjJaWU5SOW5iYnR2QmtVR3hCeXVac2ZUanVMdHZNeVBBVlpMVnlUSGVoOEFQV2FWRGRwYlhzVUdFeEFN?oc=5",
+      "title": "메타의 개인 AI 비서 '뮤즈(Muse)' 한국 정식 출시 — 무료로 어디까지 되고, 지금 당장 꺼야 할 설정은?",
+      "source": "AI 코리아 커뮤니티 뉴스레터",
+      "pub_date": "2026-12-11T07:03:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ2lJbWVMamlKSnZZNUJTSTc4YVQ5OVRHNFNHdWdibWJGVGotdWtiZVh1U3JYS0RySmlqNmRpNmY2RmlSd2NxcnJ0SWRiQ2pkbFpaSVdxNFV6ZmNieFFqTzNYRWhSZ1FsaW93NFJnaXBLRGoxRW50UVREM2J2cXdUN21lZVVVblJzYm5rMHJVTUcyVWZuUl9GcVJXMF8ycjZtS1pVdThOSnY2WE5MdVRudWo1bUk3ZGFEOG1JUHJ5anN3MkZmd1JUeUdKRkRYM2pzTWdJclV4QzBJSnM5UWR1RnhtLXZWZTJwY0E?oc=5",
       "lang": "ko"
     },
     {
-      "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'",
-      "source": "AI타임스",
-      "pub_date": "2026-12-10T14:56:08+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92d20xZU1pcnhldFBLbGoxRHhJc3cxRzA1WkhJVzBpYlFtNW02YWxYUEQzeG5xRUpIOE5xSW1PMi1UbFFnbXY5UkFsRlZiM2htc3g3QnNGNlZXN1A1TV80dDRMS0N4WXN3ZHc?oc=5",
+      "title": "AI비서가 물었다 \"대출 되나요?\"…대리 상담 급증에 빗장 거는 은행들",
+      "source": "뉴시스",
+      "pub_date": "2026-12-11T07:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RUlpXVURnTWd3M253UHFFLVdENmxiLWpJYTQ4QVN6aXdKcnpKUWlaelBqQlMtRGdrQUc2Vy1LdGtVcVFzaXJYNmpsUzNoTk9qYnVEZ05KZXd3WGl3elc5T9IBeEFVX3lxTE9XWkFVZXkzV2YwaXhGN0ZpOTY0ODUzUnRuRUk4OGdUeGlrWVpEcE5kdG84eE1rLTBJbHpleXRUNHJSTDlpWmNBeTg2am5lMk1pRExFN3M5bFhIV1hzdV95elJSVkFteFlKemZxZ2ZHNkRzcnhYa2dxUA?oc=5",
       "lang": "ko"
     },
     {
-      "title": "메타 AI 비서 '뮤즈' 써보니…시키지 않은 일까지 챙겨주네",
-      "source": "유니콘팩토리",
-      "pub_date": "2026-12-10T14:54:34+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAta2Q1T2Z4OXA0bE85UXZJVEFQYWFBQ013OVdBOWtRTVZSMmxBZjR1WHMzNDQ0Y3FLVDk2UlZUNTAxYUZ5RXh3NjNjdmlVSTRLU1J4emdfOUpOQlU4djEtTFcxWERtUDY0OVJPeA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta’s Muse AI Agent Lands in South Korea, Handling Tasks on Request",
-      "source": "파이낸셜뉴스",
-      "pub_date": "2026-12-10T14:47:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zSE55SmR0ZmtyNEJELTNzNDZtamZERXEzZ2ZGeTlIQWJDVDNXckU2QTJ5eTFveWVWUGpSTElwaFFlZ0dvaHJOWVRQdnhqRXVMZlZOcnlZbGQ?oc=5",
+      "title": "Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent",
+      "source": "Unite.AI",
+      "pub_date": "2026-12-11T06:40:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2w3UUEyZkxYeWU5bmZIcGdpYjBhREpPMFNHQXNvWExOR18yV24tTklkdVRnYV9ScVY5UHJrSWNqdkVHOGFaZmVQR2FTUFV2V3NVZ3IweEZ2TzRhSUpialJnd3R0NnB5eFlxOVdZeFl6WUhNZkZDV0VoaTVQeGV4VnAwVHp6aFNscDVpSUFn?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "AI 비서 전화 받은 쪽 피해 38%, 그중 64%는 이용자 지시대로 일하다 발생",
-      "source": "플래텀(Platum)",
-      "pub_date": "2026-12-10T13:45:41+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DX1BNeDJsR3ZCNmNtNmRXLXhBOVd5cGt5VXBwMzFXc0hROHVGRXpMcFc4ZzMwREdBMjJjVkFhUFk0LUFNcXFUdQ?oc=5",
+      "title": "[Pocus 심층 진단 기획] '피클'에 맞서는 메타 '뮤즈' 한국 상륙… AI 에이전트 실전 활용 가이드",
+      "source": "패트론타임스",
+      "pub_date": "2026-12-11T06:32:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83N3gyNHAyeFU5SU1pb3JWaUJiZHEwelV4SF8wWHVuNlNoeVViZTJWTDRoS1c4R3FkRkFzbWREaXhrMHJGR1g5ZGUwdi1VYzdWMDJV?oc=5",
       "lang": "ko"
     },
     {
-      "title": "이제 쇼핑·예약까지 대신한다…메타가 한국에 내놓은 'AI 비서'",
-      "source": "위키트리",
-      "pub_date": "2026-12-10T13:41:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50dGt0V2lKaU42V0h0Nk1lVEFnLVNKN3lQMkd3SFNwZ3J1VlJmelNydXRuc3RWVjNoU0ZSblJ6ZGFCM0wwNWx3Z3pxQkp1UmR0U1R6SXpn?oc=5",
+      "title": "고객센터 대기 대신 AI가…오픈AI ‘닷츠’ 전화 기능 시험",
+      "source": "서울경제",
+      "pub_date": "2026-12-11T05:41:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1idFFrVWFJSlkzWEI3Znc3R0pnbng1LXVtNUlQQVI5WTJRdl9RZnJnZUl3UVBiZUZxdDV6b0NJQlU2MThBR3dBTkhYcHA4Ym01aEHSAVNBVV95cUxPRzlTR19DZWFGUnNrci1NTmduOFJsby1OTlJWV1MtQmw0Q0ZpcjZTeWxoYmZVR1ViSnhXMy1ScWxxNWRYSmN1UGlzSDZtcWJaR2ZJRQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "구글, 회사 이메일 가진 ‘AI 비서’ 공개",
-      "source": "매일경제",
-      "pub_date": "2026-12-10T13:33:51+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01eFdVNEFraDVwaFRZR05vVlNIS05fWEprWERIeE1ua2VERjQyaGgtNllIVjlUX1phUjRNSl9oTUE3VnNXS2V1aURRRjA0Zw?oc=5",
-      "lang": "ko"
+      "title": "Adobe Connects Photoshop, Acrobat to Meta's Muse Agent in U.S. Launch",
+      "source": "BigGo Finance",
+      "pub_date": "2026-12-11T05:05:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aR1Q0VkdyZTlCekxkdDk5YmtUN1ZHMkNncS1jaUhWMmhuRjdoQnlNTGhRcDI4X0VYXy1SX3phdWZxNWNzQlI4QTk0R3FYYmlyb2JOcEFMU05XbjQtRFhQa0hRd2FsSzFjeHNaRjhOVUVnMzl5SXc?oc=5",
+      "lang": "en-US"
     },
     {
-      "title": "Meta AI chief Alexandr Wang shares 'Muse launch alert': Muse AI agent is now available inside users' chat",
-      "source": "The Times of India",
-      "pub_date": "2026-12-10T12:24:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVXVCQldSemdLa3g3U21QTE9HRGF6RHpuUXF2ZjlZM1BGRHkyMF9ma0ZVQjgyTVoyaS1XMG1JdlVYdkxUdFpTeFByTE10M21fQWQxaFp3OHF4VGF1akxtc3FWZEFSYUo1NTFsbmFjU0VuUkxNM2tJQm5iWHU2ZEk5emNRSmtXY3c4NzJDT214MVdndWo4aWc3TDFrT2NOMWtLX1M5Wnl3cFlUV0luVGVqRnZHWWdBU2ZTbGhNcDB1ODJLbWQtd2VWZ0pEdUE3dnlKb0lYXzRyOGVneEN3SmJIYmZIMDBCNDhCRFYzek1CX1YzR0pvX0V1cUktSGRCTTNoQ19lN25lb3pEUmFYNy1vWHdmS0JHSjdfWnVzUmNxeUdsTlozeHlyeFk1ano5ZUFyNW9JcDR30gG7AkFVX3lxTE5naUpBTkwzSWZyWGs4MlMtQTIxdXJMSnEybWR6M0FzbENzaU1BZjFIX0ZWZll1Skt5aDBDRDNfUmtEREthajZNTUVNOEhpZHMzQ19nNlVDUUtJMjkwREI1d0RnX1lNMklZak9IYWE4bnZ4VXBjQ2w5U3FIS2RLd0QzYnloMGpDVTZBZmM0Y3RNaUNVZmpKVlZDeFI1NGFkRHl0SjB4MlpldkRHWXhreDdYdjNuU0JZRGVRVmlHdk9fM0ZfYlE1SDc2eEtNcExadzJsWVllM2kzN2F0NEVzczRidS1xUVBKZWVfUlpNbXMzQXdzTHlGUThTRTBlTmI3TllZN1BjTVRDU1QzYzdaYUhsNmpaV09qMkxEVlR5ZG9ibHY4MkpyNjM0V3VacjRGV0JXdC1kRld5RG51QQ?oc=5",
+      "title": "Adobe Announces Integration With Meta's Muse AI Agent",
+      "source": "Engadget",
+      "pub_date": "2026-12-11T04:45:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTRtRkpGS3pmNFg2Umd0SEQ4UUdHM29sWm5oTmtzOF8tR2o2VWVNYXFkakRlVjc5NkdLNklsUUhXYzBsRWlFT2NuQlg3bG4tdXpwNVg1RUlrcG5mS3lfRThkNXRycDNLQnBERGlhUzNkWU40emcwTUdiS2lVUUhRTk1pem9scmViWm4wS3g3aw?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "Meta Muse and personal AI Agents raise data control concerns for businesses",
+      "source": "Lehigh Valley Business",
+      "pub_date": "2026-12-11T02:48:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CeWExdzR6SWVYQnlZemZFMFQ1Zk5fNnZkaU1Hb3lwdTVDMW1nak1uTGQ5aDFEbmtSMVFYMm1kbl9xeElFamM0NDZCcFM2TzNQZUxUY1RxSDlEanB1Q1lmckhsSUtUMU9RX0M1SjRiMXUzVGxCVlRzMg?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "Meta's Muse AI app gains momentum after EU expansion, Jefferies says",
+      "source": "Yahoo Finance UK",
+      "pub_date": "2026-12-11T02:48:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLLVAxN3d4VC1KanloQzEwRmJtbXh1ZXpBMVVVeUE4NDZRN3VzNjBsa3NCUW9yQXpEaFlNeXF2TGZ2WllYUzJmS1FCYnlTVWlCVkQ3ZjltdmNtaks0RzlfWG9rUDgwbFN4SlBid3I2b3BYOEF5ak93aGE4SlY?oc=5",
       "lang": "en-US"
     }
   ],
