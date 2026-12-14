@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 09:06",
-  "updated_at_iso": "2026-12-14T09:06:20.847528+09:00",
+  "updated_at": "2026-12-14 16:08",
+  "updated_at_iso": "2026-12-14T16:08:08.198777+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,87 +642,87 @@
   ],
   "news": [
     {
-      "title": "이스트소프트, PC 설치형 AI 에이전트 알비서 출시…에이전트 경쟁 가열",
-      "source": "아주경제",
-      "pub_date": "2026-12-14T08:57:12+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OQk0wcjZyTWttemZPR0htZWRCbDRBNEFZWDdyUHhJVFpYc0RrTnhRazB0NjZrVlN5R1B5bms5X3hpdHZFZE5HSm5yeVdvcWJNa0R3QU1fWjB3d9IBWEFVX3lxTE5LZ1JiSTUzNHZqa2gzenpQX1R3bkxNNF9oZXVpZC0yOC13NUZyS3pmODNXbkRvVlY1eVhvb0xKaUMwbTZnU1hKZi15QmRyTWh0X0U3QjNGWGY?oc=5",
+      "title": "누가 먼저 ‘보안 시험대’에 오를까… 개인정보 거머쥔 AI 비서",
+      "source": "이코노미톡뉴스",
+      "pub_date": "2026-12-14T15:57:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wQzNqTGtoZENScThRQ2ZRVzk1MnhPMnFIMEFVdHhUWGlwZ3BaX0w1NmE1RHVpdlMxZWlweU1jSzA1MzZLN3p5Mm5CcUtwMGNMZUtZc2xabHN0RXNnclliSzRkU0hlTzkzOXJYOE9n?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Meta's Muse AI agent: slowing growth and advertising",
-      "source": "KarloBag.eu",
-      "pub_date": "2026-12-14T08:46:06+09:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpuVnNMYlJSUzlmb2sxUElFeU9Lak5mVVdsM0FMLXpBeXgtM3JsZWZFTjh3MlNMR3YtNnhua3NJYUNxU1JQdVdyMWQxZEVkTDVwblJ0QkJtZEs1VTN3d004QWRTdW1YcmFyNjZ5bHN4OUQwVzV6VncxMlQtNUlrZlFTUzJLVUtWVnM0TXl5VldNNTRwZ2xZaWlYT3BscnJROHRPVGhEVkhvUzNDTTYtQTFYcjFCcmxod2tpTWZ3?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "검색부터 예약·결제까지 대신하는 AI 에이전트, 플랫폼 주도권 경쟁 본격화",
-      "source": "군포시민신문",
-      "pub_date": "2026-12-14T07:48:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1pSXVYRjNPcnJqa2VueUpueHVER3BMMWx6YnE2ZlhFY2lkRnlGeVNuZ0huMDBabFBKNW42U3FnbVJ2NWc?oc=5",
+      "title": "‘전 국민 AI 비서’ 시대 열렸다…모두의 AI ‘모두아이’ 출시",
+      "source": "부산일보",
+      "pub_date": "2026-12-14T15:51:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CLWhBZzR3ajhfczRhMjk3aEdJM2M3MDloZmVHQzlBNllJbUtQRzdxQy1Jc0FzZGpsUGEwSWJWRVBrYm5GRUV4UDhfUW1PMXE1b1ExY1FxSTJiRGs5QXZHMHVxOFFuR0huSFVqZ3BvbC1oQTM1?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[기자수첩]같은 AI비서인데 누구는 되고 누구는 퇴짜?…규칙부터 짜야",
-      "source": "뉴시스",
-      "pub_date": "2026-12-14T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSMmxMOThlUTdKclNyS1p5bnplY1JmN2VoZ3pRck9qV1dwZWdkSlNzd3RmVDB6QTdzMUhGZHMtWG1LTWgteTFWQU5BTkkwc1NEWnN3UnZnQVpQNHBhV1I3MtIBeEFVX3lxTE4zQ0d6N3Y4WU5WNTZkeU01dWJ2Rkl3cVp4T3BRTUZIWUdnN21YeXBVb0x4dk5rWHM4dFptVWhreDd1UTJVN0ZhY1Z4WHVLdlBGZDdXWEhKR2tIVWJid0dxX0lXa0N6WW45VTZCNUoxTFVtc1g3UHVpTg?oc=5",
+      "title": "피클·뮤즈 돌풍…대학가로 번진 'AI 비서' 경계령",
+      "source": "파이낸셜뉴스",
+      "pub_date": "2026-12-14T15:45:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14SjBDUHdOS0o3dXpCNmM1UHJ0ZWtCMkJ0NUFoN2dxMFBxcHRUQ1d3eVhmb3VhVUxaZUFGSWVJOFhZS1pzekdpWHBQdUpTb1FWcjE0UXpqTEhxdw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Accor Meta Muse: 45+ Hotel Brands Book Direct",
-      "source": "shattered.io",
-      "pub_date": "2026-12-14T01:21:13+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2xacWZVZ1VTZk1pN09OakRpckdBMFFEdWhhcnVUamlXMXozUWVycE9PbEwtajVTMjFzUkhxbDZtSVA2ZkZoUWxlb3c0MENZYjlWcU12UmhwR3FlajNnN0VsdktLZjVtSVNDNXdOb3hKYlRnRDNFWFVSX01iQXZJLUNEMmVLNV81T29iUzFn?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "[설왕설래] 뜨거워진 ‘AI 비서’ 경쟁",
-      "source": "세계일보",
-      "pub_date": "2026-12-14T00:29:14+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00NVRDUm9RSzEzaXdMSTFMQ0pXSmk0S2M0XzI1Nko1YlU5ejhPU1JkbWRkMGtSdGI3NVNWNFVWMXNxS3ZkWGc5X3VVbU0xT09yXzc0V2g1YWLSAVRBVV95cUxPaG50QUVaTEFBbWlHWHZiRVBGalg4cDU2QU16NXdQdjZsSENMQm05cnpMenA4Rk1lZFpNVXBKaWJwdWxUZDhpVlVMaHhJUVhrNzYySVQ?oc=5",
+      "title": "식당 예약 전화까지 대신 걸어준다…놀라운 비서의 정체 [이슈+]",
+      "source": "한국경제",
+      "pub_date": "2026-12-14T15:40:11+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YbnVlMDhQdmlEX2VJeVNELXBsQlczaFZrNFhMaHMtQVNOYXRDMEhrcV95RC01aXFHUlplZjFIRXhZZUZNUEpOa0hNZkxQMDhnbGdNa1J1UlVSdw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "AI agent reportedly breaches Indian finance firm, makes 183 fraudulent transfers in 87 minutes",
-      "source": "Crypto Briefing",
-      "pub_date": "2026-12-13T19:35:05+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa3oxTEFadm9CTGpjX1QyV3ZYdTcxamc4ZmxvdzZxSE1GSF9tcTFMWlF6RE1RRXcxQ29KNzA1djBDekFCSGp6RUotR1o4aDVieHBzZHlxVzNNLS1xNVhJWUcxdTZpRUZ2QnVPaGh3UHJQWUF1dkNNVUpvbWpqZjVwTmh1OA?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "“쇼핑부터 업무까지”…‘AI 비서’ 경쟁 뜨겁다",
-      "source": "스포츠동아",
-      "pub_date": "2026-12-13T16:17:11+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UcGx3aElfWDZERjJsSU9vZUxGMUQwaHdaeFhndTdJaXc4S0pxdHp3NXB6VEJsaGVZV1duZ3FPMWljQ0lXVS1MYlhfZVRSSUJqTkQzWkVxM01mYWxKV1dTVTFRcmpjb3hnMzhQYg?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Musqet Launches Musqet Agent Readiness for Businesses in the UK, Europe and North America",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-13T16:15:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1d1Z2dmazFJUXdza0tRVk1QY1JxMkx2cUsyOTlGRHpfMWtCYkNnMUpQdmN4WnBVdmFmeGpVRDBOcmM5LUNvenNTZW8xSG1GeDdEOGdGZVREMkk1RGNlYW9SSGhkQm9fRUtsZHpIWnd0R2tCdzVtQ25rVTE1SW1pSFljMHNfZkRtdUcyT0tWR1JsM2d1N2JiamR2aXNIem5PUkZVUA?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Show GN: roundtable-agent - 폰 속 AI 비서 앱들을 한 테이블에 앉히는 멀티 에이전트 도구",
-      "source": "GeekNews",
-      "pub_date": "2026-12-13T15:32:54+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SODI5UkQxWmFZU0FMZ2h2WjdjQ1A4STZHN2NhOGU3c1JfQVpLMVU1b19KTHdObDd3RVVjRkYwb2NDN0FkQmwwdG1Fcw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "'AI라서 막는 게 아니다'…배달·여행업계, '정문' 열고 '뒷문' 잠근다",
-      "source": "데일리한국",
-      "pub_date": "2026-12-13T15:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLcmxkZm9ZRU5VOGF6VW80UEwzd3Q2VUd4VDI2emhmekRBSTdaQmNvUHRjUkgtWWRmeG5JajNfOFNXRC1KUWgyR2NIY09pWEROQjBQUkhVdVJ4UUhpcFREYWI4eWVLbnNxc3BpNGVhUdIBc0FVX3lxTFBRQVlPcC1EcmNYX3BOajFXNDRsX281WFU3UEp4SWI0VGZ5a0ZZNTQtd3R6S1B5cFVnZzNMcXBoZDB1dFl6dGE0cXZfcy1POUJqdWc3Wk95bDZ0VW9taUpQTUdneVVTX05VMVBkUUtZLVBjUDQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[기획]불 붙은 ‘AI 비서’ 경쟁…개인정보 침해·권한 남용 등 부작용 우려",
+      "title": "'1인 1 AI비서' 시대 열린다…‘모두의 AI’ 출격",
       "source": "매일일보",
-      "pub_date": "2026-12-13T13:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LWXlYOTQxTTNlTHQ4R2ZURzZZSFdZdWUyTExEVFdBbklqcHJyOGR0R2RwNDVKZmZNQ1hpVkZYRXVsRUxHYmd6V0l5Rkw0d0lxQVdWcXh3NWZvNWxXbVNMa1JzUEw?oc=5",
+      "pub_date": "2026-12-14T15:39:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUHFCVzhicVN1aVJMdVBvMG9xenRmUEJDUFpyamRqZnpTTUtTazgyVXhrRWE4ZVhxNU00eUk5aU1QZ2FEekdFYjJVMGdwZlBhSjdsQnZHZHQ2ZTZZMEZKU1A5d3A?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "'AI 비서' 시대 열렸는데 규제는 제자리..김재섭, 특례 도입 추진",
+      "source": "파이낸셜뉴스",
+      "pub_date": "2026-12-14T15:13:30+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldGpQUUk0TzZSeGhCWXppa2puLVFkOVY4YjBDRnowdmxkUXpUa3VMd1lGRmhlTDJ1QVdnRXJHQ1g2dF9jbTA4am54S0lHN2FjYXVyYzdVZV8wUQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Polestar Partners With Meta's Muse AI Agent In Four Markets",
+      "source": "Autocar Professional",
+      "pub_date": "2026-12-14T15:03:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObjhHeW5ucmg5eTdDbWFnR2ZrQ3A0Qm1tcFM4MHlzc0ZxU3NNdUhjQUpEaHhrUXF3S052eGFla3NxQzMyQklUek5CYzlzMzZBOUFNSkFVRHE5Z3RnWHhoTi0wWWhmSzhzNUtYTlp0UzlyQ25mamxJb19qZFZHdXdMdGlEVG5jcmN5REwxWGhmcE9Vb3pDOWQ0QzJaSjPSAaQBQVVfeXFMT0VPWklfR05rUnJvTFFQT0hMYzhkUnRKRzluNW5xakNGTVBtZnhVa0lnbEM1NGxRTGFzMEFDazlVaDhJUVdMVUdkQWE4eUpNZVFSVElRaVgtdF83SFJPSTltcmsyaTA3OTNsR0M2UWdXc1F3RWVyNzhmbURoaGt5dlE5TXozOUlKNkpmLUs2eVdpczdUNVVVLXFmME1BeXdUTmVjbks?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "이스트소프트, PC·웹 오가며 일하는 AI 에이전트 '알비서' 출시",
+      "source": "뉴스1",
+      "pub_date": "2026-12-14T14:34:40+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nME1SRElhelJVeld3Szd0U1Atb3BQaUFSOEFDNTZOSkxVNGpaUEdWR21zQlBnVnM1VUpieGR2bWwwVzNkVjlic0lHTWhKc0R3WFlWWVBpbEQySVNhQ0Q2c1psQW1wRXBo?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 에이전트 앱 피클, 일간 사용자 100만 명 넘어…메타 뮤즈는 출시 나흘째 46만 명",
+      "source": "플래텀(Platum)",
+      "pub_date": "2026-12-14T14:17:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LakhMTmdhaDNOSERuekNrVV8tUmYwMnc4N2ljQUZvaXlDUGgwMl90VlRpY0Y2MTQ2WjBEX1pDV3gzNjEyUVVKbw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "S&P 500 Stock in Focus: Meta (NASDAQ:META) Launches Its Muse AI Agent Across Europe",
+      "source": "Kalkine Media",
+      "pub_date": "2026-12-14T14:13:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORzV3cU9ySGktSlllemdpTTdKNnlOLWg3b21jeFFrQlZSMnFOWW95aDYzZUtJVnZ6NURfZzNPRWg4SE5BVEFOSEx5R3d2R1FadWtTbW1vaDA3MXBPTEdWa1cxTzRsc2RKNzRnc1FpY2pIbkpVSnVCYm54N3NTZUlLWG5FbTYyQkxwSXpLeUJ4aHlXT0JEb1lKUXVNZjNjWmczSy03YnUyYWZUZk9nMmduVUNZOVZtNFpRUEZLMUlBWE9NR1BWb0E?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "이스트소프트, '알비서'로 AI 에이전트 시장 도전장",
+      "source": "지디넷코리아",
+      "pub_date": "2026-12-14T14:11:44+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nVlNrQ3dBRWdBeWZteUVKNzBpd0xUZTVSaDlEUDNQbXlwbEZ3LXI1cEdEUFdpOXd1clZFUWpOR3lMNklac2lYcmxWMXc0UWQtbk1SQ0Jn?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[기획] “AI 비서인데요”…AI 에이전트, 법적 대리 권한 어디까지",
+      "source": "서울경제TV",
+      "pub_date": "2026-12-14T14:11:32+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yY3RGU2xRRXZEbEg5YWhJcUlOQ3VSNFpwelN5Slozam1RczVvWWIwd2N1dlRWcXBmb29xcmFkUlVTa3ZsSVd1aWFfM1JTbU1HZHBPMEdrTW9SRGJBRVI0RDUzejU?oc=5",
       "lang": "ko"
     }
   ],
