@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 09:11",
-  "updated_at_iso": "2026-12-15T09:11:01.817232+09:00",
+  "updated_at": "2026-12-15 16:06",
+  "updated_at_iso": "2026-12-15T16:06:10.612952+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -627,87 +627,87 @@
   ],
   "news": [
     {
-      "title": "제미나이 AI에이전트 출시…결제 주도권 전쟁 막 올랐다",
+      "title": "박채근 피클 대표 “내 편인 AI 비서가 차별점…보안도 철저히”",
+      "source": "전자신문",
+      "pub_date": "2026-12-15T16:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TbHFFNDdvWm15M01YdWZoN21mUDg5VnJOQUtzWTlSUjNycUtyTC14Rk83cW9UVExFdzQ3NDV4YV9vN0xGNkNqbzI5d2VaTTRiaE9hbnZramZwVXZxMDVUcTl3?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "피클, 핵심 시장 '한국'에 자회사 설립…'국민 AI 비서' 목표",
+      "source": "전자신문",
+      "pub_date": "2026-12-15T16:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtWVI5VFpEVlRZSnpSVHVfTVRyS24zR2ZERlRuWVdSTlJPQ1BKa1hiZU1RYnI0VGtzQ0Q0dnlJYl92NzVzUkE4NjZNV0pGQQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "구글 AI 비서, 한국서 무료 출시",
+      "source": "매일경제",
+      "pub_date": "2026-12-15T15:38:53+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qSkhMb1Y0ek9KYWVtRUhRM0hmR2VZeElLVmNsamZtWHdHdU1fdDhFRTlkck43Z3hwb0tGNWJkeHhBd0QxMUFKdG1zV212NF9OMDcxSlZB?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "전 국민 무료 AI 시대 개막…국내외 AI 비서 6종 써보니",
+      "source": "전자신문",
+      "pub_date": "2026-12-15T15:35:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14Qk5LeFZHSmkzYzJFOURmanZ4S1JKX1hzQjR3RDh3N2tVUlM2bC1KZ0lYQkF6ZVZMTDlDUGZCTEo0NHItZlVYV0lyVVUxQQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 주도권 전쟁…접근 제한·책임 소재 논란 ‘시끌’",
+      "source": "메트로신문",
+      "pub_date": "2026-12-15T15:32:15+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54V1hnbUp3OElZS2xpVUlsZ055X2h4eTJEaWtVZ1VGZVg1TVNlSi01OUtWR0FxUWJDLXNUTXU0aUZuZnVnOW5abXNKWTdoUnZsYlFla1ZVUjIwX3RKdWhJMQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "日·유럽보다 한국 먼저…빅테크 AI비서 격전지 된 韓(종합)",
+      "source": "이데일리",
+      "pub_date": "2026-12-15T15:21:57+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY21sbXhjREF1WnZjVzV5bVpYNW9CbEMwYjlEUWNQUTJCdzZrYVRLdHEwY010Yl94b25tQlhQMmpFc2FWeU1lZllzQWt4LXZTa3hkMUhtVTBTaTZzTnkwNFlKTDFDODhPSWt2bjdLMlNRSS15cWg3X0pwVGw2V1lITA?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "구글 AI 비서 韓 상륙했지만 '대신 결제'는 美만…금융권 17곳 'K-에이전트 결제' 표준 실증",
+      "source": "녹색경제신문",
+      "pub_date": "2026-12-15T15:10:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sNjFWMFZMRHQyS3JMbTBIT0xnRlRjdlYwZFducmRqcTBhLVhNYUtWallrOHctR3lyckdJaWFVd2x1LUJSMTlzWHNHWTlySl9WM0NFdjgxeU9VQmNtV2RNWlM4SXhFRU5Y?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서도 '부익부 빈익빈'…시험대 오른 AI 대중화",
       "source": "지디넷코리아",
-      "pub_date": "2026-12-15T08:37:06+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fNmR4NDlzSUtXdzdtb0hoVW1UZHpVS2F3N2VHOVYtSDVhb2ZqZnZVNXpYVThUZDVDMktLb21nYnZDZ3NoOVo5SkRGZkJZNXcwMDd4MDFB?oc=5",
+      "pub_date": "2026-12-15T14:54:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zcnN4c2lhWWtsR05OMWZhOE5Nbi1CZzROUUllcy1WWVB2UGdpdjUzTm1zQWVuUDVjRS1CZ1IwcldENDk2SlhpU25lWmZKY19YRzRjeEVn?oc=5",
       "lang": "ko"
     },
     {
-      "title": "구글도 韓 'AI비서' 시장 참전…무료 에이전트 서비스 개시[글로벌AI브리핑]",
-      "source": "부산파이낸셜뉴스",
-      "pub_date": "2026-12-15T08:19:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3bUdqNkZLNGNpVi1CSXlYS1oxZmNTUnpCMUlJcklCV2JxdlZzd3MxenBQRVVsNElQWE93dUpkM2N1RGJkdVVaN3dKOWJGWXdmM2dqX3FVTEZJOVFN?oc=5",
+      "title": "AI 비서 격전지 된 韓⋯구글, 이용자 일상 돕는 '제미나이 에이전트' 출시",
+      "source": "아이뉴스24",
+      "pub_date": "2026-12-15T14:22:40+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mRDhBUFlhZktsMFdrSjFUQ2phWEk2aHJLQk4xZ1k3LVEzOEo0R1FBanpoSXVWNjNsQUFkSFhINllQWUZMYklVaDh3Zw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
-      "source": "Reuters",
-      "pub_date": "2026-12-15T08:10:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHZBRkhLQWdFYUdyZTB3OVBGSExfUWFnVU9ReWtKYkVuOEM3bDVjWHFLMV9RSjFiVnJFaDlaRl90Z0dyUEFiWV9BLWdnZS1qWjAtcUNQWmZXcWZFcHNURVF0Z04yb3QyaDR0aHhuclBtZzVNWVZscGF1OU5vUkk4WjdOdkFCVlh5bEtwZXFJLVBEQ2FldWh3VllVMFV3T1NZamlIMmQwcVpPOGhGMTV0Qm9XUFNUQXgxR094NE9kMFBrb1diNXpObA?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Meta's Muse trains AI on your data by default, how to turn it off",
-      "source": "Pasquale Pillitteri",
-      "pub_date": "2026-12-15T08:08:07+09:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFhhMXRfV05PM0NSX2FUcnh3ak1HNzRlRFhhLXVQWndKWFBidUhTeW9PRVpzZjJJQzg0M0RvOVhxQmJxdXR5Vl82SXZhcDd6Rl81NXl3dTFHRldOLVJZTDloSEhWUTAyYzlyU3o2MUd1aWgwTVpubUZHQmhWTE9uekNlc2pqcnRHb2NfUk9uS2lwdw?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "안방까지 들어온 글로벌 AI 비서..구글, 국내서 ‘제미나이 에이전트’ 무료 공개",
-      "source": "한국정경신문",
-      "pub_date": "2026-12-15T07:46:09+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5adlF2NGlQWmxGU0U5Ym52U0Q0LUZfV0FKbmR5d3JFcUwxd2QtaFNCQk1JSmY2WnNWMGJFVXVGRkRoVWxqWWpSZjJ5YjN3UHkxUUE?oc=5",
+      "title": "[NQ기자의 쓴소리] 현실이 된 AI 비서 ‘자비스’…유통 공룡들은 왜 문을 닫나",
+      "source": "뉴스퀘스트",
+      "pub_date": "2026-12-15T14:00:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWkZNTUYzMkRGMGw1Y1FMYTkzcmhWRjJaRmpEQzV1bEZtTDRQZVE4V2NFTjByRjFZTXFJUHo3VWRHOW9nYlpJaC1OZUpDb1FlOGxzZTNzcTRLUnZOMXlfUVFwS2NMNGtReXltdDF4Yw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "소비자 AI 에이전트 전쟁 격화…구글 공세에 메타 주가 4%↓",
-      "source": "KB Think",
-      "pub_date": "2026-12-15T07:18:25+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16aXc3aHhTT1ZEM3kzSmhrVmxmR1kyOUZNVVFTT2ZYQVRDbnkwb19QYWVYTEFvcmZST2F0R2c5YllkeVV4bXFLeS1GQVpMZlU4TDVUT25sbWFCNk1EUHBaalQxT0tBcmx2SDJoYjYwTTZMQQ?oc=5",
+      "title": "'내 손 안의 비서' AI 에이전트 몰려온다…외산 vs 토종 맞대결",
+      "source": "미래경제",
+      "pub_date": "2026-12-15T13:50:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISXBvQzd4aE5qMUtvUnp4cUZ1akJvSkE4aW9EMDNjOG01dWZlTm9MblF5S0M5cE55cHE0RWtfSXdZWHhpOEk0dWNYcVkwTkVDQUpFMTJrTFpzS2NJaHJ0c29YNktvN29MTXpZTQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[진단] AI 비서 춘추전국시대 왔는데…정부, 유일한 에이전트 법안에 '유보'",
-      "source": "조달경제신문",
-      "pub_date": "2026-12-15T07:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XWFRPQjNfTzl3ZzdQaEtkcW83aHR0U0FlQTBrM3JxdENfOGE2eXpUaDQyUjFDUXBzbjVEVnM1d1M5R0lnWVlTTFc0Z3k2Y3JQM24yVDVwMTdfeEIzVkxnZmY2YUJWX1lzR2tNbUx3?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[기획] \"AI 시켜놓고 사람이 더 고생\"… 기업 현장 흔드는 '하네스 엔지니어링'이 뭐길래",
-      "source": "아웃소싱타임스",
-      "pub_date": "2026-12-15T06:18:26+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95ZExnN3o1NURXNDE5RnlsbDVJUTNfdDVEd3Fpc2hVbkVoRXlCbnNxTmYtNVlJZUlTMVg1b2xiTHBEM05ZRlVNNURXLUFFOGJkQ0xUZTRpZU4tcUhiUWNXZUhRN2NPTzhDSzFya3JERXpEUQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "한국서 뜬 AI 비서 '피클', 해외 영토 넓힌다",
-      "source": "이데일리",
-      "pub_date": "2026-12-15T05:31:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmNqVnI5LTJ2X00wMjNIRS1rbmd4MDNDYWhJMXB0Sk42M1MwZ1dWZUY5cGFUcmJ3b2tyTXZEQ3E2aW5mbjdsTjBQZy1acnlfT1RjdVhBdzFOcXZtemlVT1VCQlNXbzZqZm9ZX3FSWlZHcVBpY3YwY25neXJzMjd0eA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "구글·오픈AI 'AI 비서' 승부수…제미나이 에이전트 한국 출시",
-      "source": "이데일리",
-      "pub_date": "2026-12-15T05:14:36+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmU2QXQ0VTc5Rllzd1pFenlWNjdxM3lqNDVsMUNUam1qclhlcW53VkNtUl9kQ3VyY1VPM1BMR0JpdE9jYXlsMjdQQnUxSUNkc2hqLThFOC1MNmdKQnE1UlJTZHhZVHJYVE5idEFVZmZKRTIzNFU2V1VGa1RYMy1TUw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "\"깜빡한 일까지 알아서 챙긴다\"…구글, 새 AI비서 韓 출시",
-      "source": "이데일리",
-      "pub_date": "2026-12-15T05:01:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbVROaFU2UXdNRTB1MjdwNXNSaEtwd3V6UlFPZHp3QWhockZUQ2xTdUx3cFpRaUxDaFNtRWlzanAtdU5ibnlXQkdWcUtZZ3dXdVk2OTJ0OW9KTGt1RVRjTTcxVDJnWURZVUppMVpKQk9vd3R1bWJKVXRNVWcxMFAyTw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "구글도 AI 비서 출격…글로벌 빅4, 韓서 진검승부",
-      "source": "한국경제",
-      "pub_date": "2026-12-15T04:00:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pcndQN1lZUk5NeWdDWXJvZ0p5NllMSXYtUU9WbC1aaXh3TGFBUmdaSDZfMUJsMFMyVDcyT0tIbGh3R0RaQWwxSGw5SG1lbk5vZjdHYVhKa1k0dw?oc=5",
+      "title": "\"저는 OO씨 비서입니다\"…SKT, 안전한 콜 에이전트 '에이닷올' 출시",
+      "source": "머니투데이",
+      "pub_date": "2026-12-15T13:50:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xQlEwNHRqN051YU4yZEhERm9ubGxDZl81X2VqNlVxcXY5WW5oZmE0TUY3am9yT2E0QnJMM0xQR0tsUUxaQk9pYjA0VnY5MFBOb29NSG9GX0RPLXZ1QkNnZXVuOVFwa2_SAWxBVV95cUxNcmJMLW01eHRzRkg1OFY0Y2NMY0hqOWh4XzA2M1NiWVFndlRScGdIYmxILWM2MjZGN1B0NDdnbWRVY1JOQU9OWXAzVTNVa3N3Y1Yya1pPMXl0NVBsZVdZY1Z0amRaWXl0bGNJTEk?oc=5",
       "lang": "ko"
     }
   ],
