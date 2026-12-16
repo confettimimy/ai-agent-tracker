@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 09:03",
-  "updated_at_iso": "2026-12-16T09:03:52.510426+09:00",
+  "updated_at": "2026-12-16 16:02",
+  "updated_at_iso": "2026-12-16T16:02:51.328039+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -12,7 +12,7 @@
       "summary": "개인 AI 에이전트가 살아 움직이는 무대. OS·메신저·검색에 에이전트를 심어 사용자 접점을 가져갑니다.",
       "count": 4,
       "avg_change_pct": -1.15,
-      "avg_month_return_pct": -7.01,
+      "avg_month_return_pct": -5.96,
       "up": 0,
       "down": 4
     },
@@ -24,7 +24,7 @@
       "summary": "기업 업무를 스스로 처리하는 자율 에이전트. 도입이 곧 구독 매출로 이어집니다.",
       "count": 4,
       "avg_change_pct": -0.11,
-      "avg_month_return_pct": -8.95,
+      "avg_month_return_pct": -9.04,
       "up": 2,
       "down": 2
     },
@@ -36,7 +36,7 @@
       "summary": "에이전트가 돈을 쓰고 회사 데이터에 접근하려면 권한·보안·결제망이 필요합니다.",
       "count": 4,
       "avg_change_pct": -1.44,
-      "avg_month_return_pct": -2.87,
+      "avg_month_return_pct": -1.48,
       "up": 1,
       "down": 3
     },
@@ -48,7 +48,7 @@
       "summary": "에이전트가 생각할 때마다 돌아가는 추론 연산. 칩과 파운드리가 가장 아래에서 받칩니다.",
       "count": 3,
       "avg_change_pct": -1.61,
-      "avg_month_return_pct": -11.23,
+      "avg_month_return_pct": -9.96,
       "up": 1,
       "down": 2
     }
@@ -66,7 +66,7 @@
       "prev_close": 659.14,
       "change": -1.42,
       "change_pct": -0.22,
-      "month_return_pct": 5.0,
+      "month_return_pct": 5.23,
       "spark": [
         626.41,
         618.87,
@@ -87,8 +87,7 @@
         651.17,
         649.34,
         687.34,
-        659.14,
-        657.72
+        659.14
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/META"
@@ -105,7 +104,7 @@
       "prev_close": 332.67,
       "change": -4.99,
       "change_pct": -1.5,
-      "month_return_pct": -7.11,
+      "month_return_pct": -5.7,
       "spark": [
         352.78,
         351.91,
@@ -126,8 +125,7 @@
         352.27,
         341.43,
         338.65,
-        332.67,
-        327.68
+        332.67
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/AAPL"
@@ -144,7 +142,7 @@
       "prev_close": 266.59,
       "change": -4.02,
       "change_pct": -1.51,
-      "month_return_pct": -7.45,
+      "month_return_pct": -6.04,
       "spark": [
         283.72,
         280.2,
@@ -165,8 +163,7 @@
         282.54,
         271.98,
         268.85,
-        266.59,
-        262.57
+        266.59
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/GOOGL"
@@ -183,7 +180,7 @@
       "prev_close": 428.19,
       "change": -5.91,
       "change_pct": -1.38,
-      "month_return_pct": -18.48,
+      "month_return_pct": -17.34,
       "spark": [
         517.99,
         506.24,
@@ -204,8 +201,7 @@
         457.89,
         441.6,
         439.91,
-        428.19,
-        422.28
+        428.19
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/MSFT"
@@ -222,7 +218,7 @@
       "prev_close": 164.5,
       "change": -3.4,
       "change_pct": -2.07,
-      "month_return_pct": -25.01,
+      "month_return_pct": -23.43,
       "spark": [
         214.83,
         194.52,
@@ -243,8 +239,7 @@
         174.77,
         169.42,
         164.55,
-        164.5,
-        161.1
+        164.5
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/CRM"
@@ -261,7 +256,7 @@
       "prev_close": 77.99,
       "change": -0.72,
       "change_pct": -0.92,
-      "month_return_pct": -22.24,
+      "month_return_pct": -21.52,
       "spark": [
         99.37,
         92.9,
@@ -282,8 +277,7 @@
         83.98,
         79.95,
         75.55,
-        77.99,
-        77.27
+        77.99
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/NOW"
@@ -300,7 +294,7 @@
       "prev_close": 175.89,
       "change": 2.07,
       "change_pct": 1.18,
-      "month_return_pct": 10.95,
+      "month_return_pct": 9.66,
       "spark": [
         160.39,
         156.56,
@@ -321,8 +315,7 @@
         188.41,
         180.87,
         179.83,
-        175.89,
-        177.96
+        175.89
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/PLTR"
@@ -339,7 +332,7 @@
       "prev_close": 278.1,
       "change": 3.83,
       "change_pct": 1.38,
-      "month_return_pct": 0.5,
+      "month_return_pct": -0.87,
       "spark": [
         280.54,
         272.94,
@@ -360,8 +353,7 @@
         292.24,
         279.39,
         265.0,
-        278.1,
-        281.93
+        278.1
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/SNOW"
@@ -378,7 +370,7 @@
       "prev_close": 227.34,
       "change": 4.41,
       "change_pct": 1.94,
-      "month_return_pct": 3.83,
+      "month_return_pct": 1.85,
       "spark": [
         223.21,
         219.58,
@@ -399,8 +391,7 @@
         246.37,
         234.57,
         231.4,
-        227.34,
-        231.75
+        227.34
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/CRWD"
@@ -417,7 +408,7 @@
       "prev_close": 54.39,
       "change": -1.34,
       "change_pct": -2.46,
-      "month_return_pct": -9.82,
+      "month_return_pct": -7.55,
       "spark": [
         58.83,
         58.11,
@@ -438,8 +429,7 @@
         56.81,
         54.56,
         55.49,
-        54.39,
-        53.05
+        54.39
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/PYPL"
@@ -456,7 +446,7 @@
       "prev_close": 428.69,
       "change": -11.63,
       "change_pct": -2.71,
-      "month_return_pct": -2.2,
+      "month_return_pct": 0.52,
       "spark": [
         426.46,
         416.77,
@@ -477,8 +467,7 @@
         439.72,
         430.51,
         429.4,
-        428.69,
-        417.06
+        428.69
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/V"
@@ -495,7 +484,7 @@
       "prev_close": 656.65,
       "change": -16.77,
       "change_pct": -2.55,
-      "month_return_pct": -3.3,
+      "month_return_pct": -0.76,
       "spark": [
         661.71,
         645.73,
@@ -516,8 +505,7 @@
         676.7,
         663.34,
         661.33,
-        656.65,
-        639.88
+        656.65
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/MA"
@@ -534,7 +522,7 @@
       "prev_close": 123.62,
       "change": -4.4,
       "change_pct": -3.56,
-      "month_return_pct": -23.65,
+      "month_return_pct": -20.83,
       "spark": [
         156.14,
         155.46,
@@ -555,8 +543,7 @@
         132.82,
         125.57,
         127.53,
-        123.62,
-        119.22
+        123.62
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/NVDA"
@@ -573,7 +560,7 @@
       "prev_close": 348.12,
       "change": 1.83,
       "change_pct": 0.53,
-      "month_return_pct": 4.96,
+      "month_return_pct": 4.42,
       "spark": [
         333.4,
         341.6,
@@ -594,8 +581,7 @@
         316.37,
         322.66,
         350.8,
-        348.12,
-        349.95
+        348.12
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/AVGO"
@@ -612,7 +598,7 @@
       "prev_close": 323.2,
       "change": -5.79,
       "change_pct": -1.79,
-      "month_return_pct": -15.01,
+      "month_return_pct": -13.46,
       "spark": [
         373.45,
         359.69,
@@ -633,8 +619,7 @@
         341.43,
         324.26,
         330.97,
-        323.2,
-        317.41
+        323.2
       ],
       "market_time": "2026-12-16 06:00",
       "yahoo_url": "https://finance.yahoo.com/quote/TSM"
@@ -642,88 +627,88 @@
   ],
   "news": [
     {
-      "title": "네이버 일상 AI 비서 ‘버드’ 출격…검색·쇼핑·예약 넘나든다",
-      "source": "이데일리",
-      "pub_date": "2026-12-16T09:01:33+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWlvRHFjdE9iUmZmcmJ2bkc1MDIzV1MzYXlacWl2emVtWkNkSVZod0dpejlINjdTeUVIRVo4cVlibnJJMy1Va1hZR05QWS1lSEFEeFdCdzF5QzZncU56aUJ4bXcxVnZENE44V2FhajV6QXEzQzNWdFRLYWFZcHV5ag?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "\"카카오페이로 결제할까요?\"… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+      "title": "[르포] 작심삼일도 반품합니다…AI 비서 '닷츠'와 새해 결심 세워보니",
       "source": "지디넷코리아",
-      "pub_date": "2026-12-16T08:25:37+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sckRYMzExRG90SFNCRmk5dUNMTGFpbElxOVVCV3RwTXplWk1Mc0x6bkQ0eDh5ck9od1VNN0MxOU1yZXhLTmxYeUtqanNQdWxHRnhwNldB?oc=5",
+      "pub_date": "2026-12-16T15:40:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZU3FVWHpvWlc0UUdEU1NGaU9Qb3JoQzhlM2lZb2lYTnBsVEp0MWxKSFNRemM5Q1lGSjh2Q1lVVF9aV3N4bXdWcjE2MmpqSm9CaTJvY3Z3?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[AI 트렌드] 에이전트 글로벌 돌풍, 메타 '뮤즈' 써보니",
-      "source": "파이낸셜포스트",
-      "pub_date": "2026-12-16T08:19:47+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45andGOWkxMU5rSzFoVHM5UlhsR1RKWXY2NXBobm9XV3FyUzdueHd2U2xRb0Z5MGRMSmN5UGgweXpvdlk0NUc3bzhCVnZmMDMtQUtjaDJnZWxweFZLRnVjOGkzRHFXMUdhVklOVDRmeG4yYW0y?oc=5",
+      "title": "[단독] 쏘카, AI 차량 예약 비서 '두두' 출격…에이전트 시장 진출",
+      "source": "이데일리",
+      "pub_date": "2026-12-16T15:31:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1BLM3o2TmgtRkUySkZadlo2ZEQ5X2s5cExBUWZyb2publdDMW0tTU12UE5rRThTYlFRbG8ydFlqdHVmZl9JbE1RWl9HM2ZqRVM2MXhHUE96REhkSTRwZkdhU05GQVpvSDhWUzBaTnRickFoNG1HbTlSUVM2SHJheg?oc=5",
       "lang": "ko"
+    },
+    {
+      "title": "Digit: Meta’s Muse AI agent launches in India on iOS, leaving Android waiting",
+      "source": "Digg",
+      "pub_date": "2026-12-16T15:31:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nMlFoa3FoSzdvZUtpeWhBOEY2WFdVMjlzRGNmYlB1aHgtZmhINzFid24tMEY2ZkZ3d1RNX25jMTdDZktP?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+      "source": "Reuters",
+      "pub_date": "2026-12-16T15:30:53+09:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "엠블, AI 에이전트 이동 서비스 ‘돈’ 공개 ··· “문자·카톡·AI 비서로 택시 호출”",
+      "source": "데이터넷",
+      "pub_date": "2026-12-16T15:30:47+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kbWJyekxzR25OckxYdjNBU3FfV09NNXdWcmtZRW5BWFZ6eUNUMTBOSEtDTXU0S3hoRFZqLThrSy1nRl91WDU1cDl6RGhqS2RjaGp4MGFCMWJ5SHNWSkxrdy1uaEFZbGl0RFM3Uw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Meta launches Muse AI agent in India: What it can do, subscription plans",
+      "source": "Business Standard",
+      "pub_date": "2026-12-16T15:15:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY1lPV0tqUmFFdlNPSTBCOUlIMzUtemNwdElTNjR1d19ycnpCUWs5VDdMT1d1THNqM21zbzlrLU1hcVpmQVNuYUppci1rd05BS19tQkMwTkxPck8tdnFEeW1SNklEeHFGT0FnLXNmeVlDYlJqdDRfXzZrX2gxaHIzUEEwUVhpczFKdGtnWnNJMktVbXhjXzZJeHlkT3RwM2xKZ0tKUTZiRndKa0wyUjNJZjlwRERyMzdLMlB3NUFIbFlCWXV5S3ZsQTJMZl9MckVfbHZDQll2MjBiVXhrZ1HSAeMBQVVfeXFMTlZOM01nb0NFdkRHNzNqRkttdG5GZWV5ZlZPTTMxUXZHcVlQSDZNQ2Mza0h5aVdGeE1WN2htQU8zY0R1VmNVUk4xcG5keldYd0ZQaUppN1lHd3FzdTBIYy13QUF4VVNOdkpPS2cwdTlkaUljSGpWNlRSTHgtcHVPNGJyQmJ3WHlyUHVCYTdyd2I0UE0yWDkwSFl3Ml9PVThobnd5NWROcERLMnlWbGlndm9FSnV4aC01N2RNSENhQlhfUXYzd29fdVdmQzAtcTN1VW5zcG1FMFg1MlBxOUJ0SjJJeUU?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "\"찜해놨던 그 우산 살까 말까\"⋯네이버 AI 비서 '버드' 써보니",
+      "source": "아이뉴스24",
+      "pub_date": "2026-12-16T15:15:18+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrNEsxOU5icEZGRDhrNWpNeGJfQ2U5QTZXRFN4cWhOTkRNSTBINDNkT3BzRlVfY01HY19pZVIzd1h1bWJ3UXdZLURvYw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Meta Launches Personal AI Agent Muse In India: What It Can Do And How To Access It",
+      "source": "NDTV Profit",
+      "pub_date": "2026-12-16T15:05:57+09:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2tXczhYSk4zMHZERHZmR3ZrOWJBLW9ORS1xOTlrRWU3c0RUSkR3ajExdWdDWWVGbEhkY0ZKUnYyeTRiRlBCalY0eHFhVHZLWlN5U2RRaTZPNnU2Zm5QVFl5ZE9CU3ZQYzg5bW1IMWJqWjU3bDlSSFpGOHphRk5BN3hJS2UtdW10R1hlTTUtUUhVbVJhYVNPeFVfR2tpV0Z1QXZKaXFoeDF1N1N0bTZ0VEJKZk9mLWpSV0ppbTdDV0d5ZGZYWWRZ?oc=5",
+      "lang": "en-US"
     },
     {
       "title": "\"카카오톡 같은 국민 서비스 목표\"…한국형 AI 비서 '피클'의 도전",
       "source": "머니투데이",
-      "pub_date": "2026-12-16T08:15:53+09:00",
+      "pub_date": "2026-12-16T15:02:35+09:00",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03WmxlR3NiRkVGT0JkbEtGMmxzNkpOZUNXOE9xRWhpSmE2R0NIcWtwSmQxWkNiQVFOa254YTJHa1pJUERHSldid01OdXZhTVpTX25KZDVkOEFCdDRoU2l1czNmdHVocDdPSUHSAW9BVV95cUxPMURaWE5UcVVQT1JmVnBuWjFYWXpNUUV1dE5VeUd0eVRvYW5yQUpZUzNUWERkSnBPQXhJazM2TGJtNEtxXzAyX2VJX2xFNUJzR2VJMXdjZVRld2hBNU1uclB2TXptWEUtTUVud2IyUlk?oc=5",
       "lang": "ko"
     },
     {
-      "title": "메타, AI 비서 '뮤즈'에 카카오페이 결제 연동⋯\"최종 결제 승인은 이용자가\"",
-      "source": "아이뉴스24",
-      "pub_date": "2026-12-16T07:08:49+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FOElqLTdfR0VZbGVwZFZwTWE1ZWNrOW9qQ0xnSHcyMmxzV25INkk2VUQxSDh6MGREMnlkc2pzSk5MQmdZTW81OHJuWQ?oc=5",
+      "title": "네이버 '버드'도 떴다…글로벌 AI 비서 격전지 된 한국(종합)",
+      "source": "아시아경제",
+      "pub_date": "2026-12-16T14:59:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuMmdobmhxb3V4M01WcUp4NjNOSDJjUEZtSnNzdEROdThXQlRHTUVHQ3Z1TlRiaVZZOF94RXZKNUUzUE04NDF4NDc2SFNEQ1BlQzhCc2VESDZZWkpmNG9wNA?oc=5",
       "lang": "ko"
     },
     {
-      "title": "James Uthmeier: Florida opens investigation into Meta’s Muse AI over personal data access",
-      "source": "Florida Politics",
-      "pub_date": "2026-12-16T07:05:15+09:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGRFZllmVTBTQllWMUVWMzExWER1R3JHb2FUdG91ZXdFRDRvSXEtX3J0MExJcXJfMFlDcEZncE5CZUZ3YVJJOUZWdXY1T0M2Z3F1cDI3U1lJRlRRQm5idFNrX01yM29vWkNGTjhxdk8xanlCZDhoaFJ4c1otRlBENlpfOTlBTTR4bVdtZkpOcV9OUDhGR1Y2MldXTGRXYWgtUEktOXBJbmxjM0M3MlV0d21iSnp4bWJyeVhxQU1XdERTenpFeFE3d1UteUY?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-      "source": "ZDNET",
-      "pub_date": "2026-12-16T06:23:38+09:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1VSQVFhb3hZVkJ4ZjRQWmY0T1BEOGhWeHBwaXBQc0lKdm1IQzQxb0dMVWVZVzVabVJDQTdyNi1pTkY3QkkwVGV4d29RR3Nzd0ZwTS1KTTBOWnh0LUxwd2NLVkgyOWF4OGl0R290R1NmSElKX096UmV6TS1LYkZPWXdMZVFnU3o2VDg5QnpJNUtJQQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Meta Muse for Windows: features and app availability",
-      "source": "KarloBag.eu",
-      "pub_date": "2026-12-16T06:23:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMVVhdDF1c0lTVGVEeFJzQVNpLXktQmVBNzR1ejh0MzE3bmF6QVFfN3o3SDQtN0c3N3BRWHdtNEJoVUNNaGhkeHpPNXJ4UEozdEtOcFV0c0dHeEViSmFOdXVIeWxmQzBJNUhWbGJha3huc3RjMUtDTVAzbEFuazZMQ24xSmM1dndMS2JHM0IzQUxxc3l1cENUYlhEUk8xVTN5YnlHTkVTNEpGXzgzYVhJbEhsQ2FaRTNiYldNYW9R?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Google Introduces New AI Agent to Help Produce Videos",
-      "source": "TipRanks",
-      "pub_date": "2026-12-16T06:22:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaGNkSXYycXZWSUlUSlNVc2JXbXRMVlkxcHQ1NGlkazIwUWRBaDdMNUpLTngwYmI2M01EeENnWHFTQ1hfMXlHZExYYXdGMWFucWltRWFINVlmRWF3VmdscFJJQ2s4VDBTbDJXWHgxbkFDXzNlTmN4T0lndWtUNzBGV2dSdGV6WVl2aDRn?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "[분석] 제미나이 합류한 국내 AI 비서 10종 완전 정복…예약·조사·회의, 어디까지 맡길 수 있나",
-      "source": "아웃소싱타임스",
-      "pub_date": "2026-12-16T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqS2tGTGs1TEE2V1lyYmFnczdhQkU5MkY3a0tIeWJuQ281aGxuN0x5YmhzX19kY2ZaTzEzam1Ya3NxQzh4cG5DZlRfbG9WZ1oyTnBKZHdGM1RlRFh5LUlMVk9LWjdjUW5NdEN2NDNpaGJXZw?oc=5",
+      "title": "미용실 예약부터 쇼핑까지 척척…네이버 AI 비서 '버드' 써보니 [정지은의 테크킥]",
+      "source": "한국경제",
+      "pub_date": "2026-12-16T14:51:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15OXZvMTJvUnpsbmg1MXJUSjlCT2VUVmFHXzl2VVZwaUkwaHVRYzI5NWRwMXZGWWc2d3RRcEMzX3ZjUF9pQ1g4M2xDUlJPV1podVdXdXJzOXFJQQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[해설] 구글 제미나이 에이전트 한국서 무료 출시…메일·일정 관리, 음성으로도 맡긴다",
-      "source": "아웃소싱타임스",
-      "pub_date": "2026-12-16T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TSS1MeWg5U3l2VFRyYlpIZUNNSURFN0UyclBiQTB6alZnLWtBSnZrRGRSR0h4R01IZUczSTVrcjRXR0FvQkkwRVV4b1k2b0dMeWVuNGRROElWNDVVN3FNWTZyWk5FRGlmWVZVU1lodUJOUQ?oc=5",
+      "title": "챗GPT와 다른 길 택한 네이버 '버드'...검색 넘어 구매·예약까지 'AI 비서' 승부수",
+      "source": "테크M",
+      "pub_date": "2026-12-16T14:40:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lZE5ua2U4UGgwWXBYZDVMQVVjVmVvNFNDV1FnTElRdkx4cUMxM05vc2FLM3I4NnJoTENJOGltdVdWaGRmR1J0a3dzZXBwNUNLVWRLSF9lRm91VWctLVdaQ0xURWhwQdIBakFVX3lxTE5iOWI2RmxRN1NUNUtJem90d3VUZF9VRnpFTjBMWGx3ZE55X0JfQzRuUVlSb1BTRVZWWmlZMlQ4RmNZX0h3eVZrV3J4Q1BXbUVXZHROa25sY3ZFLVpCZWxQa1ZGejlCWDlKVmc?oc=5",
       "lang": "ko"
-    },
-    {
-      "title": "Meta's Muse AI Agent Is Gaining Traction-Why Europe Could Be Where It Pays Off",
-      "source": "NewsBreak: Local News & Alerts",
-      "pub_date": "2026-12-16T05:10:18+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNHlUeXFKZ0s2WTR3dlBrUVVYV3FLWkVnc0lvRWpnelpJalBydHVIc0Jxb1hmWTFsZ3hGaGgzVmUtdHAxUEZvU0g0dklhVkgyM3pPM1hHNkZWaWZ6X05zcWdENGQ1MzVvejVYSzV6dEN2S2UyM0RSdTBhNlAtMl92b3RYRDFPY2RzOVV4LTZJVFp3amJRNW5RTnVSMmVVZFdqaTljdXNNMHVYalVWX2pYNWJpYzJXeTVxZDJjTGhlN29kdlZTMzdtOHZPSzBieFJHM3B6dzFB?oc=5",
-      "lang": "en-US"
     }
   ],
   "news_count": 12,
