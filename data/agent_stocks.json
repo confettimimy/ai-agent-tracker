@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 09:05",
-  "updated_at_iso": "2026-12-17T09:05:50.320949+09:00",
+  "updated_at": "2026-12-17 16:03",
+  "updated_at_iso": "2026-12-17T16:03:48.995249+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,87 +642,87 @@
   ],
   "news": [
     {
-      "title": "[AI 칼럼] AI 에이전트에 빗장 거는 플랫폼…결국 살아남는 건 ‘공생’",
-      "source": "리뷰타임스",
-      "pub_date": "2026-12-17T08:56:50+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jZnkwSE5zYzQzM2hCNjMxN0dGcnJrT3M1MW1TeUpRdEtiSlJaQWl1QWFncHdkUWJBQ3h0Tjl6NkFBVU5hOEJHdkpSQm1DUnY0Ri0wVmROSDlBRFQzUW1KQUQzTk1zNlFjV0h0S1k4R1Y?oc=5",
+      "title": "AI 에이전트 보안 사이에라, 10억 달러 유치…기업가치 200억 달러",
+      "source": "위런치",
+      "pub_date": "2026-12-17T15:50:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TRGFHZS1zc0UzNEVlOXNjMTdDYmFJM3V4eVhQXzBhUFI2QzZ6MGtYS3ZocDY1UzdCbHFJN2RjZWF2YmxSZDBEaUJnbW1QZkN1NUZpekMzNGdNT0JrWFd3WnpnTHA?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Meta rolls out Muse AI agent to Ray-Ban and Oakley smart glasses in the US",
-      "source": "Cryptopolitan",
-      "pub_date": "2026-12-17T08:28:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IaTZRMGMyS2xiZ0dQWFd6dW9tYnByaWhUbzRyU3oxd282NDY5REN2OE1NTjJ3MHM5aUJSRDlmZGVSS19RSDAta2l6Ql9VTC16Q0RYSHp6V0wtdGw0SlQ1amM5RnFBRnotckF6ZWtUR2dRZWpmNmNJcg?oc=5",
+      "title": "AI 에이전트 상향평준화 시대…부이 “비서 넘어 ‘동반자’ 지향”",
+      "source": "동아일보",
+      "pub_date": "2026-12-17T15:44:12+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSVjVzNWxBOEYtYWVsbVBoVWhmUU0tOUlnYnRmM1RRaWNFVEJrZWk4S3lOUWJxZzdBZW1wUUlyQWxRMVYzQmEyalBselE1SHF2TXJCR2RQVEJwYVQwa015eEFiRGRHaVJqUGpNLXdlZ9IBZkFVX3lxTE8xSWx3dmI0NHQyVTlLb3NLbTFZdDFPUkZROTNoclB1bU1ZSGhzU2xpYzNaTUN1MXVZMGFvU1JBNU4tZTNwbWdCejBXYVlES3ZYRnNSWGZmYXYzSVAwY3F1ZHF1dzlKQQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[AI 비서 표준 전쟁]③네이버는 자체 '버드', 카카오는 챗GPT 품고…갈라진 한국 AI 비서 전략",
+      "source": "콕스뉴스",
+      "pub_date": "2026-12-17T15:32:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95WmZOR3BGaVV5ME1wMkR2bXZkS0tWcWlTcUlVWVVBTjVoSjVBQUJ6OHh0WkFqU1pCZTJzZEhqTVdwMXRSM2l5ZVVtY2tnMlVxdVdRTFZhNDRndjRiNHpVZ1c4dldNNWtBZEE?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "‘카나나 스페이스’서 ‘하츠’로… 카카오, AI 비서 이름 변경 추진",
+      "source": "IT조선",
+      "pub_date": "2026-12-17T15:32:15+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oek1pWHdoLXM2TTkwXzJJaUxvNGdsUXpTNDB1czJFT2VIeEw1Z1hZV09NaEZ1ZkgyalBJeVBIMFNsY24wODk0eElzeXF0UVhkanc4bkV5ZDNFa2tFblc4Ym5zSGxDRXVOa0pCc0VHSUTSAXRBVV95cUxQM09jT09XTnZWRHRRMXdUangwcjZENVRpQUJOZktpd3lhSmlQTlNZWkZXc3lmX3p0bkYwM2ctSjdqdmZkandWTDhFbmgycjdFem9zSkFZMXRpeVB0d2tNRV84OWVpVE5xQzZmRDBCYjhNNXpzWA?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[문형남 칼럼] 막 오른 AI 비서 전쟁 …승자는 누구",
+      "source": "아주경제",
+      "pub_date": "2026-12-17T15:28:06+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlcDhYM2xUMlhnc2tpWU5hak9QZW43czZiU0RRYXY1MTRVSklVdndnTjhRM3c0RzlCbnlKTXNid1BoTTlHdEVfUHR1R09sMS1lRmdBSHV0NW1RQdIBWEFVX3lxTE5fM3RTUXhPektwbmItSnlSMk5SR3FrQWg2a09JMVIyODNDUkZhczl3WWhCeXZ6LTFfdXUxaHVyOGh3YTBEYkxkZzJPc01rMmtsLV9GQ05RYXA?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "카카오 AI 비서 '하츠', 이달 말 시범 서비스",
+      "source": "파이낸셜뉴스",
+      "pub_date": "2026-12-17T15:23:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yWkMwWXIzNHAxRUdTdWdwNFRaMl9pSkhua2dqcU8xQk1GcUxXUUNfT0xnUnh0SEplb1NSQ0FxWS0wY2xoQzc2dU8zaEJMZ09xbTNIT0pPNzk1UQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "After OpenAI’s Dots, Meta Brings Its Muse AI Agent to India",
+      "source": "Convergence Now",
+      "pub_date": "2026-12-17T15:01:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0hpT2tHOHFlaVo3TjI1dWpjanhxbFYyUkpuSjhudjRtU2VkZVhVdXlrcUkxRzJvZU5YeGZ2UW5sRndvb0t1QmVLZHdIYnVUajNzRXhBd0hVZ2VIU0hEcW41SkkyUjdVS1czSFZKZWF2MThKT2U2T29UZzE0ZVR2UUQ1ZmZrNUx3emRFNkktbXR2OWZkaWxjejBuX1RkbmhQd0kyZ1Q1eG1VRXE2VnhuT3NPNTk?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "[체험기] 검색부터 예약·결제까지 순식간에…네이버 생태계 품은 AI 비서 '버드' 써보니",
-      "source": "핀포인트뉴스",
-      "pub_date": "2026-12-17T08:10:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RTU0yaHVBc0pWRV9wRzY0bGZNT1kwbjBRdTY1cDRybjFGVWNrQ2RlcG1jNGFNSGw4SnFqTVJwd19aTEFnVmhWXy1SZm5CMW5LV3VSVEJnRS15R3pPZFdpNHAzR01oRUNRU0tJUXQtQXZUbUnSAXdBVV95cUxPV0ZPNnpHbkp4cE80Qm1PUXA4LTNPOXRqY2NvTTdabGg2N3dCanMyMUpVRnpiZ2o4OHlBck1hQ3V0QmtZTTlSaXJyUm93YzN2Zlc0WTJtbzVTT3JvSzFkeDNBazhxUG1MWWZGdE4yNXdOTTdHY0pqYw?oc=5",
+      "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+      "source": "요즘IT",
+      "pub_date": "2026-12-17T15:00:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[진단] 네이버 에이전트 ‘버드’ 공개… 규제 족쇄찬 ‘토종 AI’ 구글·메타 상대될까",
-      "source": "이코노미톡뉴스",
-      "pub_date": "2026-12-17T08:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNLUI1d0R5TVZIb1pQRUFoa29XckJRazdfWGx5V3dTM0Ryc19sY2liUFZ3QnA4Yzhrd3pwdzJEMzdFNkdneHN3ZFFZOHFBLUxQcy1JTWtMSllxNTZBUjR3WE9NUjIweXlQSDVoTkl3?oc=5",
+      "title": "[체험기] AI 비서 '버드' 써보니, '네이버 안 일상'은 합격이지만 내 일상은 네이버 밖에도 있다",
+      "source": "비즈니스포스트",
+      "pub_date": "2026-12-17T14:47:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WZjRFVENKLU5mMEphZlNzQVcxaDZYcmFYdlFTQmllWGs2S0czR0ZYMWF5WGh3a0dQWXpOampVQVdaYi1YLWl2VV9fcWhjbkx0OXUxMWhXbTV5YTVnZ2lnMHdZWnVyT3lmTC1OXzZncWVwc3M?oc=5",
       "lang": "ko"
     },
     {
-      "title": "“AI 비서 ‘버드’가 반등 열쇠”…하나증권, 네이버 목표가 34만→26만원",
-      "source": "매일경제 마켓",
-      "pub_date": "2026-12-17T07:47:05+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAteG03NkQ0SU42NzY3R2xZMXF0TTdBQXYtMU1NVTc1R2FBUk0xdUxfeGRZdEFMVDhYTENVaFpVdFdFa3dINHJQOWlDZ3VaLTFvN3c?oc=5",
+      "title": "대한항공·카카오뱅크·LG유플러스, 시에라·메타 주도 'AI 에이전트 표준' 설계 참여",
+      "source": "콕스뉴스",
+      "pub_date": "2026-12-17T14:40:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2X0c0cENRLU9oQ2VZZzNVeXlkOEFWaUxWMHlHMVU4S2dld0JubXp6endmLWktdVV4dktJSUpuWFRUZ1NsbkFQT2hEVTgzejlTa0tTT1hBUTNXd1ZDLXdZVzFsdm5Dc1duU1E?oc=5",
       "lang": "ko"
     },
     {
-      "title": "“AI 비서 하나론 부족해”… SNS선 ‘다중 계정’과 ‘AI 비서실’ 실험 한창",
-      "source": "이코노미톡뉴스",
-      "pub_date": "2026-12-17T07:40:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVZWdUdG1GeHFsOXR5UWdMSFVCZ3NxV0lPQkVMMEgzYzVJSkExeXc0WjhKcmxkLUpqSldPekVSNGdxMG1ubG9jZVpGcVI5bEJEeFF6WEU1STdMYXNISUxoaVBWTlh5VEpmRWk2dEdn?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta’s Muse AI agent has arrived on its smart glasses, with a few trade-offs for now",
-      "source": "Digital Trends",
-      "pub_date": "2026-12-17T07:36:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdXZSYVNxMXJUbGlYZ3NuYklFWWlRNm9xNll4Q245N2NfaS1uUWxnbzZ5Xzh3aFU1b0ZGS0x0U2FDclZ4S1Z5d1IzRS1SbUJwS1FVSnJlQW5aTlZZMjNfMm9pTFNkUnVlTmhRR3BLaHpsYjRVSk0yZVFzejNmb3JiSlNZRmx5enZtS0ZoUTBwUExWLVM4ZnJvSS1BQjBLWDVSbjBrdXpWWDRWblZ5cXdmR3Zxb3FVQmR3dmhad3dubl93NW5UenBoY1FR?oc=5",
+      "title": "Meta’s Muse AI agent arrives on smart glasses, but there’s a catch",
+      "source": "The Indian Express",
+      "pub_date": "2026-12-17T14:35:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHB5UG13STRXT3NGcW9vcElWU3hhU1d0aWQ1dU0wU1IwbXdLSUtkVmh2UDluZ3ZpdUYtUXl5S1N1Q21HdV9HbFRrRlQzRUNoMm9iWWR1MEk1NTcxUzNJVTJjbFhPSkIzUUJNNWRuSVJvajlweEh4M1I5b0txZlppVk5heUhQbEZfdG9mZHBRMHdhTF9UWk1feFJKaURjWENlVXVrZGplc0ZYX2Mtdk00b3BEcHZTNzlhZGQxSXc5ZlZQYWVmYTFQQW5VWHJpNHpvOTE0WVlR0gHcAUFVX3lxTFBkZnhrNDJfYnFfVlc1QjF1TVhmTmRYMnlwUU4zbE1jUlhPcFEtRVhRSGsxU2U1MGYwcEhFTzhPUXBBQl9jaGdZeklnRDNwY3FoWVhkQmZsLUlKR05TM0RqWkVZZUxBZi1rbDVsT2l5LXd4MHkyY1hxandFYmVDaG45ZU9aZXkwQ1B0aWFKQkhnM01lenFTUC1jOXJCeVdOQ1lkUGxVT1NuemFFZFZvdlBVeUk1R3NmdmpUbk4xSWpocnQ1Z2toSTMtNVVLUlZQemw3d2xjLUJSQjNnXzk?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "에이전트형 AI, 대출 심사 테이블에 자리 잡으려 한다. 그럴 자격을 갖췄을까?",
-      "source": "Unite.AI",
-      "pub_date": "2026-12-17T06:42:52+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FU0lidURocEU3SE5yOWhLYVRsU0RvUXBNTkRrTnMxeENsTzc2cU40NHpDMTVuTnEtLV9CSnVTVjI4R0pNc2JoekExb2FzcEd3LWFaNTRZU2hWOXlaRWhOU3haYkJJUi1yV3ZLU1NCWm9ZTzA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta's Muse AI agent comes to its AI glasses in a US beta",
-      "source": "MLQ.ai",
-      "pub_date": "2026-12-17T06:29:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeTUzOHFkRzZiVnhJanhHbmNKQ3RENDlBS2c4clVtY05hZ0VBOGN6c2EwWml1MlN3a0Y5aDBiVGRuVnRyZllnajRaWDNiTjRVUDRaNXQwZnpTbU91VG1qNXZQVHdCQndCS0dydHRuRnEwbUdSeU1rcnZBRXFiRGJibWFTTQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "\"직원 둘 형편 안돼\"…일손 덜어주는 AI 에이전트",
-      "source": "뉴시스",
-      "pub_date": "2026-12-17T06:01:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05WTF4UlAyY1FYcUlKdVNVVUkyazMxQ3F5dG1yOVZ6eUhUb2FDN01YbXFLbmNPSjFJSFBWeGwzSUgyQUNaR2FJTjRUaTRjelZCc3F3T3NVSHhOTGFFUGhLdkxvUV9WY25ON0d1RElvbnNYLVlZc0VKc9IBeEFVX3lxTE05WTF4UlAyY1FYcUlKdVNVVUkyazMxQ3F5dG1yOVZ6eUhUb2FDN01YbXFLbmNPSjFJSFBWeGwzSUgyQUNaR2FJTjRUaTRjelZCc3F3T3NVSHhOTGFFUGhLdkxvUV9WY25ON0d1RElvbnNYLVlZc0VKcw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "‘K-개인 비서’ 잡아라⋯ ‘버드·모두의 AI' 출격, 불붙은 초기 이용자 쟁탈전",
-      "source": "브릿지경제",
-      "pub_date": "2026-12-17T06:01:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qZ2Z4ckV6Q1hRaExhZEtLMGs4RTYxSnZrb3NlLXlrQUNQYV9hbzJnamZOQ3JiX1RYNWVhQ2RyS2FJdzZuQXJySVFWdUlvX0JneFpEV3FUQmNUdw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "쫓겨나고 쫓아내는 ‘땅따먹기’ AI 에이전트 전쟁",
-      "source": "조선일보",
-      "pub_date": "2026-12-17T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzZKZmNSc0hpT0FRMkxVTFJFSDBHMDRwQ29za0cwLWNEd0tyTFVKNjl2QkJZTmFrMWt5eFRjRWpZY2hFYmgxRERrc2RibFdiaDhvdWs1azkzRmJtUXhQd25VMVJNaHZPQjBoYm1aNmdzODFta184MkhxQWxheEtsS3VtYw?oc=5",
+      "title": "AI 비서 내놓자마자 주가 ‘뚝’…네이버·카카오 딜레마",
+      "source": "매일경제",
+      "pub_date": "2026-12-17T14:24:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iWWt5N09FSkJmRWp5RGNTV2M3V1QwSkVJMVB5eHJ1OWhyQllRTG9Jd2d0YXVZc0Q2WVZKYVdFalBrZUdBY3lGcmxtaF9mc2J4bmk0ejV3?oc=5",
       "lang": "ko"
     }
   ],
