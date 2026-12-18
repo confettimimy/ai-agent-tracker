@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 09:04",
-  "updated_at_iso": "2026-12-18T09:04:01.317084+09:00",
+  "updated_at": "2026-12-18 16:03",
+  "updated_at_iso": "2026-12-18T16:03:07.449976+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,87 +642,87 @@
   ],
   "news": [
     {
-      "title": "중랑구, 직원 1500여 명에 AI 에이전트 지침 '두부' 배포",
-      "source": "국제뉴스",
-      "pub_date": "2026-12-18T08:39:08+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96c1lyTEtsNHVwNUk4OGo3MlFrZUg1NFNjYkpYZ2pMSmppa0V0dHFDMWVoQ05hTEo3dzJNRzRRNC1QcjhHekQ2MzI1aUdIMER1bWRmR2MxSElRMUN6WFYwT0tlTGQ3T3V3QkxNdk9B?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "기차표는 AI가 끊는데, 숙소만 문을 닫았다",
-      "source": "테크42",
-      "pub_date": "2026-12-18T08:37:40+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTVVQSjA5SnpXZThBZU41bHdKX2p6YnppTTk4NndHTmF2eVVjZXZneTBCS0ptZnhTX2JoZmUzUzNrVzhhektnVktBQUNHa2dzRVl5Z0tZLVdEazMxU0g0ekVXRFRzdHFIN1F5bF9wOVYyYkZUOWxPelF2bWgzQTFYNUU3Wjk0TVU2cEQ4eEYwUlFkZ0RlMnRzSW0wdzU0N0xDcmhKMllCT2xnc0IxQnA1RlhKeExhaVRyUlVKRmdTTHpxa3RLNTN5N3BFMHJtU3Z3b1ZsaFN5RjhCLXlzMGVSU00tay1McUowRkpJeWE3cU51eXExb21oVDRaWUVaZnc2eG5DSTZIcjA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "중랑구, 개인형 AI 에이전트 사용 지침 '두부' 내놨다",
-      "source": "한국현대미술신문",
-      "pub_date": "2026-12-18T08:11:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tZjhJeUJDc3luQ05HQlBiUlJPamxPR0F0MGFNcXNtWlI1aVlBZy1famhqdlY0aDlxNjAwRVNHaFdYZzl4X1hybHNON1FmQnlFbHJPQjZ3am9qZw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "응급상황에 ‘하나만 더 확인’하는 AI에이전트…‘눈치’ 참교육·검증 필요한 이유",
-      "source": "디지털데일리",
-      "pub_date": "2026-12-18T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Hd20tNzJhX1Brd3l0eWhnTEhsZmVSb1JpVEhYaWlkT0c1QWJQOXdWR1l3aEI2TElwWW5jYWI3MkVvVkVTbm9sMUduRjh3eGhYMjlhVEstWUI1dWUzQUZIRHg1LTQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[AI 대격변 2026] 답변 넘어 업무 완결까지…AI 에이전트 시대 개막",
-      "source": "IT조선",
-      "pub_date": "2026-12-18T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11a0dKcGZBRDNxVnd5M3ozOGhPdVF5TVFGeWIteEJ0eTVJMDZhQkNmOUt3VzBFXzN4M3JSZUlGVWVsUnR4WEl2WXczSzNrMEYxUGRNelBmNTNoX012SzQ4NEt0Q1RTY3A4aVpyQlVhU1fSAXRBVV95cUxPT0tEbUhXMmJsNXVOUlczZFFBbUVPSU1BUzFFQ2djcGNYNlFJRXVQWV90SFZ6NWF3Y29EeUprX2MyWjRzWHBJSWtYSkxjbURtMlVoTWhsQmlkUk5DVGp6SE1xRHRya1hZSG9JT01vWTBiUDJDVQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Visa (V) Brought AI Agent Commerce To Tens Of Thousands Of Small Businesses",
-      "source": "Simply Wall St",
-      "pub_date": "2026-12-18T05:11:17+09:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnRMVlRfcDE4XzJ5M0xmcnRZcDZITGY4M0JnQVd1M2tVNnlXWDlJS2M1UEhNRUw4N2tPLW1SLU9MYXZvWFZ3ME5lckJnRnh3NmtWZmRzczhfYVViSHZCOTBnQzE3TEtHSG9uYnF4Z0hhTWRMR0VWZS1QZXFQQ2pLY3VxQy02cm5yS1RyOUFQSHFnV2MzR0JuNzdUNndLT2pjMzMyNWlaR0RONjFBUHpQZm5WOFM4ODVzQ0llX2tueTVkRzdDSlh1eURyajc?oc=5",
+      "title": "What Can Meta’s Muse AI Agent Do For Small Business?",
+      "source": "Women Love Tech",
+      "pub_date": "2026-12-18T16:00:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXdRMmo0TkRNanB4SG5qMzR2YzN6RHlJaGt2bEItTEZMN0x1S05qTjF5eWd6SGw0enViMkZHbnlYbnA5aVVWNFp0S2VQbHRXUmxFakNWMEY2U0ZtYXgyMzJfVUNTZkxOQkRuYVNoOXJnZFptMVI5alhjOG9RSFFma0VjNA?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "Google’s New AI Agent Could Be More Lucrative Than Search, Bank of America Explains",
-      "source": "TipRanks",
-      "pub_date": "2026-12-18T03:17:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXRyQ0t6UWZsRzBMOElyTlA2WlhYSWM1aFExSlZWRUlNSkZ1VFdIOE9jczVibjZoZ0ZOdjNORC1memlPUms4TW5udzBmcy1EbHBsSjNOUlo0MUFLam1sWTk5bkUyT2dab2dZWm1QTlFDZ29TY3piWUZZTWNSWUppXzcxajJaUWFUeWl1emhLR3NRNEVRc1NTdnFnYmFpclFZX2NmRzltT1J5SGIxMlJ6Qg?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "AI Agent Tools Might Change The Case For Investing In Adobe Stock (ADBE)",
-      "source": "Simply Wall St",
-      "pub_date": "2026-12-18T03:09:43+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3IydDZKQW1nbXFaWlZTeFFqLUduRXY2VDFNT3NoeVhnYlJ0MENSS240RU1yWDdQaWVOaU9fUVZEeU5mUnZIYnBJZXNCNE85Q0V1Z1BzY2hzRHVzMTB1V0JpYWdVNk1NQTNIRWw0b1U0VUZuVXl2WHczSFJERVNZS0ZjbE5PalpnQzN0TERfcEo0Z3N4WjRSRHNnNks2Y2FDSWk2Qk45VFFKSXpDT21naVZBZjBiNUVod3RVaG42TjTSAcYBQVVfeXFMUElqaENwRzNQMm94aENIMllaakNpc0tOT01rNUJ3U21PRGEzam1yUmtucHQzNmdhRUkza2ZqNy1QZFpYNzlBVW4yQWFzUmtVMEQ3WHA3LWJOeS0wMlBTdGxyb3puV0xDWlJoQ0pMWExkQzFuRnFLTEdfaFJ5U0NHOXY0Yy1MTmQxWnR4VU5icG1PYUF4Z0NiZlNtYTNNeUR5V0V4b0pYZUhXX0kyVlA5eWJwZHFfdkJZOEViOGk2eUl0Q3FzTHFB?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Walmart says stock and reviews steer its AI agent's last-minute picks",
-      "source": "PPC Land",
-      "pub_date": "2026-12-18T02:00:40+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlh6TEtoSlBud3RvVmxrOFRZRFRvMFYyUWZ4UUFUNnUwUHZ1bThpREFhWjF3ekdPU2NVd1RJazJjZ1hEeGN1aVAwenNKeU9YRXQzQWJvdzVNbFhVSTluSnQyMDNhMEtWc29lT2JFUi1sa3JqQVJ2NkZaemlxc2dZYWRxUkVOR1c2cnpFQllNMA?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Gemini Agent: What It Does, Who Gets It, How to Set It Up",
-      "source": "Fello AI",
-      "pub_date": "2026-12-18T00:37:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43NWM4T0tFRi1YOVdnQk5STEsyRV9rWlJUZU1HeHNxUE1pVU92ZDZTa2tzenprMWhnZlVQbGJBa1l2ZVlDcWRkRQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "쫓아내고 쫓겨나고… AI 비서 플랫폼 쟁탈전",
-      "source": "조선일보",
-      "pub_date": "2026-12-18T00:34:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWGVQaUU1cjhVcWx6SGFyYWpUUHFrTm44cXdkc1ZPaGRXR3J3RGozR0ZGX3VLdmJqU3hzUUpQSEF1RERLRmdiRlp4dV9rREE4Yy1jTm42UnptRjZhbV9uaE5zTTczbzRBcmJ5WTBLQlIxU1FkMnRPekw0dkxRX1FKYmVtZw?oc=5",
+      "title": "\"쇼핑 검색 14배 빨라\"…키링, AI 비서 경쟁 가세",
+      "source": "이데일리",
+      "pub_date": "2026-12-18T15:46:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlpaQU5rYWJ2Y3VJQjRIZlB5U2FIUU1GX1RQR0lHZk93YmZucDlxZnY0Q0g0M2R5cEhBc3hXTXcyVUpOVlJCbVI0S3NlbWNWdmpGNVh6LUF1Z2xlRy1QbDFMb1RtdGhXUHFwaXNiWXZOM2pydm1NUmFrT0RSSU5SOA?oc=5",
       "lang": "ko"
     },
     {
-      "title": "대국민 AI ‘모두의 AI’에 민간 에이전트 ‘피클’ 붙이나…배경훈 부총리 “연동 고민, 면담 요청 중”",
-      "source": "플래텀(Platum)",
-      "pub_date": "2026-12-18T00:01:35+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1VVg3c3BLSm5YaXBFaEY5NVNYbTg3TnlhVk9iSmE1cHU5Sm51QlA5SU10OXVaQVFYeWRNeGJOM2Q5M09NUkx6RA?oc=5",
+      "title": "메타, 대기업용 AI 비서 ‘뮤즈’ 내년 상반기 출시 추진",
+      "source": "AI 매터스",
+      "pub_date": "2026-12-18T15:44:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRcUtrVWFKMXlJUFo0bk1rcFRLalFMa1pqNmVhOGFwRmxGZ1VZVVlrbThIbTZueFRoREUzcXRQeTA0ZW1jRUdfdlJBelBJTlNYZjY3bQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "\"30만원 이내로 출근룩 찾아줘\"…요즘 핫한 AI 비서, '팝업'까지 [현장+]",
+      "source": "한국경제",
+      "pub_date": "2026-12-18T15:29:52+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lanM5VWdld2VFd3YtX08tYTR5V2Vkc0FaQnJwZHJwNF9Na1BuRS1jTXhBWmxaOWNDZEU2WHBna0pxVDl6UHJBZ2FrX0xoRmo2T0xmTG1ZSUIydw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "라이나생명, AI 비서 ‘피클’과 손잡고 보험서비스 접점 확대",
+      "source": "신아일보",
+      "pub_date": "2026-12-18T15:22:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkTS1odUl4Z1BiMmVuQlBldUxwRVFSbDdZYXZfaEE0NE5CZW5LX0x2c0V3T2NHSlk5dk9fY2M5d29MREhMTnlObW9rQXdNOXVMdGVzWFF0OVY0V3hGeGtFdXpJeXhJRUFnTUZRTWcyUkY?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "\"AI 비서 안 쓰면 1년 뒤 뒤처진다\"…박채근 피클 대표, '생산성 10배 격차' 경고",
+      "source": "뉴시스",
+      "pub_date": "2026-12-18T14:53:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Yb3RGOHdhTFh6VEpEQXY4dVJUb0J1V2tQNmF5a01PZjJydE1wN3BZMkNMcVY3bVRJLTdHWHhsa2NWYm9KeTh1enNFT2lMM1lSMmpkeWNpbFhUTnd1cms3Ng?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "배경훈 러브콜 받은 피클…박채근 대표 \"독파모 도입 검토, AI 비서 표준 마련 시급\"",
+      "source": "아시아경제",
+      "pub_date": "2026-12-18T14:31:33+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wWGozNmR3WFdQbkRnX1dCa3hNVWZRb3ZCM3dNSlBzU2hYenEyQjJ4MVFuVUlYVkI2Znh6Nnd0QTZIZ2RTLWFJbHM4ZDhDTGpmVDY2bG13OEp0d250STVYSA?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "라이나생명, 국내 보험사 최초 AI 비서 '피클'과 맞손",
+      "source": "데일리안",
+      "pub_date": "2026-12-18T14:27:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZHU4NGhQbGhLaFB2X3B1RjNQT2cyOVdOUnF2aDJUc050TDNySWFmOWlIS1JfWmVNc0VKVDUzY3JrRUtBVmMtT05lYTRfZXlTMTVXdlZhUm56V1hwek12MS1Fc2FkZVBFMTJzdUZ2NEdXWXY3YW5SSjdpWVltTGptd1Z1MVVyU1pFX2Fucm51UUFCQ0x0anhNRF9zS3k2UHJtNlZ6QzY3S2p6RjdtSmNPbDV4MmRRY0diNFJWMzRNRmNlUklXUkhyQ0cwRFA2RGVnRm9YVGRNdDZ5WU84bUVOZGpPV2d4TTVJamRWQy1aV2g3X2gtUi1iQ3lDeDN5b0Ffei1z?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "라이나생명, AI 비서 ‘피클’과 보험서비스 접점 확대",
+      "source": "팝콘뉴스",
+      "pub_date": "2026-12-18T14:24:41+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSW83NnctQTlrMGZsQ3cyQTcxUDhRNDdKNzhwbllZNUVMUXBRcVFOajJPZ3ltMGdPSG5xYjYydWVpYVhSU19yUURGbi1WY0NYMU1nSGgtRi1zWXBzbUZDTXZselBQaDFZYktPWS10MNIBckFVX3lxTE8tNGRRT2NMNHlXZ2wxSlg3Z2dLRHAxd29tNnRRUTBxWTQwRlFCNDJkNjg2dHpXbTZDanZ1cFpXcm4wNGFISWJGLURvMUhmU3NWd0cwaHVtMXA0anVaQUUwNzlYUmc4TTBpelM4ZnR5czFEdw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서가 해킹되면 내 정보는 어디까지 노출될까...큐빅이 제시한 '에이전트 보안' 해법",
+      "source": "전자신문",
+      "pub_date": "2026-12-18T14:23:15+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GbHNmWWI0bExKU1owSVlkdnh4b3JzOV8xcU9UN0w1aVZFSGNvSFdJWXpoQXRNVVppUjBTVVBINE1IcmRzZlU3OVJadDBqdw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "쇼핑 특화 AI 비서 '키링', 출시 한 달 가입자 10만 돌파",
+      "source": "AI타임스",
+      "pub_date": "2026-12-18T12:52:50+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PVGlZOHRWY1VqNXF1clZSd0VFZkp3aVpkSTJNUGpBdG5mM0xlTGwyTlhMM01wVUJCSDJENmI3M21vcjF1MENicHdZMUhBQUg2VUJvUU9BWFlnLThrQWR4bmlUdGdZcExsV2c?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 에이전트 피클, 알토스벤처스·홍샨서 700억 원 시리즈A 조달",
+      "source": "위런치",
+      "pub_date": "2026-12-18T12:48:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtczQ4MlRaUlhjM0JIa3VMZWh4UEFTOXVrVjdPVjIyak8tMnFVWnFOREpQbUU1MExsVE5aY2hoVFI4azE3a3ktNVhqY2wyVFVCZFpzOXFyYk5ldHo4RjBDWjU4Rlc?oc=5",
       "lang": "ko"
     }
   ],
