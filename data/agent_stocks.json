@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20 09:05",
-  "updated_at_iso": "2026-12-20T09:05:21.907363+09:00",
+  "updated_at": "2026-12-20 16:04",
+  "updated_at_iso": "2026-12-20T16:04:35.179286+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,6 +642,48 @@
   ],
   "news": [
     {
+      "title": "[윤성임 AI리터러시] 피클·뮤즈·닷츠, AI 비서는 왜 기억을 지우는 법부터 다를까",
+      "source": "파이낸스투데이",
+      "pub_date": "2026-12-20T15:28:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUW1xQlQwdWVPNW54dE1jcUhsSWpDYlM2MzdjWHpJclU3X1JXaXpFSGo1WXV0djNuMWxlQkdRbmtPOEo3V0NNbER4eDhUOGdVR2FBcWlPWS1VcjVBMEl1WjY3QWZKaXAwV2wwWg?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
+      "source": "AI타임스",
+      "pub_date": "2026-12-20T10:28:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BWHZERHJlR3BwZjBFc3JvR2tSZGozakJSUkF2Vkc0emh4WUt3QW1mQnV5aktZZWV4cEF3N195TVR3NDhYWk9FdFRaWjFHb2lpZlRFd2hTbmI0djVXUFVRTlVXYmx5TmVqMXc?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+      "source": "요즘IT",
+      "pub_date": "2026-12-20T09:38:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서가 기업과 대화하는 법, ‘포피’에 100곳 모였다…피클도 합류",
+      "source": "와우테일",
+      "pub_date": "2026-12-20T09:18:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QYUlYWWlYNGVpT0c0OW05V2ZDRTJVbFhBWnZyVUZIT1dwQWc5WVNDUWR4aWx4Z3h3RG9pV3VPaUVsTHNpeE1aZWYtVWNLNXc?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "사고는 AI가 치고 책임은 내가 진다?…AI에이전트 똑똑하게 쓰는 법 [경제한방]",
+      "source": "KBS 뉴스",
+      "pub_date": "2026-12-20T09:00:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQYkRmMkl3NWNvMHpTUVVuRGMtS0RZdUxfUjFvUTZ0VHUzNjhwVnBVM285VjJrc25kcjZSZWlKSEpNeFJuM2xlYk9QS29WOVBiM3JBSFZKSVg3WVBnNEc0S0NWM1liQQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "“주말 기차표 예매해줘”···네이버·카카오, 빅테크와 AI 비서 맞대결",
+      "source": "시사저널e",
+      "pub_date": "2026-12-20T09:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IR2h2X3pUM2l6aW9ZZzJleFIwa0Q4T1NsWEtMcWROMVJLTlA0WWFFNnp0TkFUc1lxWjhvcjR4SmxHSUlnS2ZacktmSW1sNGZMVHNtUF9xbVdscVJsQ1dXN1N5NVJGMFV4cFpnRnJWX0RoQdIBdkFVX3lxTE1hTU9sc3lCWEhZX09rMThHclJLSTc4anhSVHN3QjRvcXNWMDRfdE5tMDVFc1JabDRNUjJOTE1MNWJPSkdiTXp1RWd3dDFJNDJYYmJxOXJZOU1kVTZSMF9fN2FwNm9fTTh4dmV5S25ZS2JicUxrb1E?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "'내 손안의 AI 비서' 춘추전국시대…오픈AI·피클부터 네이버·카카오까지 총출동",
       "source": "더구루",
       "pub_date": "2026-12-20T07:30:52+09:00",
@@ -666,7 +708,7 @@
       "title": "차단하면 ‘고객 이탈’ 우려…‘AI 비서 vs 플랫폼’ 경쟁 딜레마",
       "source": "에너지경제신문",
       "pub_date": "2026-12-20T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wVjFlN3M2enhBWVctS04xWmtwX1hEUW9tOHBQbzNQc2lxMDg3VHhSa1V6bTE5OWRHbTdmNXFqQkhFRkJiZHQtMkYyU2VheFdRTmhPaWFBZ1llcldhb2ZtaGFuZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeUJkcjlRcjFMNkE2anRPY3dlUmp3dWk5UXF6Zy12S0ZtMkRMYXRqX1lCdkdPSEtJa0U2M1d5WVNnV2k3NU9vNENibW5DWFYwYm9XYjVMaW9aY1E?oc=5",
       "lang": "ko"
     },
     {
@@ -677,53 +719,11 @@
       "lang": "ko"
     },
     {
-      "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
-      "source": "요즘IT",
-      "pub_date": "2026-12-20T01:31:59+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw?oc=5",
-      "lang": "ko"
-    },
-    {
       "title": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse (SPCX)",
       "source": "Seeking Alpha",
       "pub_date": "2026-12-20T00:49:36+09:00",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU1oUEMtUDRSMGFWT2pfbERNZGNiT0FCQjE0LUlIWHYzS1JHRG1BRGctOW1hUlRxaEJTaWhkSzdVclZlQXRGSnotODExREN0VUEwM0V4WTZwZXJsMnIzWi1PaWlqSDhzY2hxOE40NEtqa1ZYT0tuOGtWQ3ctT19QSkNwSDlnUFd6TlZIZkJZU2ZTbHNtNHJsc194MHRGT2l1UUtzSWVBaEtvTDc3XzhCbzFnaVQ0OEVt?oc=5",
       "lang": "en-US"
-    },
-    {
-      "title": "Meta’s Muse AI Agent Gains New Image and Video Generation Tools",
-      "source": "Vocal",
-      "pub_date": "2026-12-19T22:46:39+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEV6Z0pUYWlYOENnM0hPOWdBc05UUEo4VHZ1TGhlNEV0T21iRjRLZUlPLUpwMF9Ka2tJVl8wcUQ4cFo5UmZxclJwUUVHa0pSaXdHOUhhWmc4UHJwYmN0WE1BTVlKSVQ5aWVZSG14amtfNC11VFdmcElYdEN3NlY1VkFXUTVlNWtvcHVRc3dR?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Meta’s Muse lands on Windows as the AI agent expands into its biggest market yet",
-      "source": "Yahoo Tech",
-      "pub_date": "2026-12-19T22:18:36+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0szR3ZBbDhOYlJ1R3BwRlcwNDFsQkt6YkFiMURhRDQ4NnBWbUt3bVpaWkd3N0VRTVNHNFpnWjdOZUtuSjBrR0RkX0J4Zy1TbUJVVUotUlh1bkRlMGVNQ0lJcEVLWm8tbzV4NmpkVW1scmdiRDVPMTh6WUdKeWJma2NOZDgzR1hYSUFaaQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "“30만원으로 주말 여행룩 좀 골라줘”…쇼핑 돕는 AI 비서 닷츠 써보니 [현장]",
-      "source": "매일경제",
-      "pub_date": "2026-12-19T20:19:55+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vRzljT0dGTmNUaHpqc0FBN2NLYWprZXIzeldKRk9KQzBmcjlGYk9xbGpESDJLeVp3b2I4eWZoSE91ZHRzVnozTHRzWnpUN3RHMjZhQUR3?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "'집토끼 지켜라' vs '올라타자'…유통가, AI 비서에 엇갈린 셈법",
-      "source": "韓聯社",
-      "pub_date": "2026-12-19T19:12:32+09:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PTGJxWE9fV2ZUMlNJVDZ3aEFGZ1NmQ3BnSlBzdWt1a0V6Wm5OX3NZRG9vVWVpRTZqVnFhTFhXeDVPVHhfWEVUcU92SzdHOUNyVDlfd2laQkxFSEdDbVlWRzdXNEVzZWNrOWo4aTZ1N3N6UTYxZFVQUlpkQQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "“크리스마스 케이크 예약해줘” 한마디에 화들짝…AI 비서들, 비교해보니 [AI, 뭐래?]",
-      "source": "헤럴드경제",
-      "pub_date": "2026-12-19T18:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZcUpYSHBjaUJQWFJCbHRuOTZNd1J0WFBOdmkzdFRSMl9sYVRJOV9yb1g1aGpWclRWTlYzcmlZRE1TZzBfdjJtWF9UcmdfbnRxdXZuUndB?oc=5",
-      "lang": "ko"
     }
   ],
   "news_count": 12,
