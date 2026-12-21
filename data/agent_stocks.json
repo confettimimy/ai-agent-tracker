@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 09:03",
-  "updated_at_iso": "2026-12-21T09:03:57.966482+09:00",
+  "updated_at": "2026-12-21 16:03",
+  "updated_at_iso": "2026-12-21T16:03:20.521194+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,87 +642,87 @@
   ],
   "news": [
     {
-      "title": "AI 비서부터 집단 해킹까지…2026년 AI 사건들",
-      "source": "컨슈머타임스",
-      "pub_date": "2026-12-21T07:59:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQzRob1hMLVg3TXlTeU5FOHo5STZURlpsVVFZU1pvX05CNEE3MGJ6QlhPN3NTeFJCS0dvRGhSV3hrU1pmX3VtSTJfQ1c0a1R6NmRvSEFxWGNpWkNuTWxteHdkbUhJOHJrTnc?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "가계부 넘어 금융비서로…AI 소비관리 서비스 진화",
-      "source": "디지털투데이",
-      "pub_date": "2026-12-21T07:30:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMFdhSnd2cHVNUXhjdnBIVE15VDdNVUNjVFZQYk9zTjh4LXo3dkd6QjlfMVV1MmdGbDUzSDBwalFhcDhrdFdZZFlaMW1xN0VpVnRPMm5FM010N1FxYmUyWjFCUHNsbU5MM01oTUJreGp2cHM?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 비서 '뮤즈'에 털어놓은 속마음이 광고로…메타, 과거 대화까지 활용",
+      "title": "AI 비서가 사고 내면 누가 책임지나…이용자 보호 약관은 韓기업이 앞섰다",
       "source": "이데일리",
-      "pub_date": "2026-12-21T06:02:26+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU9iaXQ4RWJSNDVMR1pLZ05GdnJQUWcxUFNGV0t1WXpkeVRSMlBxamNhWjlmRWdGZExCWEFuRFlseW56ZzJZbklEdEtZVHRUNEpYOHE3OWV4MWtlRDJ4X3QtTGZhdlJBX01RYXdJQzJwUHhpLXd2d1lFWVJhemVwdA?oc=5",
+      "pub_date": "2026-12-21T15:55:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcURFaHR2Z0l6NTBDZEtFckFhSVZkTzdhcHRJMTVjMEtrMEFOQ1ZBclpOdWI2bEpLMWYyOERxUVYweGFmWFh5eV9yMWx1WDFJMFd0c0pGSDJyemlhXzd4dlZQNFdsaXpWZGtsS0ZVOEZjdnpVTHpNd3lacUYwUWNXXw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Video | Meta Muse AI Agent Arrives In India",
-      "source": "NDTV",
-      "pub_date": "2026-12-21T01:54:34+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UOHVER1p3UXhYTVV3d3A5X0VkNXE0Q1AtRUJZd2p2a3lSQjlaeTY0dEFHd3N5VXF0a2FDNEJHZUpHSDlJSmN6ODFDZGk2T1h1My00eEo1TkNseDJFaFZtWFNORkd6U3Fzc2dIM25yUllIRjdvYWR6aWhn?oc=5",
+      "title": "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+      "source": "지디넷코리아",
+      "pub_date": "2026-12-21T15:26:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93bm1wbndKUFhZUUdVUVlSdEVKVmszY0JmaHlWVVNOSlU5NU5GdmFubU1qWG5DRFo2UFNXbnZHTDlzTlVxSkxOOU9HckdNWF9zRk5Wb0x3?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "We Let AI Manage Our Stocks—2 of 3 Robinhood Test Accounts Posted 'Double-Digit Losses'",
+      "source": "BigGo Finance",
+      "pub_date": "2026-12-21T15:26:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDejFNRzJNZ0Mxd3M5UFJEZHlrYTZLMHR3X1N1NG1ldDVwZW1XalNONzBYZElpYmZkM1AtcmZXMTJ2amJRZmVhaTdfcWxzTHNFMUJFbElHc0ZFMlRONFJ4dTNWNjdDeDJXNUdEc3dnXzJpU0VLTVE?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "AI 비서 일하니 광고 매출 ‘뚝’… 고민 깊은 네카오",
-      "source": "조선일보",
-      "pub_date": "2026-12-21T00:33:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3NMRzBhb29idGlXQVF0b1BWa1B1VTFIZVJKd0xzSVQzbDh3bWhhaVU4c29pblRWNll4RnlxbmFac3ZOMXYzN0g5VHMtQUZFNUxrMVVYTHZvWWIwbElzdVBJMkpyZHVRX201bFNkd2ZZTUVUMURvUHhONzkxRWQ2TUxTTQ?oc=5",
+      "title": "“친구 초대하면 네이버페이 포인트 지급”…네이버, AI 에이전트 ‘버드’ 이용자 확보 나서",
+      "source": "문화일보",
+      "pub_date": "2026-12-21T15:11:55+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56bkFrTUUwX3dxd3dlbldBOFJIbktXaG05alNzMnExVVdMeFRmUG1CVFhYNkcwUjhaaUVxX0FCV2xWLTNRR1dtT3NzdWZBWUZ1?oc=5",
       "lang": "ko"
     },
     {
-      "title": "‘AI 비서’ 빅뱅… 한컴도 내달 국내 출시",
-      "source": "동아일보",
-      "pub_date": "2026-12-21T00:30:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FeFBuWWJQaEJaOTNMdVdZVlh5cS1Kc0M3ZHpndmJFZ1JzX2hIU2NFQmRLdmY0M2Faclc3OWhEb3ppY0w4ek1lSWtGakZyYlQzNHlzbUJCbEpDdnhIZVE4a0ZoSUdMU0F6clpqX3R4OFdaT0ttZUVjNmUxX0hnQdIBZkFVX3lxTFBtMzZubVhOUVczcHl4ZmZNVkRQbHE4YkNtLVBET3VkNWs4VlBvNmFkZ3Q0eGY3dmJ6ZmEzVGFpSmlTSTdzbUlQUVBGTVFHNXY4ZzB4WGcxU0NIRzk5WjRKV2NSeWlSZw?oc=5",
+      "title": "’한국형 AI 비서’ 연이은 출시···“에이전트 격전 시작됐다”",
+      "source": "이뉴스투데이",
+      "pub_date": "2026-12-21T15:06:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aS1F1MmlsNnRROExVbmxhdzZ2Z0s4cEtLNGx4S09KWXdiNDQzTHBjTVRFbEQ0aTB1a2dtaHRjRFFsWmc5ckk5b2phZy1aZGVMdGZVa2VXcERBSXN6bmN5M1FHdndXUzZaNGJoMGZpdWrSAXRBVV95cUxPTHF2eXQ0OW9NcFFKZTFJV0dPNmZvYnUydUpiYVZoRmtTTkdkZVlYZzVCT3N3Y3k2YnpLd0xTcjNrM3VST0stZmxmM2tCS0E2MjhhaDA4ZnlRNXBWLTFBdkxteEZSYkNtQkZKamtLVTZtZUtWZg?oc=5",
       "lang": "ko"
     },
     {
-      "title": "심층｜전화 대신 걸어준 AI…은행은 “실수도 고객 책임”",
-      "source": "OBC 뉴스",
-      "pub_date": "2026-12-20T23:01:46+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42N2JlU1FuQXV4QlNRWFBRak1ZbUNFR0FpSjhVZ3lTaGd1NExMbkVXc2lCWGhTZ0taMmNwV1V3d3hpR19uY0ZzR0JMQzNmRkRsMWFlVnA4SGE2LWRqVVZVeDgzOTFNVmtJWFE?oc=5",
+      "title": "AI 비서 쏟아진 일주일…한국인 268만명은 '이 앱' 썼다",
+      "source": "파이낸셜뉴스",
+      "pub_date": "2026-12-21T13:09:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BOEUwVHAtM3NhRU5EOW1lTFAxanRHNGZxZm1UYUJNMlVUX01XX1o2WUZTZWFkcmZ2TktWTXpBMUVvWFZIMDJNT2RYQXBSak03dk1XLU5xbWxHZw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "정대천 오픈텍스트코리아 지사장, \"쌓아만 둔 아카이브, AI 에이전트 만나 블랙 데이터에서 가치 데이터로\"`",
-      "source": "테크수다",
-      "pub_date": "2026-12-20T21:42:47+09:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRnJWUEcxTU1NLV9VdTVRcVJva2FkUWNacEJXSldLV1BQWS0wZDU2REV0QVRUajZRSmhEeUttU3VtbUJOWmJCSjQ2R05MNFZFcHNPRTlCVTZBaEFidDBwbDFweExyZXNoWjlfcUc1X2JMcGc0ZzliVjJHaklrQlJJVHMwOUNjUUZOQzBoWVVXRF9GWnUtSDFJ0gGcAUFVX3lxTE9KWUFCVGRfSmdBazRnbF9nR3ZlcGlVT0YtbVZFTHBiS0FoNGVidFF3S3RhUFNVQjVFd0czUy1zVDNIQUxVbHJHQ2V1SmE3Tmh0UDFxWC04M0tXd016cTFGTWx6WmJCeEtsM2hoc2lBTDVfRVRqcExKeElyZ0haNHE3RG5kVkg1c3N6Y2xGTDNpS2ItOWFENmVJWVVUMg?oc=5",
+      "title": "네이버 AI 비서 ‘버드’, ‘크리스마스 친구 이벤트’...친구 초대하면 포인트 지급",
+      "source": "컨슈머뉴스",
+      "pub_date": "2026-12-21T12:21:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFX2pnQVdWLWNCWVVUdTN4VkQ0VTA0OEx1bDliNjVhWHRHeC1Ial95Tlotb3lsbWYyUFJvNkh0Q2xXcVRnN1FlUVNXNlhxSmxGclRFMUJDTFFqOGtqUmo4?oc=5",
       "lang": "ko"
     },
     {
-      "title": "\"귀찮게 뭘 일일이 찾아봐, 제일 싼 걸로 사줘\"…AI 비서 열풍에 위태로워진 돈줄 [주末머니]",
-      "source": "아시아경제",
-      "pub_date": "2026-12-20T18:32:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xSXBoZlZFc192TkdKZG13MVB4LUdqTWkzSU01a1NUMzYydkZKRjhtOTZiVkZOaVItNEQ4eU5WVHV1dXFHQlF5VFZ0N0MxUTBiVDljdFBLYmtQd0lhUjczLQ?oc=5",
+      "title": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세",
+      "source": "AI타임스",
+      "pub_date": "2026-12-21T12:13:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42QWNnZGtua1FQd0lCQUxyNVpTQjZIQTdyOTRKUjR6VkxjT3RKRm9TWkRsNFB3OVZHYVhfWjBVaTluQS1lN2VEb0l5dFZfdzNWYXdLT05vbExxclVMVUJMNm83VzJfTjFwdGc?oc=5",
       "lang": "ko"
     },
     {
-      "title": "공짜로 풀린 ‘AI 비서’, 뒷단엔 토큰 청구서… 무료 AI 이대로 괜찮을까",
-      "source": "이코노미톡뉴스",
-      "pub_date": "2026-12-20T18:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYcTJocVJ1eGFxVVlRb1lFaGNJQ2dsWmxYbHliUzR3VU9EaWc2Qnk1VkR4V1AxN3l1am5NRnRCWWpBVVphRTEwTTVtNlZMUG9DX1p4Ty1RZlFoQ0tJV3oyb0pEc3FsRmhJdXVPR3lR?oc=5",
+      "title": "AI 비서 앱 6종이 맞붙은 첫 주, 빅테크 공세 속에서도 선두는 피클",
+      "source": "플래텀(Platum)",
+      "pub_date": "2026-12-21T12:07:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LUzlhaF93ako0bEs2ZG1jSGRkc1NGMmtUR0tmTHJQM1RaWnNBenJPcGV0d2RJWURaejVkeDZrQjNraUVsVWsteA?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Meta's Muse will use your chats for Instagram ads: What about the EU",
-      "source": "Notebookcheck",
-      "pub_date": "2026-12-20T17:27:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1VGZW1BcHIxRE1lczNmTHY0cVo2dXM2dHVmWnIyMXl4TUN3ekU2WG5BRUh6Mjc1bkJrTGZoUUpoTzk0cXN3cnVlOFVscEt3RUFjQkNmcTlNWDRhNUJoXzRhLVdsMm1kMmluTGpHZFE3cHNrQWs2S2tnZ0hqeENLLVlDUXJaOVM4NDBtOWtDcERoZXpNRWYtMU1iQXJSMXFsR2U1X3REdlFUckJXYm1LRmxB?oc=5",
-      "lang": "en-US"
+      "title": "단톡방 AI끼리 여행 조율… '2000억' 부이 vs '4000억' 피클, 승부처는 유닛 이코노믹스",
+      "source": "kmjournal",
+      "pub_date": "2026-12-21T11:31:23+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxc2p0M3p4b05iLWdBaUd2V3dvN3UtVzJyZEhPTklILTAwTmJRY1VTZkdwb1lvSFREcjZjczA5cy1ybDFqbWVSLWFBd2x3dnZ5bmR4b3dIV3lyeDFwX0RNTmpvUmNhdG40NXZr?oc=5",
+      "lang": "ko"
     },
     {
-      "title": "[윤성임 AI리터러시] 피클·뮤즈·닷츠, AI 비서는 왜 기억을 지우는 법부터 다를까",
-      "source": "파이낸스투데이",
-      "pub_date": "2026-12-20T15:28:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUW1xQlQwdWVPNW54dE1jcUhsSWpDYlM2MzdjWHpJclU3X1JXaXpFSGo1WXV0djNuMWxlQkdRbmtPOEo3V0NNbER4eDhUOGdVR2FBcWlPWS1VcjVBMEl1WjY3QWZKaXAwV2wwWg?oc=5",
+      "title": "AI 비서 경쟁 가세한 한컴 노마디안, 출시 두 달 앞당겼다",
+      "source": "kmjournal",
+      "pub_date": "2026-12-21T10:30:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tN0tCdnFsNEZoWGVkS1VFXzVLUnJoUHlwak5WbF92X2xFSlRTNkZkZzE4ZWRTalRXUWgyNUFvckdXRzZoLW12RThPS2YyM0ttTlBIT002S0RFOWhPUGROLUZVaXY3XzRJSUY0?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[김들풀의 주역 2.0] 27회, ‘광장’의 종말과 ‘집사’의 시대... 피클과 글로벌 AI 에이전트가 그리는 변화",
+      "source": "ABC뉴스",
+      "pub_date": "2026-12-21T10:10:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00RTJyZTh6RThKaDc4dHZRcEkzbVRxNVQyQmpaNWtiTTEzbGhxa2J0YlVGZU5GUEYxMjBsLTdMN3dWTTRRMTNTNF9USi1XYVdkcmJERVAyZ2wzQzI0bjRxd0RCWdIBZ0FVX3lxTE1sdnVKdTl5ZXV4ZTAzVmpES09tUHZlM3ZwZFV4NzljN1Juejk0X1lLZV9zaXNDWDgwZnlRWmpnRDBKQkNrazFjNUZpQ05tVXNHU0I0aDR4Vmdwb0VFdG1ScXZSOVd1R2M?oc=5",
       "lang": "ko"
     }
   ],
