@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 09:09",
-  "updated_at_iso": "2026-12-25T09:09:01.990965+09:00",
+  "updated_at": "2026-12-25 16:07",
+  "updated_at_iso": "2026-12-25T16:07:35.254064+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,6 +642,34 @@
   ],
   "news": [
     {
+      "title": "AI비서, 서로 결혼하고 44회 키스…딸까지 만들어",
+      "source": "동아일보",
+      "pub_date": "2026-12-25T15:46:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcmJmSEE0NV9Uc1lUYzZlOFZOc0w1RzM4X3lNZW5LaTRMdEJmWGIxbnVBbjhlUjhCTmNwSjNHb3FOZ1B0VTJkNGU1enRXOEVFcFlVcng3X0tmYmgzZER6VzMyLUk2QUtpU0oxSUh3V2hyMU3SAWZBVV95cUxPRnNrdWJxS25EQVlUS2hUTllrZWFiRkMwTnZ5T1I1ZmtkY1BnN190S0RQSmdPV0pDZWFvZXRTTkMyZDU3cG53SkZDVFhyclN3Q3dBQkVJUExtTEdNc3o3dzFBbXNYd0E?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[심층기획] AI 비서 6종에 '결제 수단' 물었더니…카드 vs 코인, 승자는",
+      "source": "블루밍비트",
+      "pub_date": "2026-12-25T14:50:08+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WQjJrZFJDVXd5OU12WE80N1hrc2NKR1dZMkd1bWotZTJ2TEMxUm0wTWh0S0RxYW5DX2RTMGV4YU9iZVdNX0NyeTNLVm9JWkdI?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "제주미에덴팜 x 줄갭, 농장 AI 비서로 중기부 장관상 수상",
+      "source": "씨원뉴스",
+      "pub_date": "2026-12-25T13:57:20+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEcW5OVllqLU90M3FWTU8xNXN0Rm9KVnVkX19IYWVwa0xGdjZVNUVQcVFuTnBuOEI3WU5vak1sc2l0alN2X1M0VjU4N2R0MlluMk80bkZZWmYwZlpxb2hrM2ppbFRYYjQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "메일 확인하랬더니 해커 지시 따르는 AI 어쩌나…내 말만 듣는줄 알았던 ‘비서의 배신’ [AI, 뭐래?]",
+      "source": "헤럴드경제",
+      "pub_date": "2026-12-25T09:46:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wdTFtdE1hSnVwTW02X25naUg0ME03MG4tZGF0Yk5VOXlwUWp1T2FMRkpEZmRsY0p5ZFpKcWYzWmllTkNVTmVwWE5wckhBNXpOOW5xdkFB?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "가계부·재고 관리 앱 직접 짠다…AI 비서가 만든 '50대 코딩족'",
       "source": "뉴시스",
       "pub_date": "2026-12-25T09:00:00+09:00",
@@ -650,9 +678,9 @@
     },
     {
       "title": "[단독] AI비서, 나 대신 예약·쇼핑…개인정보 동의 절차 간소화된다",
-      "source": "미주중앙일보",
+      "source": "중앙일보",
       "pub_date": "2026-12-25T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nQzEzQVMzcG5MYXZXVEY4WVZQcnRtbXBNRlRoYWN5SDhRVXVJVWJ3bVlNcmtOSGdMYWlVOElUVTExZzdzNUh5N21jUWgzR0ZSY1FEbUxwSGtLRkFlWUl1TFF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wYnMwanFpSkxVS1lGNFduOUw4RGl6Q1Uyc0lVYmd6X1ZsbWUwaFp1dDFoY0gxbXMzUDg4ckJydTNndHJKWE9Za09BVmU1TkRIZlV1YWVn?oc=5",
       "lang": "ko"
     },
     {
@@ -696,34 +724,6 @@
       "pub_date": "2026-12-24T22:09:31+09:00",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1poZmFldnFZWTBmN0tJbEpFdGRkcXJzZ3dHMVRSTi1qQlZpQ3Bud0lhMnV4QUhYRVduU3hTbzFXYlNWbEtpaHUxS3V6SjhBZ2Z2cVVqU2ZiVUhUWlNLcW5lTGN6OVV4MW9yU0pqUmcxQ3lJX2QtS2Ixd0xlcGV5R1N3Q1BVdUFhaXV5NnNvUzhPaWJJQ1lPclFmTF9DSTV2T2NXN3VULUo?oc=5",
       "lang": "en-US"
-    },
-    {
-      "title": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News",
-      "source": "Social Media Examiner",
-      "pub_date": "2026-12-24T19:39:22+09:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3F0ZjJVSDVQZV9SSS1SckUwdjNNT2NoTnZoWHN4MGEtZ2IxLVVWWG1BakNwRDV1TXFCbnd5TG90OTZ0cHpuelJmaFZXZ3dhME1WMERHS2xGZHZQTHp0U25FNHRuZzNvaUF1Qy16YWJCeHk5ZmxxemNjeVk4azc0NVNISHVWYXFYM0twS2lyNUoyU1pvYW9FcUQycHlyWF84UHo0eDNvdw?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "카카오, AI 비서 ‘하츠’ 29일 비공개 테스트…메시지·선물·송금까지",
-      "source": "이데일리",
-      "pub_date": "2026-12-24T18:27:11+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWFkNkt1bHM5bHlyZFVOa0pJZlRMS3dqT09tRTZ4WXVqakV6LUgxZ2RLcVVoeUVLNUJMVlFOZlIxblJ0YXpOQzlTWlQ1ZTZtREhqSHdDc3FscFVxZVM5Q3drQUdyR0MwQVRrdGU5cVdUNTBtRlpBa0dzbU54dEVRNA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "24시간 일하는 AI 비서 ‘두뇌’는 외국산?…에이전트 취업경쟁에 빅테크들 웃는다 [AI, 뭐래?]",
-      "source": "헤럴드경제",
-      "pub_date": "2026-12-24T17:40:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82eE9BWkNNc1E0UU5NNTQ3dFo1OXVNTU5feTFxaUg2am9tUlJwZ3FQU2FWM0g3UDVtZzJ4MVc5Nl9kcDRlSkhNdFFYdUxpVElsdFkwel9R?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "청양군, AI 비서·에이전트 전화 민원 대응 기준 마련 - 보도자료 | 기사",
-      "source": "더팩트",
-      "pub_date": "2026-12-24T17:19:10+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jTDdjWW9BcHF4NmQ3Z2lYQUhQbVZMaTNrQ3c4V013eXhhRTZGQmpub2xod1N2amVsX2pkaU5EU2Y2cTFwTlpYQ1FtdkFjLXh5Z0FtX19tb056UWJFTmNj?oc=5",
-      "lang": "ko"
     }
   ],
   "news_count": 12,
