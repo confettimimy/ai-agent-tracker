@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 16:07",
-  "updated_at_iso": "2026-12-25T16:07:35.254064+09:00",
+  "updated_at": "2026-12-26 09:10",
+  "updated_at_iso": "2026-12-26T09:10:07.611250+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,88 +642,88 @@
   ],
   "news": [
     {
-      "title": "AI비서, 서로 결혼하고 44회 키스…딸까지 만들어",
-      "source": "동아일보",
-      "pub_date": "2026-12-25T15:46:45+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcmJmSEE0NV9Uc1lUYzZlOFZOc0w1RzM4X3lNZW5LaTRMdEJmWGIxbnVBbjhlUjhCTmNwSjNHb3FOZ1B0VTJkNGU1enRXOEVFcFlVcng3X0tmYmgzZER6VzMyLUk2QUtpU0oxSUh3V2hyMU3SAWZBVV95cUxPRnNrdWJxS25EQVlUS2hUTllrZWFiRkMwTnZ5T1I1ZmtkY1BnN190S0RQSmdPV0pDZWFvZXRTTkMyZDU3cG53SkZDVFhyclN3Q3dBQkVJUExtTEdNc3o3dzFBbXNYd0E?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[심층기획] AI 비서 6종에 '결제 수단' 물었더니…카드 vs 코인, 승자는",
-      "source": "블루밍비트",
-      "pub_date": "2026-12-25T14:50:08+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WQjJrZFJDVXd5OU12WE80N1hrc2NKR1dZMkd1bWotZTJ2TEMxUm0wTWh0S0RxYW5DX2RTMGV4YU9iZVdNX0NyeTNLVm9JWkdI?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "제주미에덴팜 x 줄갭, 농장 AI 비서로 중기부 장관상 수상",
-      "source": "씨원뉴스",
-      "pub_date": "2026-12-25T13:57:20+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEcW5OVllqLU90M3FWTU8xNXN0Rm9KVnVkX19IYWVwa0xGdjZVNUVQcVFuTnBuOEI3WU5vak1sc2l0alN2X1M0VjU4N2R0MlluMk80bkZZWmYwZlpxb2hrM2ppbFRYYjQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "메일 확인하랬더니 해커 지시 따르는 AI 어쩌나…내 말만 듣는줄 알았던 ‘비서의 배신’ [AI, 뭐래?]",
-      "source": "헤럴드경제",
-      "pub_date": "2026-12-25T09:46:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wdTFtdE1hSnVwTW02X25naUg0ME03MG4tZGF0Yk5VOXlwUWp1T2FMRkpEZmRsY0p5ZFpKcWYzWmllTkNVTmVwWE5wckhBNXpOOW5xdkFB?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "가계부·재고 관리 앱 직접 짠다…AI 비서가 만든 '50대 코딩족'",
+      "title": "\"단톡방에 AI 불렀더니 식당 예약까지 끝\"…메시지 앱 점령하는 'AI 비서'",
       "source": "뉴시스",
-      "pub_date": "2026-12-25T09:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XM1kxampkdUR3XzdENm45NmFqV3Z6Tkc2MURUelVfcTN4Mzk0X3lGT3Mxa1VqOXg0bk1zSFJLbTJDMWRKWjBYZVpzdmVTSHNYc2hxQzhxYlRXazVGUG5QUtIBeEFVX3lxTE1BSENNZEd2VW1idEpmbHcwX3NPc3lCS2Zodng3d205SGNVLThBVGlzR3dvM1M0dWc2aVZYMnRmMWItTDFQZDlORWpaTWFtRlZ4WkZucXdlSUNOTVNRRVREamNkRmZaTTBlLW9JbkxaVDlocDdwc1Y4aA?oc=5",
+      "pub_date": "2026-12-26T08:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4V3Fod1oyTlBTTW5DYWhLbmxiMHpMSGhEY2M1bW91ZFpGdVFWa2dCbGtibUduR1BSdlA3V2xJUDlRZk1FVzU1RmdPNjZuMjliWE92dGxRaHdCdUxUTm5WQdIBeEFVX3lxTE1ibE1YdE9DSTZRNW0wS0pyVUtKT1kyYVRXeDhDb0NSNGh0dTE4cFFxS3p6WUhJVWh0U044cDhjbmd1blM5Mm5Jc3VBelB4dGdWVEVtTzhwbFc1QjJqeUE3eFgzYzN0SGV2RUsyVHhuZGh3WkExVEY4Ng?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[단독] AI비서, 나 대신 예약·쇼핑…개인정보 동의 절차 간소화된다",
-      "source": "중앙일보",
-      "pub_date": "2026-12-25T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wYnMwanFpSkxVS1lGNFduOUw4RGl6Q1Uyc0lVYmd6X1ZsbWUwaFp1dDFoY0gxbXMzUDg4ckJydTNndHJKWE9Za09BVmU1TkRIZlV1YWVn?oc=5",
+      "title": "\"내 번호까지 알려준다고?\"…AI 비서 '피클'의 빈틈",
+      "source": "www.ebn.co.kr",
+      "pub_date": "2026-12-26T06:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfdzRSQ0pVdXRETGJnaG9zekpxNjhwVksyV1J0RGRLcS1BZWtjMmNyR0xWZEwzSWF6M3hLRC1TZUNoUkthbll2X0hPNG5qQmduZHV6RTdwdjlfSExPWlZTdjZHM3hmM1Jr?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Google, Meta and Amazon Stocks in Focus as Citi Predicts 2027 AI Agent Boom",
-      "source": "Stocks Down Under",
-      "pub_date": "2026-12-25T05:03:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94eWlSTU5WNjkzdDdDV0hNcERqX2tLTzU3UVFKYkU4UlZuWUdJZmtBVm9hWkV5MEVkUU40OVBIS2VoWnlBaXkwMGRNS1NmZ29zWGk4ZUpNMkRmSG1oNG1YOGxJTTlDZlotbVpNM0wyVHR0a3Vxc0ROaUJ2clpNZw?oc=5",
+      "title": "“다음 월급날까지 얼마 쓸 수 있을까” … 은행 앱 속 AI 금융 비서의 작동법",
+      "source": "매일경제",
+      "pub_date": "2026-12-26T06:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mdG5UQjFyQXJ1YTk5MUNnbzJQWVM2bnE4dmJYLU43cDRCM2I1djlnRE5yZ0hGY2lqcEtjY2EyVzdZZzNXT25RSlF6ampQUQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 깔았다가 계정 털릴라…'가짜 뮤즈' 앱 주의보",
+      "source": "뉴시스",
+      "pub_date": "2026-12-26T06:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XcnFlTDFnekVpOXVUWjFrZ1c5RkdhWkJiSUhRc1RXNFd2ZFQxZTgxckFiYno2WUpuTWt4TTFzLWYxRS1jdEVjaUJZNFBIZ0k0alM2OTREZFBZWllnbFZVY9IBeEFVX3lxTE9PcHNWQVAtdkdPOUota18xTExjbGVPU0NWUTNPR2RiZmk0YkFGcFF2dDgyUFgyQlpBNzkyNDhVNnljdzdIejZjRGJBVkk2ZlJKTFNJcEJUclVaNXJxZXZwVjVGVHNsWUpEYlF3NW8zMWtmdllVZ2c5Rg?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 부리는 최대 큰손은 AI 에이전트… 토큰 사용량 79% 차지",
+      "source": "동아일보",
+      "pub_date": "2026-12-26T01:40:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZWNlLUhSaVlLOVFiYUF5QnpDeDZtclBCRUZYck1acUpZWmdxRDI4dVozWFM0TzcxMWF0a1ZWNFA5bzFpdDgyYVFtSDdoRUZMd0FELW9ZWV9DdkRzVDdORmpfVmFBTEpnZi1oRXl5eTBtaW9UWVHSAWZBVV95cUxNdG9BeVpLUzZyVko3M09VMXRRSUdva19LRkNhMGRSSVdhZWV1Yk5XREMyVVJVaW1LdWFSVGx1Tk9yWkdIUk4wejVlckhJMGVUS2piOWlpV1hHZ1RVbnVGRndpeEJ6ZUE?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열",
+      "source": "동아일보",
+      "pub_date": "2026-12-26T01:40:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMDNkMmtZRS1xMzdOM2dHRzQ5SjZUNkIxVTk1OTlXUUtsR25LRE16enpqRkFBakhheGNYOVZIcTJ3NTVDU1BUNnk1Y0VIWGRiQjRSRV9pVkZyaF9IWGR1d0VRay1tTVl3dDhXSHhzRy1EYi1vM0HSAWZBVV95cUxQVktTZkoxSEVieDFjMjVXVE40ZzN5b1cxMGxLOXZOZm9MLWcweU1Hb3RBcmRINUlZR0pIdTNCMEVfNVVFN3Via1paYUtGcThnb1pCMGwta0I5Yy1lVWY0bUxEVXNiZmc?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 에이전트 4종 비교, 피클과 도트가 우수하다",
+      "source": "브런치",
+      "pub_date": "2026-12-25T23:50:25+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYzRLa1JUcjFuSml0RjBVa0xzVHFDLWZkMUJNdDVib0N3M1pGVC1kVXdrOXlyY3VoOEZFYjdWQ0lhbkpoMzlheENmVVpKMUxOS2ZB?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Amazon reportedly in talks with Meta and OpenAI over AI agent partnerships",
+      "source": "The News International",
+      "pub_date": "2026-12-25T22:13:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTZ0UEVjNGlXVzN5UDRkSXZ0ck5PZ192TGlHRzFmWjBuanVQNFVxWVVXSlhkTk1xSzV5MzhMaU9KTm0yWjFMZ3RjWDRmNDRQY1dhS0pKckNDVERIalFTUFA3MWE4bmFNRzlZOEY0M2RnNzZYX05MbkJpRW1MYUFXc21zbkU2M2ZQMHFHd3dhV3JCbVVieFo3Z29qZU9SS0JadGFQVE1KSnFTLWQ2eXIxM2RtU2JDeGfSAbMBQVVfeXFMTUVtMzg4dkhaZ2V3am0zaVR0Q1MzYWN0YzVWczM5elpBTEtSWlVRdThRNlFyUmx6QS0wLVhFYkRrSTdXbjd6bEc2amY1MmZhTUx4VTFqemctOFR4ak5oWWE5dE1rUlRGS211TmtELWF6VlhhSkJndTkzMEpWZ3AwMzJ6UHFLUlYtMzE5ZmhnWVhyX0ljbkZEb1ZSdkdqUGw0TXRFUGVQTGpHVkVvVGZiRThUX1E?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-25T01:29:05+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHFRZVZCTmFYcXdsZHljbUdkekhRYS1hR0llRk9fc05XRjFPNnJxN3lnU3N5MGM5RFRGNG4zRFJXZUM1RmlJc2xFLU9xT2VtVVVtSF9IMHlmWE1nM3hOMGZMUXlNdmxpRm1YUWpYNE1KbTVGa0tJYzRIenVzNWFwMjRWZTV4ckVyTFlXaThqSUIzS1VXSTFEMm9pV1E4RWJrTG4tRWpkdUw?oc=5",
+      "title": "Muse Charm Review: This AI Gadget Made Me Feel Like a Chump",
+      "source": "Gizmodo",
+      "pub_date": "2026-12-25T20:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZTY2aHdWdlZkckRLSnBVYVdKX1QwS2wyZDBpZ29ROHJ1SVQ4RGhOaDBTcEdpWHdCdEcySC1xVTlVRzMyUWVwa1JHYk5mWjhXQUxodGtrY2lJZWhpMG1zWlpzOW9MSVU?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-25T01:13:24+09:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5",
+      "title": "네이버 AI 비서 ‘버드’, 출시 8일 만에 앱마켓 1위…메타 앱 제치고 돌풍",
+      "source": "위런치",
+      "pub_date": "2026-12-25T19:01:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jaW11WWdmQ09RODd2bWxUc0M4clhuZjVkelFDb2xseUNhLXFLWTBwUVpIem00Y00tQmZUR3VEdGNpNkQ1elB4c0JVbUJrVE1HOXJaUXBaR1k5UWFVbWpnMkNLTjM?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Mark Zuckerberg bets on transaction fees instead of ads for Meta’s Muse AI agent",
+      "source": "UkrMedia News",
+      "pub_date": "2026-12-25T16:53:47+09:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDJQRnlBMlI3YjZIdlhJd3ZZc2lWOXd4bFpkeXI1dmMxUVI0YjdyT2U5MFhsZE00S0ltcV9BUS1CNElQMTUxa0JlZlpaTW01SXRpMTR0c2JXTmlFWm1zeTVRTVRHM0paVWJUci1fNmR0U1J1V3ctU2pFenNnbjBUcDg5bUUyclZFczVSQU9VVjN0UXM?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "‘I merged you into one person’: Meta's AI agent combines accounts of two Israelis",
-      "source": "Ynetnews",
-      "pub_date": "2026-12-24T23:48:45+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGald1ekM5a1RvLWFvb1IwWjlac2Vlbkd4NFVfb2xCR3JqVDB0ZGlEc2FmU01kUWh1a0VoQ1RaMnZSM005bmNPc0ZOemhjREFrbEpuRGlWZlFERGV6WHl2SzhBWFQ5NzhoZVJnMw?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Meta's Muse Network: What your AI tells your friends' AIs",
-      "source": "Notebookcheck",
-      "pub_date": "2026-12-24T23:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEI2S29kY2VITi1KLWpWRWVUbmxNcXNKc0hWdDFoMkZQUlBGeEFTYW1VSmQtWlFGdDlJWkFCYVhXeEpFM0pncURZbUhFcFRfWTlIcXYweTdMZjM3cW5fa005Vkx1cGtKM0lTSnFxY2xKT0Z5bXZWb2xOekJDUnkwcldHbnpsSzFrNzhkeXIyQ1BaQi1aRS13dzBwVmVraW1ocEE?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Estée Lauder has a lot to win or lose with AI agent recommendations (EL)",
-      "source": "Seeking Alpha",
-      "pub_date": "2026-12-24T22:09:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1poZmFldnFZWTBmN0tJbEpFdGRkcXJzZ3dHMVRSTi1qQlZpQ3Bud0lhMnV4QUhYRVduU3hTbzFXYlNWbEtpaHUxS3V6SjhBZ2Z2cVVqU2ZiVUhUWlNLcW5lTGN6OVV4MW9yU0pqUmcxQ3lJX2QtS2Ixd0xlcGV5R1N3Q1BVdUFhaXV5NnNvUzhPaWJJQ1lPclFmTF9DSTV2T2NXN3VULUo?oc=5",
-      "lang": "en-US"
+      "title": "중국, AI 에이전트와 함께하는 1인 기업 1,600만 개",
+      "source": "뉴스타운",
+      "pub_date": "2026-12-25T16:26:20+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zYXRnclN0TGk0OE1NNVRVOWxic3BqNW4xREVUVG1rSjZWdHM3dHFtR0NvbFVNSWh5RjNEV2trT1h1UG4wLWxid2VIeU1iRkY3NGl1S0NhaHhIRTRZRWF4bmRRNDJpS1JoZ25YNzln?oc=5",
+      "lang": "ko"
     }
   ],
   "news_count": 12,
