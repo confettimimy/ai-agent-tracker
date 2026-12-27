@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 09:10",
-  "updated_at_iso": "2026-12-27T09:10:40.331921+09:00",
+  "updated_at": "2026-12-27 16:10",
+  "updated_at_iso": "2026-12-27T16:10:08.875515+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,6 +642,48 @@
   ],
   "news": [
     {
+      "title": "청양군, AI 비서·에이전트 전화 민원 대응 기준 마련",
+      "source": "전국매일신문",
+      "pub_date": "2026-12-27T14:09:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zblFGSDA5M1NHaWo2V2E3Z19pNTZnUUQtUVV4UkotQ1R3STZibG9iUnozMUtQUDNHYTVMMVV2RGpCUVR1Z2puQlFvMHl6dktBTFpqZlhiSXBNUjI2ZDRGSkxfNXdyeENzRHV4dm5n?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 에이전트 4종 비교, 피클과 도트가 우수하다",
+      "source": "브런치",
+      "pub_date": "2026-12-27T13:18:47+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYzRLa1JUcjFuSml0RjBVa0xzVHFDLWZkMUJNdDVib0N3M1pGVC1kVXdrOXlyY3VoOEZFYjdWQ0lhbkpoMzlheENmVVpKMUxOS2ZB?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[이슈] AI 비서가 결제 실수하면 누가 물어주나…약관은 '이용자 책임', 정부는 규칙 짠다",
+      "source": "위런치",
+      "pub_date": "2026-12-27T10:48:49+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzUEU3OS0zQ0pOSllHcHBEV0VPeFhkUXhhSjVCNEo2WVIxRnVmWmxVRlY4YU1vVjFIWE1qX1pYNVEydWY5TVI1bUlOMEJNVERxVkhnMV9jYTFwTUZyZTV3cU14bFk?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[AI 비서 전쟁] 피클 막는 플랫폼…경쟁 배제냐 이용자 보호냐 : 네이버 블로그",
+      "source": "Naver Blog",
+      "pub_date": "2026-12-27T10:20:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5XN2ZWUl9famRnZkxiZlk2U0laUkhJZllmMEhuLW9rT183RlE1NXpKN0kyNEJ1ck1kTVlBSm8wV3ZaZEhtcEtpdGQ2ZmhvZWJSREhXc09HUlVfQklkdTV2S01wcjN6SEJmTVV3WU9fcVBDUlhmTGJHeXhWZWFBRDhIUHczUmgyUXpPbTJJUQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[AI위클리] AI 비서 경쟁 가열…흥행·투자·서비스중단 '희비'",
+      "source": "연합뉴스",
+      "pub_date": "2026-12-27T09:30:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ja1l1YnhZZUN4WUl0RFlyQmpFcWpyb3ZCOGZnUHFsLU56QXV6VTIzZVFvbzZMMzBOOWxMQlR6ZG9USHEzeWdjLS1yNDdFTjdPT0ltMjlGaWc5LUXSAWBBVV95cUxPd0QwdFl5MlJnTWZhQmQ0TjFCUEctbUNVNkM2cU5zdkpJcGFzUVR4UW9Yek9ldzRreXlwYjhFN2hfclJaMWtjb2JISlpVWHI1SE5LdGlsQWVFNjhLMjlmVWU?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "코딩하는 'AI 비서' 노렸다…악성 스킬 1만개로 인기 순위 장악",
+      "source": "뉴시스",
+      "pub_date": "2026-12-27T09:10:47+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96QkQ4MkZ4aFRmbVFDN2xRSnA1V1ZkdTJNVm80NVNpaGV0RHI4R2dQeGlTNnd1SE5mT25CV2FMM2taWVV3RER2ZFFNcDcxdmNSUlhMSjhXZC1Ka2U3cVptNtIBeEFVX3lxTE8yLUJwS2Q4NF9FN0l6Z1diMVpSYTVpU2t2eUlwWGtneXpxUVlTRTFLMTQxX2Z1V0d5Y3lZYjN3aTR5dGZCX3Y1bXlTdXdYbFhqem9uX1ViNnJkNTJWeUFadExFaVVlWXBMSHJDZGR6aF9acHpBaktBMg?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "제주미에덴팜 x 줄갭, 농장 AI 비서로 중기부 장관상 수상",
       "source": "뉴스21 통신",
       "pub_date": "2026-12-27T08:15:39+09:00",
@@ -681,48 +723,6 @@
       "source": "디지털데일리",
       "pub_date": "2026-12-27T06:00:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMUJfQmY2eDFZb0s5R0VrVzdPMTlJNzM3Vm9XaVI2MTBIczEweFBOT0ZDbGItak5YMnp3ckN5bFB1Ul9JTEZZclpaOFBXVllrcVVxNmh5RXVjRHFBdC1KYk5Xa2o?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 비서 에이전트 4종 비교, 피클과 도트가 우수하다",
-      "source": "브런치",
-      "pub_date": "2026-12-27T03:44:06+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYzRLa1JUcjFuSml0RjBVa0xzVHFDLWZkMUJNdDVib0N3M1pGVC1kVXdrOXlyY3VoOEZFYjdWQ0lhbkpoMzlheENmVVpKMUxOS2ZB?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Chase’s Chris Stang uses an AI agent daily while the bank limits agent access to accounts",
-      "source": "Crypto Briefing",
-      "pub_date": "2026-12-26T22:30:13+09:00",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZkp3eElXTGxTMXVjOWg2cU9iQkFTMmhXTXJmRTBoY2U1MHNrSmUtNUJLN28zOUNuRi00UUxPdTBzNnk0TVk1LTlrNnRaNlFuYW9nYkxmSjl4TWlod183T1htcjFZWmY4UTY4QTBUUm5YeUwxbVZKS2s3b0o?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-      "source": "한국경제",
-      "pub_date": "2026-12-26T18:49:35+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pejFHelRlbDcxSTY5SGRQaVJ3YU9UZDJzNUQ3c0xBRE9qX1pGUldvVlhVdS0yWm9qVXlkdm5NNlBrVDhRMmdKNlp3b3JrOUcyNnRkbEdEd0otdw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "말 한마디에 31초 만에 영농일지 뚝딱… ‘농장 AI 비서’ 중기부 장관상",
-      "source": "산업인뉴스",
-      "pub_date": "2026-12-26T18:04:54+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fbHNTbFJLX1JRZS1sS0pLNDBnbzBQMW42b0xRcEoxSnJ0RFE1WnhrN3lTX0NxVE1QWDFEbml5bU03MlktSWp3cGxtLUlmUE1iSXJZSVFfVDF4Vk1LbXpoUmRVZHNzU05PeFR4MUx3?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta's Muse raises questions over data privacy, user consent and accountability",
-      "source": "ETLegalWorld",
-      "pub_date": "2026-12-26T17:49:08+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTNYNjAxSUhXcUZkZk1MazdSUk1sOEl1UGxGcFVZazNkamsyWVh4SXNkTTRSMFhCbnd0RE9zT3k3OGlBZUVyekVpVlFzZVJLaXltaFRGN2NVd1RhMlpTZTMxeUJldWpBRWJWYnJTNEFCZzduNElnNzQyYVpmUGttSkYyQWJCX3VTNndCRUl2dHBwWGVnbGQyUlQtWFdzV3Y0RXdCdGFrbXNaYkVDTHNpZnljUzV2ZU0wcENadHctdmlvTVAzbER4aUR1cThQS0ZYcTU2M09pUWFBZldHOVl3VUR5eVF5ekw4MnfSAe8BQVVfeXFMUG95UGNGblM2WkhSY2dEbi1sVTdlallLY2NWZDBhbGJReE1DMXZPalhyVmhkNzlSX0RNS2toMWltZm5xV2hyS0l3NUxkQlZHcUpvZW5TRDdCNHpTMC1wLTRpa0doTmxrRDB3aktyUzBsSnFGVUxJZk1XaHdNQUVjWnNjcFJCeHB0dlpJcm1MRjZyRmVSajM0RDhQNUt1QTFsU3o2cncyNjB5bG44dFdvZW9CejBOZGpOSGJsbzItc2I4SklNcVlseU5zeUpKbzl6Yk5ETmlwU20yNDdYZzVTc2RzbHd4SlQ3cG92VHhqNzQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "[생활TIP] AI 비서에 메일·일정 맡기기 전에…연결 권한과 학습 설정 점검하는 법",
-      "source": "위런치",
-      "pub_date": "2026-12-26T17:18:04+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44cUtVYzhPeFVpMkdzMWd4OUlkcUdqSXFwcy03NVh2d0Z3aG84eDZSV09OZTFpSXZRLTJNYVJCQVJvZXFmdVp4bGstS0dLSzF2ZkpPbm1UQW43LWxBWDQ2RUFfcjU?oc=5",
       "lang": "ko"
     }
   ],
