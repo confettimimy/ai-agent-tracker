@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 16:09",
-  "updated_at_iso": "2026-12-26T16:09:42.945552+09:00",
+  "updated_at": "2026-12-27 09:10",
+  "updated_at_iso": "2026-12-27T09:10:40.331921+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,87 +642,87 @@
   ],
   "news": [
     {
-      "title": "[윤성임 AI에이전트] 피클·뮤즈·버드 무료 앱 1~3위… 개인정보 설정, 무엇을 먼저 끄고 볼까",
-      "source": "파이낸스투데이",
-      "pub_date": "2026-12-26T15:59:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aSG9KcnNFdjdlc3VBSHRQcUFndk5RQWJmUktFZUtrQlVyUDEzM0NWUzFPczdVNVR3Q0FYLWZLUGFMSWxNNkJWMW5veEg4Z2p1RzRUVk41akxhc3dVU053ZDEwTkE1bXhVdEVCMw?oc=5",
+      "title": "제주미에덴팜 x 줄갭, 농장 AI 비서로 중기부 장관상 수상",
+      "source": "뉴스21 통신",
+      "pub_date": "2026-12-27T08:15:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pX21zMlZVZjR4WWFZNGREem1jRG55SExDS0ZmcmY1S2x1ei1vbDRJa3g4N1A3a0FoSGM3R1ZHNW9kVGVVSHp6Q0Rxb241NncyRVZ1dlFB?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI가 건 전화, AI가 받는다…콜센터도 달라진다",
+      "source": "전남일보|진일보",
+      "pub_date": "2026-12-27T08:05:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlh3QlhvcHhzX2xJa1FOQ20xenFDOGM1cGtSOTFOT05JLWVMZVNlSHZlekZ0a25qTGx0eXl0bGRDOWt1ak03SzFvYU1EN1BGbFB2Y3hIdjItd25WWnNDNnRsYzR5NVI3a2JCTE5fOA?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "이커머스 이어 OTT까지...AI 에이전트 접근 차단 확산",
+      "source": "디지털투데이",
+      "pub_date": "2026-12-27T07:58:41+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ER2UyaUZOdjh5UkU2bElXenV0UHlKVnpLUlR6NlZBSHd1TEdsQVphLWpnOGdqbUxsaDdoQkhpcXUwSzFZMVd2a3BteW5VUDM5WDZfVE4xWjlicDJaWWE5bjZrMmw1cXFxQXJmVF9kVThUZDQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 커질수록 오픈웨이트 모델 선택이 중요해진다",
+      "source": "재경일보",
+      "pub_date": "2026-12-27T06:09:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93VDRfeDZBZVhjbzQ0MnhjUk1teElyUFZpd0Z4Q1c0QUMyajc5emxGci1GMmpZS3NnbENVUGJLTzNhekRkYUN6V3hWdw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
+      "source": "매일경제 마켓",
+      "pub_date": "2026-12-27T06:00:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUUNldXA4MkFQMHdSMU82NWlQN0dKRzBCN1ZFSXYzaFdFZ0tPdkZsRHJzQUs4VjZKRVlpWmg0TktWaGh6S0xaakFXZXV0eUNZM3c?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[AI 비서②] 결제는 AI가, 책임은 이용자가… \"오작동 책임 전가는 약관규제법 위반 소지\"",
+      "source": "디지털데일리",
+      "pub_date": "2026-12-27T06:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMUJfQmY2eDFZb0s5R0VrVzdPMTlJNzM3Vm9XaVI2MTBIczEweFBOT0ZDbGItak5YMnp3ckN5bFB1Ul9JTEZZclpaOFBXVllrcVVxNmh5RXVjRHFBdC1KYk5Xa2o?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 에이전트 4종 비교, 피클과 도트가 우수하다",
+      "source": "브런치",
+      "pub_date": "2026-12-27T03:44:06+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYzRLa1JUcjFuSml0RjBVa0xzVHFDLWZkMUJNdDVib0N3M1pGVC1kVXdrOXlyY3VoOEZFYjdWQ0lhbkpoMzlheENmVVpKMUxOS2ZB?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Chase’s Chris Stang uses an AI agent daily while the bank limits agent access to accounts",
+      "source": "Crypto Briefing",
+      "pub_date": "2026-12-26T22:30:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZkp3eElXTGxTMXVjOWg2cU9iQkFTMmhXTXJmRTBoY2U1MHNrSmUtNUJLN28zOUNuRi00UUxPdTBzNnk0TVk1LTlrNnRaNlFuYW9nYkxmSjl4TWlod183T1htcjFZWmY4UTY4QTBUUm5YeUwxbVZKS2s3b0o?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+      "source": "한국경제",
+      "pub_date": "2026-12-26T18:49:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pejFHelRlbDcxSTY5SGRQaVJ3YU9UZDJzNUQ3c0xBRE9qX1pGUldvVlhVdS0yWm9qVXlkdm5NNlBrVDhRMmdKNlp3b3JrOUcyNnRkbEdEd0otdw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "말 한마디에 31초 만에 영농일지 뚝딱… ‘농장 AI 비서’ 중기부 장관상",
+      "source": "산업인뉴스",
+      "pub_date": "2026-12-26T18:04:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fbHNTbFJLX1JRZS1sS0pLNDBnbzBQMW42b0xRcEoxSnJ0RFE1WnhrN3lTX0NxVE1QWDFEbml5bU03MlktSWp3cGxtLUlmUE1iSXJZSVFfVDF4Vk1LbXpoUmRVZHNzU05PeFR4MUx3?oc=5",
       "lang": "ko"
     },
     {
       "title": "Meta's Muse raises questions over data privacy, user consent and accountability",
       "source": "ETLegalWorld",
-      "pub_date": "2026-12-26T15:58:12+09:00",
+      "pub_date": "2026-12-26T17:49:08+09:00",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTNYNjAxSUhXcUZkZk1MazdSUk1sOEl1UGxGcFVZazNkamsyWVh4SXNkTTRSMFhCbnd0RE9zT3k3OGlBZUVyekVpVlFzZVJLaXltaFRGN2NVd1RhMlpTZTMxeUJldWpBRWJWYnJTNEFCZzduNElnNzQyYVpmUGttSkYyQWJCX3VTNndCRUl2dHBwWGVnbGQyUlQtWFdzV3Y0RXdCdGFrbXNaYkVDTHNpZnljUzV2ZU0wcENadHctdmlvTVAzbER4aUR1cThQS0ZYcTU2M09pUWFBZldHOVl3VUR5eVF5ekw4MnfSAe8BQVVfeXFMUG95UGNGblM2WkhSY2dEbi1sVTdlallLY2NWZDBhbGJReE1DMXZPalhyVmhkNzlSX0RNS2toMWltZm5xV2hyS0l3NUxkQlZHcUpvZW5TRDdCNHpTMC1wLTRpa0doTmxrRDB3aktyUzBsSnFGVUxJZk1XaHdNQUVjWnNjcFJCeHB0dlpJcm1MRjZyRmVSajM0RDhQNUt1QTFsU3o2cncyNjB5bG44dFdvZW9CejBOZGpOSGJsbzItc2I4SklNcVlseU5zeUpKbzl6Yk5ETmlwU20yNDdYZzVTc2RzbHd4SlQ3cG92VHhqNzQ?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
-      "source": "The Indian Express",
-      "pub_date": "2026-12-26T14:46:17+09:00",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGZfdkxDSnMzeWRPcU84TkdURDc1T2wwWDNQQkU5eWFIdXRlQTRNYndwOE9aWDJoWndfeGxsam0wWWllMnR0Ty1Ya0JabjJQMzRtWDRBcUQzOHhHLWgtRFo1MURfdGJOYkNjaTM2OW02RDlMa1hRTDRjTUg5UGRNOWZWSmRMUGFGS3F0WXk2aDlXQXdYRDlGWHBBcVFGbTRYQTZzN29rR3MxR2FYamdtaEFzSDl1bWVPWmNUOW0xclJ3NkNjVVVv0gHOAUFVX3lxTFBVM0xiX0VqeVlXdmJxNi14a29WaHBoamVhTUJQOERybjByUm5nanlROGxwbE1OQl9ocEVQaWp3ZTBmSnV3REpvbEhLZ3Z0dm5jdGU2M2Y2dHNoN1BSR09ib0xiVTlfQ2MxcGZBTjdtQ3ZZTk90V3VmSWdzQWRuRzJJbXpxVU1XMEhpcGUzQVBJTzBfM1IwMUpPN1g1QjZsMHpDTEtVMGdfRDNfc3o4UXI5cEJ4Q296a1JxTGxEelZzdWVMbjI0S2xIUUtJenFB?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "내 AI가 네 AI에게 연락했다…약속도 에이전트가 알아서 잡는 시대",
-      "source": "뉴시스",
-      "pub_date": "2026-12-26T14:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiRkE2ekIzQ1FRLTdxTlh0b3lLOE91T2ZfcFFZdXhMUWtSckNTN29PdDV0SGszQ3VkYXBzZTJndzBRcEU5VFlxa0tfbmxaVC1kZmEwVkNJWW9zYl9qdjZDb9IBeEFVX3lxTE53RHE3QmtMMl8yXzFzRVFyTGh5eWhsM2QyTEFXQXcwMGRfbG1tazYwSUJwU1hKakdKWHpia3FpMi02MjE3bjJGMUl5cllzWndaRG5XcUNIbHBBVGZ5R1FrUGZjR2p2RHNfb3AyVkhlUEI3THM1WkR4ZQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 쇼핑 B2A 시대 - 소비자보다 AI에 먼저 팔아라, 상품 설명부터 바꾼다",
-      "source": "한국AI부동산신문",
-      "pub_date": "2026-12-26T09:28:08+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5adl9MNGQydGdiQXdjbVRBRnFpNkRPRzJRZWxoR3FsVWJ6M0hyblhTOGI4RjJydnlLZk01UUZFVHVkcGphVVdkMXJSSGc?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "피클에 빠진 4050…AI 비서 판도까지 흔들까[사이다IT]",
-      "source": "뉴시스",
-      "pub_date": "2026-12-26T09:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOY2xRcGlLSVBadHk1RmpPX0tWV01WZFRhZER3VzVKZFRUNkZFc2xBRU1TTHMwem9La3MxU3YzcVpNRE5lY2tGZmEwbld6LU5CSTFFZTlBeFN6NGdLUVdwd9IBeEFVX3lxTE50a3BFR2VUblltUUJSdjYtc1lIMW5tN1NLRmNqV1MyNmJ5Qlg0eHJtckxXUWJ6VkFWZml3eWFtcFJJUzN6V2pCNDJ0bzlYQWJCN0QtR1BmRkJLa1ZGRjBEQjMxY05SR3NacGpjbzU4S2YwNHZoS0JFUA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "\"단톡방에 AI 불렀더니 식당 예약까지 끝\"…메시지 앱 점령하는 'AI 비서'",
-      "source": "뉴시스",
-      "pub_date": "2026-12-26T08:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4V3Fod1oyTlBTTW5DYWhLbmxiMHpMSGhEY2M1bW91ZFpGdVFWa2dCbGtibUduR1BSdlA3V2xJUDlRZk1FVzU1RmdPNjZuMjliWE92dGxRaHdCdUxUTm5WQdIBeEFVX3lxTE1ibE1YdE9DSTZRNW0wS0pyVUtKT1kyYVRXeDhDb0NSNGh0dTE4cFFxS3p6WUhJVWh0U044cDhjbmd1blM5Mm5Jc3VBelB4dGdWVEVtTzhwbFc1QjJqeUE3eFgzYzN0SGV2RUsyVHhuZGh3WkExVEY4Ng?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "\"내 번호까지 알려준다고?\"…AI 비서 '피클'의 빈틈",
-      "source": "www.ebn.co.kr",
-      "pub_date": "2026-12-26T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfdzRSQ0pVdXRETGJnaG9zekpxNjhwVksyV1J0RGRLcS1BZWtjMmNyR0xWZEwzSWF6M3hLRC1TZUNoUkthbll2X0hPNG5qQmduZHV6RTdwdjlfSExPWlZTdjZHM3hmM1Jr?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "“다음 월급날까지 얼마 쓸 수 있을까” … 은행 앱 속 AI 금융 비서의 작동법",
-      "source": "매일경제",
-      "pub_date": "2026-12-26T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mdG5UQjFyQXJ1YTk5MUNnbzJQWVM2bnE4dmJYLU43cDRCM2I1djlnRE5yZ0hGY2lqcEtjY2EyVzdZZzNXT25RSlF6ampQUQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 비서 깔았다가 계정 털릴라…'가짜 뮤즈' 앱 주의보",
-      "source": "뉴시스",
-      "pub_date": "2026-12-26T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XcnFlTDFnekVpOXVUWjFrZ1c5RkdhWkJiSUhRc1RXNFd2ZFQxZTgxckFiYno2WUpuTWt4TTFzLWYxRS1jdEVjaUJZNFBIZ0k0alM2OTREZFBZWllnbFZVY9IBeEFVX3lxTE9PcHNWQVAtdkdPOUota18xTExjbGVPU0NWUTNPR2RiZmk0YkFGcFF2dDgyUFgyQlpBNzkyNDhVNnljdzdIejZjRGJBVkk2ZlJKTFNJcEJUclVaNXJxZXZwVjVGVHNsWUpEYlF3NW8zMWtmdllVZ2c5Rg?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 부리는 최대 큰손은 AI 에이전트… 토큰 사용량 79% 차지",
-      "source": "동아일보",
-      "pub_date": "2026-12-26T01:40:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZWNlLUhSaVlLOVFiYUF5QnpDeDZtclBCRUZYck1acUpZWmdxRDI4dVozWFM0TzcxMWF0a1ZWNFA5bzFpdDgyYVFtSDdoRUZMd0FELW9ZWV9DdkRzVDdORmpfVmFBTEpnZi1oRXl5eTBtaW9UWVHSAWZBVV95cUxNdG9BeVpLUzZyVko3M09VMXRRSUdva19LRkNhMGRSSVdhZWV1Yk5XREMyVVJVaW1LdWFSVGx1Tk9yWkdIUk4wejVlckhJMGVUS2piOWlpV1hHZ1RVbnVGRndpeEJ6ZUE?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열",
-      "source": "동아일보",
-      "pub_date": "2026-12-26T01:40:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMDNkMmtZRS1xMzdOM2dHRzQ5SjZUNkIxVTk1OTlXUUtsR25LRE16enpqRkFBakhheGNYOVZIcTJ3NTVDU1BUNnk1Y0VIWGRiQjRSRV9pVkZyaF9IWGR1d0VRay1tTVl3dDhXSHhzRy1EYi1vM0HSAWZBVV95cUxQVktTZkoxSEVieDFjMjVXVE40ZzN5b1cxMGxLOXZOZm9MLWcweU1Hb3RBcmRINUlZR0pIdTNCMEVfNVVFN3Via1paYUtGcThnb1pCMGwta0I5Yy1lVWY0bUxEVXNiZmc?oc=5",
+      "title": "[생활TIP] AI 비서에 메일·일정 맡기기 전에…연결 권한과 학습 설정 점검하는 법",
+      "source": "위런치",
+      "pub_date": "2026-12-26T17:18:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44cUtVYzhPeFVpMkdzMWd4OUlkcUdqSXFwcy03NVh2d0Z3aG84eDZSV09OZTFpSXZRLTJNYVJCQVJvZXFmdVp4bGstS0dLSzF2ZkpPbm1UQW43LWxBWDQ2RUFfcjU?oc=5",
       "lang": "ko"
     }
   ],
