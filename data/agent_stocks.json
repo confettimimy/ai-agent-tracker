@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 16:10",
-  "updated_at_iso": "2026-12-27T16:10:08.875515+09:00",
+  "updated_at": "2026-12-28 09:05",
+  "updated_at_iso": "2026-12-28T09:05:11.988672+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -642,87 +642,87 @@
   ],
   "news": [
     {
-      "title": "청양군, AI 비서·에이전트 전화 민원 대응 기준 마련",
-      "source": "전국매일신문",
-      "pub_date": "2026-12-27T14:09:58+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zblFGSDA5M1NHaWo2V2E3Z19pNTZnUUQtUVV4UkotQ1R3STZibG9iUnozMUtQUDNHYTVMMVV2RGpCUVR1Z2puQlFvMHl6dktBTFpqZlhiSXBNUjI2ZDRGSkxfNXdyeENzRHV4dm5n?oc=5",
+      "title": "AI 비서끼리 먼저 대화하는 소개팅 ‘비서팅’, 출시 3주 만에 48쌍 매칭",
+      "source": "와우테일",
+      "pub_date": "2026-12-28T07:45:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kOTRYamZrc0JKV0tOTGk4bl8xWG9FNXhPenpCNDM3VGhLVFVNRExnYllVUUU4WXBCM1FqRmtKS1RhcTc4bnlBaGhLVERiU3c?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "검색창 대신 대화창…네이버·카카오 AI 비서가 바꾸는 이커머스",
+      "source": "에너지경제신문",
+      "pub_date": "2026-12-28T07:35:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fS1M5Rjc2Y19hVE5yMU1WNlMwVVZiNWtSN3c3cEFMU2xNNHN1bVhYaDVDM1NGNEZXRDZBT2sySldQdkt1Y3NwREtUNWFDRG16dThlb2dsNjdFRjhfY2RuSEVn?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[AI 비서 ③·完] 내 메일·메신저 다 보는 비서… 권한과 보관기간은 누가 정하나",
+      "source": "디지털데일리",
+      "pub_date": "2026-12-28T06:55:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4d3VIT1ZZTHF6N2gyZE5UNEVlTEV4QTVxNndYS1N3Y21pZVdsT2NDdXRQRDVsY1RFT0JVUGpqUmtKaHFmSV9tY1NWRXAteXNEU3p4enR4SnBRQXJQZXNkbEpqY2g?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "'모두의 AI' 시대…내 AI 비서에게 어디까지 알려줘도 될까",
+      "source": "얼리어답터뉴스",
+      "pub_date": "2026-12-28T06:00:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Ra1lSZkZQaEdQVDlzVzZPSWFETWZnaFM5bFFQZEdMNXhtb2FDZ2laOGp4NkpfRHo0cHFSWXdfMjM1VG54OE5UOUdn?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "'권리 구제' AI 비서의 그늘…악성민원에 지친 상담사들",
+      "source": "이데일리",
+      "pub_date": "2026-12-28T05:20:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzdsNnFlMXBXMnJaRlgzN0R5a21CVXdmVV8zak1iZXItNWZodG9nTml6MG41ZGtjV09PM2ZlNHl5RVhxRTdqcnJTWEZpRlNxVmg2VEtYcXVBUW5MZVE4T1RyNUF1TktoQXFMRnZqN0RSYlNKTWRPMzBBcnUzdGF5TA?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "제주미에덴팜 x 줄갭, 농장 AI 비서로 중기부 장관상 수상",
+      "source": "뉴스N제주",
+      "pub_date": "2026-12-28T02:37:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RMXloZ2FMaVl2c1RhQkk3RjIxcDZudEdUZUJkRkdxczdmX0lEUV9BSlNkSjA4TjFMMGNydWxkS1Mxckg5blRCZ0llU0tHUWpBMXhtdW00SjZYdjFCSkh3aUpoQzZvdjZ4X0Y5RA?oc=5",
       "lang": "ko"
     },
     {
       "title": "AI 비서 에이전트 4종 비교, 피클과 도트가 우수하다",
       "source": "브런치",
-      "pub_date": "2026-12-27T13:18:47+09:00",
+      "pub_date": "2026-12-28T01:46:47+09:00",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYzRLa1JUcjFuSml0RjBVa0xzVHFDLWZkMUJNdDVib0N3M1pGVC1kVXdrOXlyY3VoOEZFYjdWQ0lhbkpoMzlheENmVVpKMUxOS2ZB?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[이슈] AI 비서가 결제 실수하면 누가 물어주나…약관은 '이용자 책임', 정부는 규칙 짠다",
-      "source": "위런치",
-      "pub_date": "2026-12-27T10:48:49+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzUEU3OS0zQ0pOSllHcHBEV0VPeFhkUXhhSjVCNEo2WVIxRnVmWmxVRlY4YU1vVjFIWE1qX1pYNVEydWY5TVI1bUlOMEJNVERxVkhnMV9jYTFwTUZyZTV3cU14bFk?oc=5",
+      "title": "명절 기차표 구하려 '광클' 했는데…이젠 말 한마디로 끝? [AI비서 실력고사②]",
+      "source": "한국경제",
+      "pub_date": "2026-12-27T19:46:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdUh1VE5SWTV2MzVIVWpQSFhyU0dRWkpzOVhvV1dXOUc5TXZ3dTcwVXF1bnl5LWlkUEFwNUY4UzhPYWZMY2pXaWJ5MWdaV1hMV0ZZS29RdW53QQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[AI 비서 전쟁] 피클 막는 플랫폼…경쟁 배제냐 이용자 보호냐 : 네이버 블로그",
-      "source": "Naver Blog",
-      "pub_date": "2026-12-27T10:20:46+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5XN2ZWUl9famRnZkxiZlk2U0laUkhJZllmMEhuLW9rT183RlE1NXpKN0kyNEJ1ck1kTVlBSm8wV3ZaZEhtcEtpdGQ2ZmhvZWJSREhXc09HUlVfQklkdTV2S01wcjN6SEJmTVV3WU9fcVBDUlhmTGJHeXhWZWFBRDhIUHczUmgyUXpPbTJJUQ?oc=5",
+      "title": "[헬로즈업] “코드 짜는 비서에서 자율 실행 동료로”… B&R이 밝힌 2027년 엔지니어링 4대 트렌드",
+      "source": "헬로티",
+      "pub_date": "2026-12-27T19:46:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uTTJhQ0dSaUdVN1YwSXNvUEF4b1psUHZSYTVSWFJXaXRVVEt4cFV2MHJZeVlselhOU2ZJVURpNTdCV003X2RPQmpzRF9TVjBHZ3JvVUZIV2pfNmJHVEhR?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[AI위클리] AI 비서 경쟁 가열…흥행·투자·서비스중단 '희비'",
-      "source": "연합뉴스",
-      "pub_date": "2026-12-27T09:30:01+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ja1l1YnhZZUN4WUl0RFlyQmpFcWpyb3ZCOGZnUHFsLU56QXV6VTIzZVFvbzZMMzBOOWxMQlR6ZG9USHEzeWdjLS1yNDdFTjdPT0ltMjlGaWc5LUXSAWBBVV95cUxPd0QwdFl5MlJnTWZhQmQ0TjFCUEctbUNVNkM2cU5zdkpJcGFzUVR4UW9Yek9ldzRreXlwYjhFN2hfclJaMWtjb2JISlpVWHI1SE5LdGlsQWVFNjhLMjlmVWU?oc=5",
+      "title": "AI 비서로 업무 가중...AI 비서가 해결사로",
+      "source": "이투데이",
+      "pub_date": "2026-12-27T16:37:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3ZEViM3hYLVJOR3pBX2dfT0o4QXNFU0pvZUxzX0FWdHUtLURpZ1dpeEFhYVRCeUNCR2t2Y0Z1SEhPZ21ib3otVUhnbDliUDhwcTFEbg?oc=5",
       "lang": "ko"
     },
     {
-      "title": "코딩하는 'AI 비서' 노렸다…악성 스킬 1만개로 인기 순위 장악",
-      "source": "뉴시스",
-      "pub_date": "2026-12-27T09:10:47+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96QkQ4MkZ4aFRmbVFDN2xRSnA1V1ZkdTJNVm80NVNpaGV0RHI4R2dQeGlTNnd1SE5mT25CV2FMM2taWVV3RER2ZFFNcDcxdmNSUlhMSjhXZC1Ka2U3cVptNtIBeEFVX3lxTE8yLUJwS2Q4NF9FN0l6Z1diMVpSYTVpU2t2eUlwWGtneXpxUVlTRTFLMTQxX2Z1V0d5Y3lZYjN3aTR5dGZCX3Y1bXlTdXdYbFhqem9uX1ViNnJkNTJWeUFadExFaVVlWXBMSHJDZGR6aF9acHpBaktBMg?oc=5",
+      "title": "기업대출 심사, 노인 자산관리도 AI가 한다…은행은 변신 중",
+      "source": "중앙일보",
+      "pub_date": "2026-12-27T16:02:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tMHRmRGJ6RXE0MktIMVVGQUw3YlpmalB1WmlQdzRINTJWV2JvX2lreVo4RWE3ZnZyRWRaZE5NUVNpNTk4eUt0d3lXQjNGR2lSZTktckJB?oc=5",
       "lang": "ko"
     },
     {
-      "title": "제주미에덴팜 x 줄갭, 농장 AI 비서로 중기부 장관상 수상",
-      "source": "뉴스21 통신",
-      "pub_date": "2026-12-27T08:15:39+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pX21zMlZVZjR4WWFZNGREem1jRG55SExDS0ZmcmY1S2x1ei1vbDRJa3g4N1A3a0FoSGM3R1ZHNW9kVGVVSHp6Q0Rxb241NncyRVZ1dlFB?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI가 건 전화, AI가 받는다…콜센터도 달라진다",
-      "source": "전남일보|진일보",
-      "pub_date": "2026-12-27T08:05:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlh3QlhvcHhzX2xJa1FOQ20xenFDOGM1cGtSOTFOT05JLWVMZVNlSHZlekZ0a25qTGx0eXl0bGRDOWt1ak03SzFvYU1EN1BGbFB2Y3hIdjItd25WWnNDNnRsYzR5NVI3a2JCTE5fOA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "이커머스 이어 OTT까지...AI 에이전트 접근 차단 확산",
-      "source": "디지털투데이",
-      "pub_date": "2026-12-27T07:58:41+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ER2UyaUZOdjh5UkU2bElXenV0UHlKVnpLUlR6NlZBSHd1TEdsQVphLWpnOGdqbUxsaDdoQkhpcXUwSzFZMVd2a3BteW5VUDM5WDZfVE4xWjlicDJaWWE5bjZrMmw1cXFxQXJmVF9kVThUZDQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 비서 커질수록 오픈웨이트 모델 선택이 중요해진다",
-      "source": "재경일보",
-      "pub_date": "2026-12-27T06:09:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93VDRfeDZBZVhjbzQ0MnhjUk1teElyUFZpd0Z4Q1c0QUMyajc5emxGci1GMmpZS3NnbENVUGJLTzNhekRkYUN6V3hWdw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
-      "source": "매일경제 마켓",
-      "pub_date": "2026-12-27T06:00:01+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUUNldXA4MkFQMHdSMU82NWlQN0dKRzBCN1ZFSXYzaFdFZ0tPdkZsRHJzQUs4VjZKRVlpWmg0TktWaGh6S0xaakFXZXV0eUNZM3c?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[AI 비서②] 결제는 AI가, 책임은 이용자가… \"오작동 책임 전가는 약관규제법 위반 소지\"",
-      "source": "디지털데일리",
-      "pub_date": "2026-12-27T06:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMUJfQmY2eDFZb0s5R0VrVzdPMTlJNzM3Vm9XaVI2MTBIczEweFBOT0ZDbGItak5YMnp3ckN5bFB1Ul9JTEZZclpaOFBXVllrcVVxNmh5RXVjRHFBdC1KYk5Xa2o?oc=5",
+      "title": "청양군, AI 비서·에이전트 전화 민원 대응 기준 마련",
+      "source": "전국매일신문",
+      "pub_date": "2026-12-27T14:09:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zblFGSDA5M1NHaWo2V2E3Z19pNTZnUUQtUVV4UkotQ1R3STZibG9iUnozMUtQUDNHYTVMMVV2RGpCUVR1Z2puQlFvMHl6dktBTFpqZlhiSXBNUjI2ZDRGSkxfNXdyeENzRHV4dm5n?oc=5",
       "lang": "ko"
     }
   ],
