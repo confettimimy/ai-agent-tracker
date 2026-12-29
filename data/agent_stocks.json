@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 09:05",
-  "updated_at_iso": "2026-12-29T09:05:45.657805+09:00",
+  "updated_at": "2026-12-29 16:04",
+  "updated_at_iso": "2026-12-29T16:04:51.083934+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -627,87 +627,87 @@
   ],
   "news": [
     {
-      "title": "AI 비서 춘추전국시대…카카오도 참전한다",
+      "title": "AI 이용자 7억 명 확보한 中도 에이전트 사업 재편...한국은 이제 경쟁 본격화",
+      "source": "플레이포럼",
+      "pub_date": "2026-12-29T15:50:10+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96eHJJaURCbmJEcjJxeDdnc0ZHd2FTaUV2cjF4UEllU2ZwdXViT0E3NHFwZDRPNWUxZ21Pbm0yaV9qSVVvMkNnT2xHem1MTjNlMi1zQUpoLVhHUmZkS1NndEJINU1GcHdaZU11aw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "카카오, AI 비서 ‘하츠’ 비공개 테스트 돌입…내년 상반기 출시",
+      "source": "매일일보",
+      "pub_date": "2026-12-29T15:39:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZ05HcFdqTEFNSnJxaGw0dk5sZFhQUXppaDQ4Yk1DR3ZfYXlxYXlKUXBWOWdQU2lGZkdXREFHOFZuWUloZTB6YzUzVmJDM29BNUU2ak9LZ0hRX01ONTd1enpjMlo?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "아임웹, AI 비서 '피클'과 공식 파트너십…AI가 주문 돕는다",
+      "source": "아이뉴스24",
+      "pub_date": "2026-12-29T15:19:29+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGbDNNSjlDTnU5bGZoOTN4OG1fdUlJOEw1Q0dTRVY3NWVZWEhBc2pXWnhXbGFJTlJhTVpmSTY2MU1aN1YxendiZThNZw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "카카오 정신아 AI비서 '하츠'에 역량 집중, '카카오AI' 출범 앞두고 국민 메신저 강점 살린다",
+      "source": "비즈니스포스트",
+      "pub_date": "2026-12-29T15:13:52+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hdnpBbkxjY3lvaDV4cENGYmpDcThjUWpyMlVXLUsxV0ZnYTctRlpqWS1veEJWbHAxX1lyZTJSeHRLa3M4Qy1lTmNYR1lCM1E3TTczRkZtdlRISE4xM0x0VmhrVFo2Y1JVejBSb3V2X21oTzQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "말 한마디로 선물·송금·정산까지…카카오, AI 에이전트 ‘하츠’ 첫선",
+      "source": "핀포인트뉴스",
+      "pub_date": "2026-12-29T15:07:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qMHl2VmQ0MlZFREQxNHVrYTE0WGV4NTVNS0FlaTktWTlsMk5ERV9GajZIWlRpMkFkeHVpQ3EybktzS0c0aFZ2RXhJUDhPRHVwMTlNZFVPaHpfQ0hieF9wSDUxT0J3Um1yLTlBRjNlMXhUUU0?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "카카오 AI비서 '하츠' 비공개테스트 개시…내년 상반기 공식출시",
+      "source": "매일경제 마켓",
+      "pub_date": "2026-12-29T11:48:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kTUZuR1VITUI1ZjRLZnhUV3FScXV6aW84RE5yUVo4Vno4cDF4RVNDZVp1Slh4OHB0Y3dfdmY0d3JJUmRIVWFKcHFZWklyTGNNblE?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "개인정보위, AI 비서 개인정보 책임·수집 범위 가이드라인 제시",
+      "source": "AI타임스",
+      "pub_date": "2026-12-29T11:10:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8waXJPd2NJN3hlQTZmWV9BWEs2RVJCS2hrMG5Dc3dsSVMyMFhQNGhSWTVHZ3pNRDlFamtibHdxRHdIWE10MWpaamxuaFV3SkZsSTlTUFd0REdQVG9uMEF5OFB3NEkyT0FYb2c?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 에이전트 4종 비교, 피클과 도트가 우수하다",
+      "source": "브런치",
+      "pub_date": "2026-12-29T10:33:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYzRLa1JUcjFuSml0RjBVa0xzVHFDLWZkMUJNdDVib0N3M1pGVC1kVXdrOXlyY3VoOEZFYjdWQ0lhbkpoMzlheENmVVpKMUxOS2ZB?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서 '피클', 플랫폼 차단에 '자사몰'로 돌파구",
       "source": "뉴스1",
-      "pub_date": "2026-12-29T08:42:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZ090eFAzZG1fV3VOU2RmWklhOXJ2S0JHMGNPaVN5VFA3U1ItRFhGVVhxOUZDbWlTVTN6OG5YMnRCaHFNYW5RT18yczBkV29xMDE3cDBGNHc4ZnJjSjZXeDctdmxlR1NP?oc=5",
+      "pub_date": "2026-12-29T10:27:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1leXRQQlhqTlExR0VqSndKQ2RTTmxFQUV5UlBMcUNmc3hyZVNZa053eGVqUF9UZ1RIR2I2TTN3RzhXb1otazZXNkoyRG9uYXVKNnNoTGFDMmZwSW93cjU4VkowZElpMGdj?oc=5",
       "lang": "ko"
     },
     {
-      "title": "AWS, 오픈AI 손잡고 AI비서 '관리서비스' 내놨다[글로벌AI브리핑]",
-      "source": "파이낸셜뉴스",
-      "pub_date": "2026-12-29T08:31:18+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuRVBxcEZkc0NESHRlTXFORzJ4XzFKMjJTcldUSFpRU2NwUG43X1paZmFJQ1lMLXRTR0dHQ2JCNFV2bVdUNnM1aE1HWDNnNFZib2d5azFObFlzQQ?oc=5",
+      "title": "아임웹, AI 비서 ‘피클’과 맞손…자사몰 상품 탐색·주문서 작성",
+      "source": "매일일보",
+      "pub_date": "2026-12-29T10:17:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GTXBvaE0wV0lxdnFRajZ3TnNoemFKT0NTQjE5YmdXYzJMR1Vaa1JHWmxMY3QxOHhzVkVVbjJFS1FsbVlJY1RjcUZPYlNkWF9zQkVPOGNybFgzQ0RZZTE5dlBOMXg?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[해설] “가게에 전화해 예약해줘” 구글 제미나이 에이전트 핵심 기능과 실전 사용법",
-      "source": "아웃소싱타임스",
-      "pub_date": "2026-12-29T07:39:09+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jeGRxbnI5MlFUOGZoWWVzeTN1SzZjeVZtNF9xTUxUVF9mNWxQYkJzLWd5WDQtdWljb19kNm1TNXNpMXZZUDFYSk9DTHg0a1pnZ1NMdmltZ1pLVmFiTnZydGo5YmpFQjZzRFFkMUROZVBHUQ?oc=5",
+      "title": "아임웹, AI 에이전트 ‘피클’과 공식 파트너십···자사몰 연동 추진",
+      "source": "이뉴스투데이",
+      "pub_date": "2026-12-29T10:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWamUwYWQ3U1VJYTZ6NGxhWUQ0S09icUhxcHdNWmFoTTMyVWFzc2N5WE9yekZ4R1pEMUIwZ0YzbkhWQmxjLUx1X1ZWekVNUW9BM19IS0hrUHpGd2R1Vk9GT2pkczY4cFZLVldvM2tBV3nSAXRBVV95cUxOY0x3cmRmbGZWbTczSnN0Zy15UFJXazFZb0JQdXl1N2tHSWc2aWdYWGd5UTVvRWg4VXZyRXJkekk3QjZmLWtid1hCSTJUbEFiMWdIaUFmUDdVMjlFSnZZNTZzOTA1cXMtNmltd1hBNG5ZMnlKZw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[2027 산업전망④] 네카오·통신3사, 2027년 'AI 비서' 대전",
-      "source": "KB Think",
-      "pub_date": "2026-12-29T07:07:03+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KVXk5bjZKUHJzSTNJemVRQ2g3ZU50dnozclZJQ0RnU0pSLU5rX1JaSGxLVXpBQWVXZlVzWjFIVmxMYlhHUG5kbUcwVGNrYjZ1cmo5aVl4MmtuUkUyQ1p2Z3ZxUnp0S1ZKbGdvZGtvdWRPQQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "\"싼 요금제 찾아줘\" AI에 물었더니…1~5위 전부 '이 회사' [AI비서 실력고사④]",
-      "source": "한국경제",
-      "pub_date": "2026-12-29T06:00:04+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lS1I1T1dyRDd1MU43QWdjRDlOVnJpazdMU215UEdDWGlVbkdFeUZfbE1Gbk1ucDJOX3poeWk3aklPUzN6MEUyYnNqMTg5bXk3TldqUS00dFE4QQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "\"항공예약부터 육아까지\"…'AI에이전트' 어디까지 왔나",
-      "source": "머니투데이",
-      "pub_date": "2026-12-29T05:40:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IcnZfdXhjcU9HQ2k4Um9oWlhUUHdhSDdsOWxaU25ocGhVaTRuMnVuX2F2MHNWWkI3N25oTFBoSkUzT0hQLXZrTHM3U3dVblk0czcxYjZ3UVZudEVXbjJfbTRnamFqUGx60gFuQVVfeXFMTWpDNEhLNHdWaWFLblJvY3ZEblZMZ3dJOHJuVHNfY0s5TDlhb3hFRG9GMHgwT2lzR3NiVXdSQUpWNXIzM3lrRFpGN29fNGVyWTlIRFExbkdUMHdDUVZIVWpGWWtFWkdvZjdQMjktSFE?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "장난감 구매부터 식당 예약까지…쏟아지는 AI 비서 써보니",
-      "source": "머니투데이",
-      "pub_date": "2026-12-29T05:30:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MdU9SOC1NRi1wTzlSalpqUDNDb1FnRHVRcDZGVVJsNlg1a2ZZRWFrNFpuLW40VkY0NW40OTNHVVJIaE8yVkhxTS1fYzFsYjNKTkN6eXF0RmtDdzI4NUZoOVB4MGpUNlXSAWxBVV95cUxNbjMxV0VNV1BRTWJXWTNReWllMDFYbzFwd3ppT0hXbUI5MGwzVlZ0eUxzeGVoSDE1cGw1NjFYZU13Ykx0QVl2UW5fZEhfR0xVNlRCSWJFN0pmNVFsdVZxRjZJdkxWdkFDamF6eXQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "The AI Agent Era Arrives: Taiwanese Cybersecurity Stocks Become Core Holdings of Mega 00943",
-      "source": "BigGo Finance",
-      "pub_date": "2026-12-29T05:05:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5SjRnTGRwZHhBY0tET0ZENEhPQ1R4SGs0dkZVZzNVZ2RVeGxoV041azhQQnVHV0g1U3N4WkNvSE5iQ0gwVjFuV25QWnM2RFVxUmdfbG4wamlkT0tON2h0UXY5T1B6Yk9OUGJTVmt2VEVDbXRvSHc?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "단돈 30달러에 AI비서를 해커로… 5일간 세계 금융기관 25곳 공격",
-      "source": "동아일보",
-      "pub_date": "2026-12-29T04:30:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iMkNsd1h5cjVPUGkzY3NYQWdvbHB3TUhaTU9PczJYYjVJUjh5UTVXOHp1VU1hbG5mN0hSWTQ4WEltNEpDcWQ2enA4S2pST01LVWdEdzFyWVNiRWVBUW9fZkptelZHSU9VYXVDTGlhZTVWQVVYdHfSAWZBVV95cUxOcm5EN1V3NjNwaGRvVHFTczRRZW1uQUQzalctUmtBMVJpTDAwc3VPZmpQWTFFTjdFdFJxRTdlT3N2eEJpdHBKUUwzWkhxSl9HOTdRb0poSzBKd21xVC03ZkxoU3RvbVE?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta gets a legal warning in Germany over its Muse AI agent’s terms",
-      "source": "The Next Web",
-      "pub_date": "2026-12-29T03:25:41+09:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWtkaXphMlJyaXhBbE95bkt6eU5JcjNYaDJRMXgxeGF3MkhaMVV4TGI5Z01YVm1BTkJqWnFTak5XZnI4TFhHYTNtWVFKV283S3I1eXlvQTI2YnczczlEd0tXRTEwS29xV3MwM2xKTHpNUWhWTjRjR0FsV2ZsYjFCTjlLVTU2VWM?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "Will AI Agent Protection Change CrowdStrike Stock Narrative",
-      "source": "Simply Wall St",
-      "pub_date": "2026-12-29T03:11:18+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWEQwQmJpQS1lMExrS0NYNC0xVHdsTmJLeUVCM3NJeGZaUXVDaXJidUdZZlRGcERSSWx0QVF6VUtHdnpwZndYTUhpeXlQNmZOeGRha09XNW5ueHdPMzFGRkU2cmgtTVZXMk95UVdneGlhOVVmY0pyMEFMdk9QU0VpdjM1X1ZBRHJLZWJLSjVTNzJvV2JOYmQwYWpmN0dvbDFZeW90V3VjeXo1S2NwVk93ajQ0d3IyeTVrelAyTGl1clR2VUMzQVNZYUtlMFpFU3laamhMbNIB2gFBVV95cUxOV29TZ0c4ZGxhWGtFLTY3d2ItVVdtUC1LTXI1RDJ6WU5BXzctRm5xRDRZMkgxc21KNUlWaXFqODVRRXV5YUhtdzBmMTRpNHhTeTNKOXJRdmQ2UDNXRmRpNFVWWFdBZE1wZENHSHVSTTV6TWl1bFFVcGxJZjAtNDdWaXk3RWdCTk5rSEtzb0ZWeC15dU9UcHVmN3FCalBZTzJwNmlpaWlEeUpUcnJoQ1RuOGwxWHNSY1M2bWR2TWRJX0ExSm5IaUxtcFBSRElwQUszTzVGNHlMaTIzQQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "개인정보위 “AI 비서 개인정보 유출 책임, 서비스 기업 몫”…안내서 발간",
-      "source": "위런치",
-      "pub_date": "2026-12-29T02:06:07+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tVmpTS0duTmRwVFcwM1NkVDRQbzUxbG1kRktLOXNhOEpCdGI3aGI5UmxBZUwzTVdOY0s0SDd5b3BIcnB1VkRoSlo3b2hPUm5nMkVCUFRvclZlMm9WS09yQV93X3o?oc=5",
+      "title": "아임웹, AI 비서 ‘피클’과 파트너십 ··· 에이전틱 커머스 협력 강화",
+      "source": "데이터넷",
+      "pub_date": "2026-12-29T09:25:30+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDUlRycVFRam9kVlo2amxhT2NIMmFrYnJ0SldVbnJUNzRzUTdORWNINHllOXNGYlI5X0VrakxtVUVvX01zRUtNX3Fxbzhlb1ZjWjBVRGdSRWUtcU51bmYzelIxVU80by1FWThTOA?oc=5",
       "lang": "ko"
     }
   ],
