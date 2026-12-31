@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 09:12",
-  "updated_at_iso": "2026-12-31T09:12:32.450851+09:00",
+  "updated_at": "2026-12-31 16:07",
+  "updated_at_iso": "2026-12-31T16:07:56.519623+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -657,87 +657,87 @@
   ],
   "news": [
     {
-      "title": "AI비서에 시달리는 공공 상담사 정신건강 장해 발생 대비해야",
-      "source": "안전신문",
-      "pub_date": "2026-12-31T08:49:42+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nOGxTLV9sLXJzeGt2VnAzZng1c2lzN1Exc01PS3ZiMzNmYWtFRW1xRDdLT2w2SXNhLWg0UXJrNk9BNncyWkt4T2Q5RmExTXpmTmZHRnJVc3VEYTdQU0ZleU10cHpHUnpsdmNLQy1xamE?oc=5",
+      "title": "AI 비서에 은행 비밀번호 알려주지 말라…영국 금융당국 경고",
+      "source": "AI 매터스",
+      "pub_date": "2026-12-31T15:52:50+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TRjFCVHpwOGFvcjVHR3pfYUdKbVNhVkZhZXdKb1U0b3dRZk9oeHdMc1pnNlhoVVVRelEwU2QtUi1jVVNFbmdHeE5ES3ltSkRHS3g2bg?oc=5",
       "lang": "ko"
     },
     {
-      "title": "[2027, 다음을 묻다①] AI 비서가 내 돈 관리하는 시대, 자산시장의 격변 시작됐나?",
-      "source": "테크42",
-      "pub_date": "2026-12-31T08:47:25+09:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEp0R3dQUFBJb3Z2LU1FaE05WlZGRXpSOFpJQ0pnc1BhVzhUYVB0dk94bklJSl9xWkZmZTJLRy0wLVB0ckl3UlpubWZTREN6VkJaaTdtM0RCZXBhRFZ2VUo0d2E5eTMtSHE1Z3BjR1htbmdHdGFmQkoxZ195Q29UTk9UeVNLbFVGV2hnTUNIeWRQc0pVS1Z2akpFUnl1YzQ?oc=5",
+      "title": "네이버 ‘버드’, 소상공인 AI 비서 역할 톡톡…“사장님 일 대신한다”",
+      "source": "문화일보",
+      "pub_date": "2026-12-31T15:35:09+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iNXd1RVYwUjg4UjJzNko0ZF92WHU2Y0g3T0VweFF2VjhUeTJ4OU9iLXdlM1dia05KRy1qZnFhWFhuMWNoMHc0REtpVUpWQm1U?oc=5",
       "lang": "ko"
     },
     {
-      "title": "\"AI 비서입니다\" 말 안 통하자 한숨까지…거는 쪽은 편한데 받는 쪽은 '답답'",
-      "source": "파이낸셜뉴스",
-      "pub_date": "2026-12-31T08:41:04+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAteEgxM3pUbmVsZV9vbjlXNkMySTQ4SE9YVUtRX1VBYjVaMFM3VGp4NGtYTGxEaFFMQ3VELTZLM0I2U1dyR2QtYVVHeW1UWDFRRk8wQl9yeWQ4dw?oc=5",
+      "title": "카카오, 자체 AI 에이전트 ‘하츠’로 시장 진출 속도전",
+      "source": "문화일보",
+      "pub_date": "2026-12-31T15:34:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91RmFMS3BUWnRSSThMOVctN045eFpnSDR5N1VOeHQ4YzdSTndldW9RakVhOFVyajlYemg0VU1HbG1mZFBTQU1HOThVWVVESUxC?oc=5",
       "lang": "ko"
     },
     {
-      "title": "카카오 AI 비서 ‘하츠’ 수익 모델은… 선물하기와 카카오페이 연동?",
-      "source": "이코노미톡뉴스",
-      "pub_date": "2026-12-31T08:02:07+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OM2haN3dZR0VtS1NGaktzSk51X2VOdzMxc2djTHRWNVF0TXNibUtpcVVnQTZVcHM1S05nbzQtNWhEVy1BSVVsLUFyMmFxUVRqVTNINkY0WHhjOG00d1ZuZzVUaHNfVkdYV2tWVGdn?oc=5",
+      "title": "카카오, AI 에이전트 출시 맞춰 ‘AI 안전·윤리 기준 강화’",
+      "source": "문화일보",
+      "pub_date": "2026-12-31T15:34:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44cXI4X3UxQmFTdnpSZk9fdEZDd2h0bTY5RThNWDR1VTdWMGQ4OHZ1c0g2eW1PMVhQazROTTl0S0R5b1dNZXJrbGdEcFFEUHRt?oc=5",
       "lang": "ko"
     },
     {
-      "title": "카카오, AI 비서 ‘하츠’ 시범 운영… 카카오톡 중심 AI 사업 확대",
-      "source": "주간동아",
-      "pub_date": "2026-12-31T07:00:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVWhpZ3pGYWhzeHpCOF9aUmh5aVdTZG55T01WalJBUmw4OHJLLWpqVm5XRUt0cFd2Sm5xOG5RRWw3VFJ5THVVUWNfMUNDa2RfX1FRdm94TUFaZDMzNnZlblREZHU?oc=5",
+      "title": "리뷰 답글 초안까지 척척…가게 일 돕는 네이버 AI 비서 '버드'",
+      "source": "콕스뉴스",
+      "pub_date": "2026-12-31T14:49:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NS21zR3JXdy12YUtXeGk2eDBBQ0hnQ0tMZ2pNZWt1dDVnVjRLQTU2Q1ZNWExNZDVndy1leHFJeEJuSTEwZ0dBWXROTDFseFAyelo3eDhRYU02U0RtX09KVndVb0RvZXJYZWc?oc=5",
       "lang": "ko"
     },
     {
-      "title": "AI 비서 민원 전화, 상담노동자가 끊을 수 있다",
-      "source": "매일노동뉴스",
-      "pub_date": "2026-12-31T06:30:04+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LRWdWWXZPWGxvdDFtUnRHQzNSX1kwNXAxVjhUTnV4U0paSVduSEs3UXdxRzZkVXIyQ2tVcmk5Q1MyM0ljWkdGSnhOUVAwNk1pdGZaSHlocTExaU55WmY0dVlqSjhJOEdadFBXTzZOSDg?oc=5",
+      "title": "요기요 앱 안 켜도 음식 주문…요기요, AI 비서 ‘피클’과 맞손",
+      "source": "디지털데일리",
+      "pub_date": "2026-12-31T14:06:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOaUVaeEdSOEJtLTFQaXVkUlhRcWcyZTRraUk2bHRvbWEwYUdYTV8xbW54Vy1Fdm9pNjFfd01wT0sza1F3dExFZFpuQW8yWnVHaDAyUkI2SldXMlZkd3pvNmFJbnU?oc=5",
       "lang": "ko"
     },
     {
-      "title": "직원 6명 회사가 1000억 투자 유치 … “전화해~” AI 비서의 비결",
-      "source": "매일경제",
-      "pub_date": "2026-12-31T04:50:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rTFAtNjB1UUdleEJTSUc3emZLT0M5aEo5dVlTSjlnd0JKd1ZsNXNSVzJMVHdnQzV3WXZESzN3YjFucElzNXhUdXNjd1lTQ3c1bVE?oc=5",
+      "title": "\"강남 2만원 이하 치킨 찾아줘\"…앱 안 켜고 AI 비서 '피클'로 요기요 주문",
+      "source": "뉴시스",
+      "pub_date": "2026-12-31T14:03:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SnNWQ2c2R2NINk4tbGVYWTJpRWE3T191cDA4WVVwRzlmLWFtY2poYVdsMGFMYzZxc2dybDJoOElWWUVBSkN6ZnJFMTVURDBHN21reWxLSEF2X2JnRlRURNIBeEFVX3lxTE1tNzJWTVJSOEhFNUlWbkY5d2MwYkZXcDc4b05CSkphc1N4RHBhNjlrRXlFWnVzR2Y0dDRHbEF5bHByZWdJcFJNc2hjYmpvQldxeml0d3k5NE00OExjUGtqSHpKYmJOZHdxSlUyZUNPaFpqWnQ0WTJCTw?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Meta’s Muse AI Agent Faces Lawsuit Over Signal Message Access",
-      "source": "Gadget Review",
-      "pub_date": "2026-12-31T03:52:32+09:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERXX2JaYzdCM3BzcTVTanBFQ1lLY3BONGw0OTNOWmtCYmZSZTdZMXduUFBLXzZNQ2tZaTFtSzlYeWJXLXpubFVleUlZaWgtazJLUzNCRXBxQ3dCcTRCbFhwY3BjcmpCQlJjWHFtNldKcE1lNjR3NVRoY1M4ZnVhYXViWHVQU0FfM2EwM2c5MFJ5YTQ?oc=5",
+      "title": "[BLT칼럼] 닷츠·뮤즈·듀엣, 나에게 맞는 에이전트는?",
+      "source": "플래텀(Platum)",
+      "pub_date": "2026-12-31T13:36:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fRkxqa052TDNkNEFDVURfRFJlQlRXa0UxX2xDSy1nOVM2SHpnLTBvVXNaYmNDU2Zsc2NCX0tWeG9hWHlORDlUUg?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "네이버 '버드', 사장님 AI 비서로 변신…매장 관리 돕는다",
+      "source": "전자신문",
+      "pub_date": "2026-12-31T13:33:43+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5abGx0QTdSTWY3WDc2ZDcwTkl1UG1sSkpJM3dZOHlodExOdmhhbDQ5V1Q0NVNiNHFSd1JsWnFSc0YyMUp4NmI0ZHRRcXh2dw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "TENCENT Reportedly Kicks off Internal Testing of Personal AI Agent 'Xiaoyuan', Adopts IM-style Interaction to Enhance Human-like Experience",
+      "source": "AASTOCKS.com",
+      "pub_date": "2026-12-31T11:58:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDdWaTh1M2RidTk2SjhoMGpLb0VlV1J5VkJfRVlaME1yUWhQRHotSXk1OEZULXBHbmhXQVZzd25EYmRmLVFYYUVSSjZEWl81eGVrTWg4QXJYMXd3ZlpvdzhFTElJOVR4clhVdHBOa1phenFDSm5JNTBqUy1vaktpM083MHQ?oc=5",
       "lang": "en-US"
     },
     {
-      "title": "“앉아서 월 25만원씩 번다”…AI비서가 알아서 경품 싹쓸이",
-      "source": "중앙일보",
-      "pub_date": "2026-12-31T00:25:03+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NTXdoSFhrTGVLUmhMdHF4T1BjSWdocW5HQXJuRkxHcUVFMDU4M1h4RjBCMktJOUtyWXVod2VFS2N0bUJVdFlZX1ZhN0FOZUdyeXRibVRn?oc=5",
+      "title": "네이버, AI 에이전트 '버드'가 매장 운영 비서로…대화만으로 쿠폰 발급·매출 분석",
+      "source": "이코노미사이언스",
+      "pub_date": "2026-12-31T11:35:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aWWUxRFI0c19WNVgzZGkyTHNacEtfMmpHTXI0MHJGSzJ0U1ZrMDRsNlBCcWtkWDBTcng1ZjVVNDRFWDRydkNFdjVKWTJyM1NWY0M2SXNHYVFKWVNsWTc3VnNnWGhVdzdJaGdHMU5KQQ?oc=5",
       "lang": "ko"
     },
     {
-      "title": "Salesforce (CRM) Faces AI Agent Pressure, Is It Still A Bargain?",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30T22:09:39+09:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0hMNGhzUmNGSVE5TVp3LWhQRkh1T2ZILXJ6dXBoZ3JNUEhlbElCYm1OVkw2WmhPTEFwNkhRVDlRcUFWbVVGR2tRS2R6V0Nsa29jdmRJeHpVcFNrZGZBaVBLVGwtRWZ0ODdBTFl3cU9yZ2lNOWZwdEhCeC1Ea255b1pWeThFVjJvN2k0UnI4eTBNQlhURGY0UXJ3?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "AI 비서를 이용한 ‘괴롭힘 전화’ 상담사가 끊어도 책임 안 묻는다",
-      "source": "경향신문",
-      "pub_date": "2026-12-30T21:02:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TalNuTEpEMWxXcDJBQ3BZNVF4QXQ0WFBIZ0R6T0t6Uld2ZVVyc0ZRQzVmTzEwRDh1T1hicHljSURESkVDdkpjZDZPQ1lfTmlHc3VsdER5TVlDZ9IBX0FVX3lxTE5YVi0ycHQ3NVpOUXVOTVBGTXp0YkhRZ2xwMWVndE84cjRSNUZNRHg4LUQzeWJFb0NsQzJVR3JmR204d29tbHIwWkFva19PZWdYczJFclNmU0xVLTVqTDY0?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "채널코퍼레이션, AI 비서 ‘모모’ 9개사 협력…내년 1월 정식 출시",
-      "source": "위런치",
-      "pub_date": "2026-12-30T19:35:52+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JNkxGWTVVRnR3cndCQjZLUkE1YkVtTHQ5d3N4cGtLOXF0OXRpOVByZlJQbEtVRUJpb1FQdXFJR1VrdUdOazZaaEpvanZlYm4xQmxLU1cyT3MwT01BaTJaWXFfcnE?oc=5",
+      "title": "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
+      "source": "AI타임스",
+      "pub_date": "2026-12-31T11:34:40+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAybm9EUjFkZFF6QXlOZXRQYVZyVy0zVWJJNEYtQXYybS1ENkJtWVAwU3pHc21ERjNnY3gxS3IzdHhOX3JhWnhJalJxSzJHaFZzekl0UnotM29WNVQydlFQSHVLUHF1bVpfMVE?oc=5",
       "lang": "ko"
     }
   ],
