@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 09:06",
-  "updated_at_iso": "2027-01-01T09:06:49.538665+09:00",
+  "updated_at": "2027-01-01 16:06",
+  "updated_at_iso": "2027-01-01T16:06:58.575003+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -657,6 +657,20 @@
   ],
   "news": [
     {
+      "title": "코스닥 입성한 제논, 개인용 AI 비서 띄우며 B2C 시장 정조준",
+      "source": "리드경제",
+      "pub_date": "2027-01-01T09:51:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwUFVyNjFpMnJ5OGpxNFExR2F6bEJUU0s4Y1BuUk1uQ3JJeFBHREwwRU16b2xmckNudFZKMFNOdlI1TmltZlVkWFZmTWY1OGdfS0hTOWJfaXkxdU05ZEJlcjVyTV91T1drRnlvTVNWUVg?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "AI 비서가 내 지갑을 쥔다…사고 나면 누가 책임지나",
+      "source": "디지털포용뉴스",
+      "pub_date": "2027-01-01T08:16:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Oa3lWbWsyNFZXdGREaTVRZkdCbWpfS3l4MVJqcUtaR2NrOXNYcjc5MmNqd196ck41c09RZEE4WmhFbjBxT0dERzg1MEtPUQ?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "똘똘한 '비서' 뒀더니...'딸깍' 한 번에 '뚝딱', 돈도 시간도 아꼈다",
       "source": "머니투데이",
       "pub_date": "2027-01-01T07:00:00+09:00",
@@ -673,7 +687,7 @@
     {
       "title": "\"옆 백화점이 더 쌉니다\"… 이런 AI 비서를 네이버가 만들 수 있을까",
       "source": "조선일보",
-      "pub_date": "2027-01-01T03:00:00+09:00",
+      "pub_date": "2027-01-01T03:04:53+09:00",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1c2NUsxM1hFc2JMU0NwY2tNUFpIWnZsbjBsM1AtdGthRWJJOUYxUWpPUFBFalA3akE5TDlqTmRaQkV2WXkxUVM4SnNQVlY4TnFTWGFMOTFkUjBTaWI0OEhxM0xZeURJVzV6MkRqenEwdmxvMWkyRVJvbWRFRHhVMEZkSQ?oc=5",
       "lang": "ko"
     },
@@ -724,20 +738,6 @@
       "source": "한스경제",
       "pub_date": "2026-12-31T21:48:56+09:00",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5djh3eFA1dVVsTE1EYUhDRWpMVm5BcmRIdzIxS1YzOF9DeFp2VWVWTGN6SkFQM1dKRU5aSlZ5MXV6MzBRWU11UUpsU3Vjc0RJaTczV00wYmhMb0xWc2dQMzk3RnpCcmlHUzBj0gFvQVVfeXFMT1l3VkxyeEhCbXhSeGcwLU03R3BxYkRDM0JlZFFZWk1vTFBxV3N6bVF4SHZIbmFwT3JJVlByck04a1I3Y2VBRnROdlV6bmh1VWNRY2hydmR6M2V2SVVtYlBIV09DVFRtT2dKanF6cDZz?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "김장권 특별시의원, AI 비서 민원전화 응대 지침 마련 촉구 > 뉴스",
-      "source": "더코리아",
-      "pub_date": "2026-12-31T21:40:42+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qd1NfZ1VGTnl3STc0NnMyTmdQeUF2WDRsVkpTNTdmcUd5aXp4Vng3RF93TUltNkpRaE1TSW1KRmhGYmVQY0wyR0doMA?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "\"세차장 가는데 차 두고 가라니\"…황당한 답변에 '헛웃음' [AI비서 실력고사⑥]",
-      "source": "한국경제",
-      "pub_date": "2026-12-31T20:00:01+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEZVQxUlNuZXpLNmt4UTRNMkxROUlCRVZ2M0hOMWlfNkFGenctbFllbkdhbGJRN2tFR2IzT2l4VFFSQTVtSF82Rl95YkVDQ01YNjhyMjRldGlnZw?oc=5",
       "lang": "ko"
     }
   ],
