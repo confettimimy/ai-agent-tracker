@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 09:03",
-  "updated_at_iso": "2027-01-02T09:03:42.533771+09:00",
+  "updated_at": "2027-01-02 16:02",
+  "updated_at_iso": "2027-01-02T16:02:34.123390+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -657,6 +657,20 @@
   ],
   "news": [
     {
+      "title": "소셜앤비즈 윤성임 대표, 국제로타리 3650지구 '개인 AI 에이전트' 특강 성료…말로 시키는 AI 비서",
+      "source": "파이낸스투데이",
+      "pub_date": "2027-01-02T12:44:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qRmp1YzdVMUFxeElJci1POTU2S1ZsMlpaM1VCaGw4RC1ncDBpR2xERHlOeGNzSlMzT1lHc1pUdGxYWFZjQnlLV0ljd2hFcWpzakhsdkhpcjRCOUttd2doaERSWkVtbU5VbUJseg?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Show GN: BeeHerd – AI 비서들끼리 대화하고, 위험한 건 제가 승인하는 협업 보드",
+      "source": "GeekNews",
+      "pub_date": "2027-01-02T10:34:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56UDhWQ3NZU3BDUVQzaEJBdDRXdzJNSXRrb0tBVldfMVVobUphTUV1NENHdTVnUkNORmtvSnNQdnVUb3ZDYzhpUUtuUQ?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "[사이언스영상] 역대급 속도로 발전한 AI, 2026년 총정리",
       "source": "DongA Science",
       "pub_date": "2027-01-02T08:00:00+09:00",
@@ -724,20 +738,6 @@
       "source": "OBC 뉴스",
       "pub_date": "2027-01-01T18:59:45+09:00",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XS0JWallIcTBrVk9qV0J6REJKbHktTVFWYzJZSTF0ck95VGk5ZFJsNVdFSnpIRUNNQS1DZk14Q29pUDAxQkl5OGF2dkU0Y00wS1p2NnRVc0FYekd5QUlUVG1hbG9pMzUwZ0E?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "코스닥 입성한 제논, 개인용 AI 비서 띄우며 B2C 시장 정조준",
-      "source": "리드경제",
-      "pub_date": "2027-01-01T09:51:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwUFVyNjFpMnJ5OGpxNFExR2F6bEJUU0s4Y1BuUk1uQ3JJeFBHREwwRU16b2xmckNudFZKMFNOdlI1TmltZlVkWFZmTWY1OGdfS0hTOWJfaXkxdU05ZEJlcjVyTV91T1drRnlvTVNWUVg?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 비서가 내 지갑을 쥔다…사고 나면 누가 책임지나",
-      "source": "디지털포용뉴스",
-      "pub_date": "2027-01-01T08:16:36+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Oa3lWbWsyNFZXdGREaTVRZkdCbWpfS3l4MVJqcUtaR2NrOXNYcjc5MmNqd196ck41c09RZEE4WmhFbjBxT0dERzg1MEtPUQ?oc=5",
       "lang": "ko"
     }
   ],
