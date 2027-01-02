@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 16:06",
-  "updated_at_iso": "2027-01-01T16:06:58.575003+09:00",
+  "updated_at": "2027-01-02 09:03",
+  "updated_at_iso": "2027-01-02T09:03:42.533771+09:00",
   "market_note": "미국장 기준 시세 (Yahoo Finance, 최대 20분 지연)",
   "count": 15,
   "stages": [
@@ -657,6 +657,76 @@
   ],
   "news": [
     {
+      "title": "[사이언스영상] 역대급 속도로 발전한 AI, 2026년 총정리",
+      "source": "DongA Science",
+      "pub_date": "2027-01-02T08:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSZ1hpaE9xSVNOb0o4YUVsNGc1bjdvM3d6Vl80MXVhS1dzYjNrUjR0YU9zLW1RWk14NU5GallfNjAyb2VmRmFtakhwV0phc2pnRzRYdw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "SentinelOne (S) Stock Looks Fully Valued On Its AI Agent Push",
+      "source": "Simply Wall St",
+      "pub_date": "2027-01-02T06:14:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc28yQ0pNV2FQSVoxS2VCcjlUWExWUllubTFJUWFHRXR2bHIxUmVOeUdQZTlUUmlhbFlSZWxId2p1Nm1jN0VjMk9mczdmWWt0TkhCS0NlaEY0dGFHRmlhcnlTU1V3V2lEZ0FuVEtDY1RRUEE4SGhZNGh1SS1YNkZ0SUZERmx3T2NCYjk3QlR0TDg5REdCT2R1NE9PM25LaDBxRWhRdWVnSGNNN3lzcklkTl9uVlRsNzdLLW1TUnFfdTdsQdIBxwFBVV95cUxPdkhQODJZMFhoNmVMeWR5bzBXZVFSSTBoc1lMMzBnYUFvZEs5TEFkdWVadGFxNTJ4aThxYWhaVHAzMEVFQ3ZlY3ZpY1JjS29QVndtQ1JIejgyaFBvcTBHQm9qc3FGQmZfNTVfR21fbkx2bk9oNjlIWmh5aWhiNDhUZWJXejlpR25zUWZkZHdKbkRhYnEzREVmQVktUVpaTFZHSk52b2tYM2hFQUFjZnBOWFdBRjd5M1pLU1F3aVFCV1JOU0x2bnQ4?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상①]",
+      "source": "뉴시스",
+      "pub_date": "2027-01-02T06:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6MzNsa29fNTZtdlNpa21MN0tDcUdHMmE0V1VpRlJUSFhrMktBM21BTnJ4OUMtMGxGcGEtcE9HNFZlRWl3MjdrYWhDaTNKM3FHcjIzLWpSZUlkZzZubXFDT9IBeEFVX3lxTE9SLXpicnRGa2VJM05ncEIyS1BqaHByN2hyeWlPOGhSemlWSk1OdW9tMW1YcktXbjMtMjE5c3NtYU9IY0h1RG5pa1RlY1d1d29NQ09kWDZzaVV6U1pTMmFRTFJUZVVHeFpYMWhFMTFiU3lMSjZ1cnBkNA?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "[2027 it피플] AI 비서 키우는 저커버그… 본업 SNS엔 각국 규제 압박",
+      "source": "IT조선",
+      "pub_date": "2027-01-02T05:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdmpDQUJnTjJaREdFUFR5N3FBOG1CZFdRNExmbnI0R1NfamMyazZQbTJtY1JNQ3ZnUHhac25IbnVpNm84RVNrMFFzYTl2aWxzTXE3eE1yYlpsdGI0NW1Eb2hrTXlOMHFKV25fN1AySkPSAXRBVV95cUxPSlhCUDUzOUlsREIyMW9qcVo5T3R5Ny1DTW5td1ZfMjBnNHZka1dZOUtoWEFmZHI3bXpOMWlCOVJwblJiRnpyNzZKQmktZTBhM0JTaHY0bDl0d2VLMHlJS0p6djZYYW9pbU1RelJncVVUaVlBMQ?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Video | Meta Muse: Best AI Agent of 2026? | Tech360",
+      "source": "NDTV",
+      "pub_date": "2027-01-02T03:19:11+09:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JS3VST2gwX2hwb1IxbjJOanNBeDdCR1MtSjctaUwtTC1OQ2JPVUpDbFpydzVuc1AwaFhGb1NCeGcwcERrUHM4c0JQRHpDMUdYazRqSkJpSGVpbFRmT3VrRVV6VG1YMkM0cXhrc2lxVFBfSXNaZjg1eWF0UHE1Vmc?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "Meta Muse Charm Is $299, but OpenAI, Apple Lack Prices",
+      "source": "shattered.io",
+      "pub_date": "2027-01-02T00:00:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWlfQ2EySElLYW5pVThhUU5jY2tRd1M3T2x4UXVsVVJETHdWU1Z6MFFuVnBITUxtdlA3QUI3TUhfNVk4c0F2RVN1MEN2cDBFYkYzbkZMUkVnMG5rRWI4dURxOFM4a0lPN2dRbmtXUG52cThTSW5mRjV2dVRoV1JoX1hfWjNZZG1hQ1E?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "피클, 뮤즈, 버드, 모두아이…각축 벌이는 AI 비서들",
+      "source": "중기이코노미",
+      "pub_date": "2027-01-02T00:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmODU5cWRJLVI5OG5PdUU3OHVXTXdpV0tlakVVekVXQjhtVTlHT0dENUVsaU1iMU8wN2l4Zkp0azZYaUswanBkamxkRTYzbElDYkxnYm1wRi1vU011Z0QzS2xCaU1idDdTSmc?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "DeskPing – 설치 없이 PC 웹에서 6대 모바일 AI 비서를 한 사무실처럼 쓰는 워",
+      "source": "GeekNews",
+      "pub_date": "2027-01-01T21:48:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fQXJ1cjA2b0ZGTFc5d1N4bzJlRnpqaC1XMW5LeThsTUxwR2JEUk9JQ0RBVkpWRzV4WktlT19EUEJuem9wWW5sM1h6cw?oc=5",
+      "lang": "ko"
+    },
+    {
+      "title": "Walmart embraced Meta’s Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products",
+      "source": "Fortune",
+      "pub_date": "2027-01-01T21:01:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3Y28wVTJFVzV0SlNVOHlyMFdhSDFXMDdUQnNsTGJ2cjlGN01saG52YVBUVjZ1SUwwNmtpdlA1dDhWWENuemlJYVR2Tm1DeDM1UTctTDhGZm5SLUxJTHptVlRUeXRJd29ZNktFUi1NQ3JRUDhVbVFKaTY5QQ?oc=5",
+      "lang": "en-US"
+    },
+    {
+      "title": "내 계좌 맡긴 AI 비서…은행 \"오류 땐 고객 책임\"",
+      "source": "OBC 뉴스",
+      "pub_date": "2027-01-01T18:59:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XS0JWallIcTBrVk9qV0J6REJKbHktTVFWYzJZSTF0ck95VGk5ZFJsNVdFSnpIRUNNQS1DZk14Q29pUDAxQkl5OGF2dkU0Y00wS1p2NnRVc0FYekd5QUlUVG1hbG9pMzUwZ0E?oc=5",
+      "lang": "ko"
+    },
+    {
       "title": "코스닥 입성한 제논, 개인용 AI 비서 띄우며 B2C 시장 정조준",
       "source": "리드경제",
       "pub_date": "2027-01-01T09:51:00+09:00",
@@ -668,76 +738,6 @@
       "source": "디지털포용뉴스",
       "pub_date": "2027-01-01T08:16:36+09:00",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Oa3lWbWsyNFZXdGREaTVRZkdCbWpfS3l4MVJqcUtaR2NrOXNYcjc5MmNqd196ck41c09RZEE4WmhFbjBxT0dERzg1MEtPUQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "똘똘한 '비서' 뒀더니...'딸깍' 한 번에 '뚝딱', 돈도 시간도 아꼈다",
-      "source": "머니투데이",
-      "pub_date": "2027-01-01T07:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xRldReDlXNTZpT3otWWE5NFdpdWx2aGJxaVd1by02SFdta09ZRGJVdkR1aEZMY3hjc0tEYnJLdFlqcDJpQThuSGh6U3gtVmU4Ykl0elVOUm5HNkIwOU9DNDk1RU9tY03SAWxBVV95cUxOVENGbngzX21BSmsyTDhkNVRjejlKZGdQSEV2bzZ3czUzN0gtYkdJdVJYdi1FdjhrWHFWeWpGaXUxNDRCSk9VRld0Z0VZMkdJRGNYX0pjNXd3bXIwbUNYMkNiUDZjV1VmV2ZZaGw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "If AI Agents Go Mainstream in 2027, These 3 Stocks Could Be Big Winners",
-      "source": "MarketBeat",
-      "pub_date": "2027-01-01T03:27:54+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHE0aHBlQUc1aWVyWWlJWDI0eWtpUkNIUTd2RUZ3RmV6akZfTGFwbVFtbDh4T3pYcHFhVmluYi1oc0NHZ2l0azByVWJ2cTc3MHVWemtzbENzckRiSHY2U0Vld3JoZ0pMRGlad0RiSFNBckN5aXB4TWdhSVZMVVZReWNlYnN4cXZCRWRBQkhZbjB2TlNRcnVIZHpJZmZsMXFuTmRIUXhpVWRFVjQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "\"옆 백화점이 더 쌉니다\"… 이런 AI 비서를 네이버가 만들 수 있을까",
-      "source": "조선일보",
-      "pub_date": "2027-01-01T03:04:53+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1c2NUsxM1hFc2JMU0NwY2tNUFpIWnZsbjBsM1AtdGthRWJJOUYxUWpPUFBFalA3akE5TDlqTmRaQkV2WXkxUVM4SnNQVlY4TnFTWGFMOTFkUjBTaWI0OEhxM0xZeURJVzV6MkRqenEwdmxvMWkyRVJvbWRFRHhVMEZkSQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next?",
-      "source": "MarketBeat",
-      "pub_date": "2027-01-01T02:32:51+09:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXhQanhjd3hfY1o0QjVnRmlaWGNma0laTHZpRXZ2Wk9iclpfNFg2TTN6UW5ZMWRldVpoOE0yRnVMa3VrdU5BZGFNbEdsTXJYanBCRGFDTlJKRDRNSkkzRkRkay1uLUd3cjNGZGx6N2NxVVlvLW8tbkJlMDlGX3ZtenBuU0hNNlJoMVlkQU5kLW8tNC1OVEdTcmRLajdGZGxpd3UwRE1KV1lLNmVOWFE?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "‘팔방미인’ AI 비서 찾는다면 빅테크로… KTX 예매는 ‘모두의 AI’만",
-      "source": "조선일보",
-      "pub_date": "2027-01-01T00:35:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVBodFpKejZpZXM2bTBpZDJyRjdGU2k5dUlrOVFIcFVZbjZyYkVXWTFBcUwxcDVJLTNpSVltNV9rSWlUVDhtd1pzcl9vZ2tiSUJxQW4wOXNYa0tPTXRHM1dBMTN1bzJxc2xoOUVJa2F5ei1mSXZHckZ4MWtSOG0wSFZQUQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[2027 AI 대전환] AI가 일하고 사람이 승인…SW 활용법 바뀐다",
-      "source": "IT조선",
-      "pub_date": "2027-01-01T00:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tVk1MSTlncE9oNTJ6c2x3NVE5QWk2a3gwOWZZTWtHRVdwLUpKU2E4enI2STA0WTR2YU5YdjRTMGhrR1dOaC1CRGhwWkVZNF9sdjYyMElHRzNmYm1HODVCQVJoLWdJdTE4QVNHdGctdE3SAXRBVV95cUxPam9OeGVhYXVPeE1uRWxRRUpiMzA1MFdibjc3anhNdC1TczJWLTVUaTg3SnByRXh1RHN5Qi14bVYzaFBRRG9jYnN2Ml93MEZIT1pqTFI4dF93d25JMXlWTWVfNklWaW1BS1ZWTkU4eG1hQUxKdQ?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "[2027 it피플] 최수연·정신아, AI 비서 시대에도 ‘국민 플랫폼’ 지켜낼까",
-      "source": "IT조선",
-      "pub_date": "2027-01-01T00:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KWE5kc1M5NG9pbWJQU29IZ0RtdTVpWmZhUk04a1hSRVZBQk0zWnN5aG5ySXJLM091T1BQQUtjbzhxTDZCUUZVVFUxUlFFM2tjQ2FfU3k0TExwdGZqbnE4SGZBX0pfMzJCR1lJRDR0OTfSAXRBVV95cUxOREdzalVTVUNDUl96SDBuM0xUTXo0OFNBRVdIQVpGOXNjSEt6dnRxcVZUaFV2UU5pMmNLLWxVcWhUU19Rc3lYZ0NEZDF2NTJ1Q2xMaFBreGVfdkJyVGJ5NTlwNGRLTDFwWWR5bTNyZzFKVW5zaw?oc=5",
-      "lang": "ko"
-    },
-    {
-      "title": "Meta bets on Muse to bring AI agents into everyday shopping",
-      "source": "PRESS Insider",
-      "pub_date": "2026-12-31T23:30:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2dfU3Utb0kyWTA2cUJMOWtMSjFXMHJCZmN3VlJZWTdYVGJpQlQ2UHdCR1NEd2ZmZEJqQmJ1RW9RemVQeERvQ2FqQUJ3aUJObDFuSHE2NUY1VndLV1hZbDlXUWljbFZ3cS1GekMxUlRpZzhGQmtpNzZfbFc5bEJPS29CcXFtUQ?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model",
-      "source": "Analytics India Magazine",
-      "pub_date": "2026-12-31T22:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUlOTWxWSXd0Q2ZVSzhzUTN6OFlxN2hUR3JzM0VSWndJeTk0T3ZSbkpyRzJfNkZtSUtsdU5CRXJKX291MXRxUEd3bE1vbnZmTl96NlNNc09SRlptOFZXeUttYy1QMnJCZ0gyWjMzellLaDV0TTNQQkVhUHFjVHRlSGxPM3ZkODVuZXZEN1hfQXY3YUF1b285RVF4ckpyb3JpYndRcG1DeldwN1VTeC15SU5lbw?oc=5",
-      "lang": "en-US"
-    },
-    {
-      "title": "하남시, 수도권 첫 정부 지침에 맞춘 ‘AI 비서 전화’ 대응 기준 배포",
-      "source": "한스경제",
-      "pub_date": "2026-12-31T21:48:56+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5djh3eFA1dVVsTE1EYUhDRWpMVm5BcmRIdzIxS1YzOF9DeFp2VWVWTGN6SkFQM1dKRU5aSlZ5MXV6MzBRWU11UUpsU3Vjc0RJaTczV00wYmhMb0xWc2dQMzk3RnpCcmlHUzBj0gFvQVVfeXFMT1l3VkxyeEhCbXhSeGcwLU03R3BxYkRDM0JlZFFZWk1vTFBxV3N6bVF4SHZIbmFwT3JJVlByck04a1I3Y2VBRnROdlV6bmh1VWNRY2hydmR6M2V2SVVtYlBIV09DVFRtT2dKanF6cDZz?oc=5",
       "lang": "ko"
     }
   ],
